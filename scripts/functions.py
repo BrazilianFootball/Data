@@ -126,6 +126,39 @@ def time_position(time, added_time):
     return 45 + added_time[0] + min(minute, 45 + added_time[1])
 
 
+def remove_stoppages(time, stoppages):
+    """
+    Takes the stoppages (e.g. a field invasion) out of a time returned by
+    treat_time. The docket's minutes come from the referee's watch, which keeps
+    running while the game is stopped, so a time after a stoppage is moved
+    back by its duration, and a time during it is moved to its beginning.
+
+    Args:
+        time (tuple): The time, as returned by treat_time.
+        stoppages (list): The stoppages, as dicts with the half ("Half"), the
+            minute it began ("Minute") and its duration ("Duration").
+
+    Returns:
+        tuple: The time, as returned by treat_time, without the stoppages.
+    """
+
+    half, minute, added = time
+    if minute is None:
+        return time
+
+    shift = 0
+    for stoppage in stoppages:
+        if stoppage["Half"] != half or minute <= stoppage["Minute"]:
+            continue
+        shift += min(minute - stoppage["Minute"], stoppage["Duration"])
+
+    if shift == 0:
+        return time
+
+    minute -= shift
+    return half, minute, minute > 45
+
+
 def catch_added_time(text):
     """
     Extracts the added time of each half declared in the docket. When it is
@@ -164,7 +197,7 @@ def catch_added_time(text):
     return added_time
 
 
-def match_time(game, declared):
+def match_time(game, declared, stoppages=()):
     """
     Computes the added time of each half and the total time of a game. Each
     one is the greatest between the declared and the one implied by the goals
@@ -176,7 +209,9 @@ def match_time(game, declared):
 
     Args:
         game (dict): The game, as in games.json.
-        declared (list): The declared added time of each half.
+        declared (list): The declared added time of each half, without the
+            stoppages.
+        stoppages (list): The game's stoppages (see remove_stoppages).
 
     Returns:
         tuple: The added time of each half (list) and the total time (int).
@@ -186,7 +221,7 @@ def match_time(game, declared):
         result = []
         for entry in entries:
             try:
-                result.append(catch_time(entry, change)[1])
+                result.append(remove_stoppages(catch_time(entry, change)[1], stoppages))
             except (IndexError, ValueError):
                 continue
         return result

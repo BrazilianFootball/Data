@@ -4,7 +4,7 @@ from functions import catch_game_date, catch_game_time, catch_game_stadium
 from functions import catch_teams, catch_yellow_cards, final_result
 from functions import find_changes, treat_game_changes, treat_game_events
 from functions import treat_game_players, catch_added_time, match_time
-from functions import time_position
+from functions import time_position, remove_stoppages
 from glob import glob
 from io import BytesIO
 from time import time
@@ -173,7 +173,7 @@ def scrape(competitions, min_year, max_year, files, max_time=60, cleaning=True):
                 print("Finished due timeout")
 
 
-def add_match_time(game, declared):
+def add_match_time(game, declared, adjustments=None):
     """
     Adds the added time of each half and the total time to a game (see
     functions.match_time), right after its result.
@@ -181,20 +181,33 @@ def add_match_time(game, declared):
     Args:
         game (dict): The game, as in games.json.
         declared (list): The added time of each half declared in the docket.
+        adjustments (dict): The game's manual entry in exceptions.json, which
+            may fix the declared added time ("Added time") or list the game's
+            stoppages ("Stoppages", see functions.remove_stoppages). Optional.
 
     Returns:
-        dict: The game with the "Added time" and "Total time" keys.
+        dict: The game with the "Added time" and "Total time" keys, and the
+            "Stoppages" one when it had any.
     """
 
-    added_time, total_time = match_time(game, declared)
+    adjustments = adjustments or dict()
+    declared = list(adjustments.get("Added time", declared))
+    stoppages = adjustments.get("Stoppages", [])
+    for stoppage in stoppages:
+        half = stoppage["Half"] - 1
+        declared[half] = max(0, declared[half] - stoppage["Duration"])
+
+    added_time, total_time = match_time(game, declared, stoppages)
     result = dict()
     for key, value in game.items():
-        if key in ("Added time", "Total time"):
+        if key in ("Added time", "Total time", "Stoppages", "Note"):
             continue
         result[key] = value
         if key == "Result":
             result["Added time"] = added_time
             result["Total time"] = total_time
+            if len(stoppages) > 0:
+                result["Stoppages"] = stoppages
 
     return result
 
@@ -213,6 +226,8 @@ def extract(competitions, min_year, max_year, cleaning=True):
         int: The total number of extraction failures.
     """
 
+    # manual entries: a whole game (with its players), which replaces the
+    # docket, or adjustments to the data read from the docket
     with open("../auxiliary/exceptions.json", "r") as f:
         exceptions = json.load(f)
 
@@ -235,7 +250,9 @@ def extract(competitions, min_year, max_year, cleaning=True):
                 files = glob(f"./raw/{competition}/{year}/CSVs/*.csv")
                 if len(files) == 0:
                     continue
-                latest_file = max(files, key=os.path.getmtime)
+                latest_file = max(
+                    files + ["../auxiliary/exceptions.json"], key=os.path.getmtime
+                )
                 mod_time = os.path.getmtime(latest_file)
                 if mod_time < os.path.getmtime(
                     f"./processed/{competition}_{year}_games.json"
@@ -246,8 +263,9 @@ def extract(competitions, min_year, max_year, cleaning=True):
             game = 0
             while True:
                 game += 1
-                if str(game).zfill(3) in exceptions[competition][year]:
-                    if exceptions[competition][year][str(game).zfill(3)] != {}:
+                entry = exceptions[competition][year].get(str(game).zfill(3))
+                if entry is not None and (entry == {} or "Players" in entry):
+                    if entry != {}:
                         try:
                             with open(
                                 f"./raw/{competition}/{year}/CSVs/{str(game).zfill(3)}.csv"
@@ -256,7 +274,7 @@ def extract(competitions, min_year, max_year, cleaning=True):
                         except FileNotFoundError:
                             declared = [0, 0]
                         games[str(game).zfill(3)] = add_match_time(
-                            exceptions[competition][year][str(game).zfill(3)], declared
+                            entry, declared, entry
                         )
                         summary.append(
                             [
@@ -343,8 +361,12 @@ def extract(competitions, min_year, max_year, cleaning=True):
                         "Yellow cards": yellow_cards,
                         "Red cards": red_cards,
                     }
+                    adjustments = entry or dict()
+                    for key, value in adjustments.items():
+                        if key not in ("Added time", "Stoppages", "Note"):
+                            games[str(game).zfill(3)][key] = value
                     games[str(game).zfill(3)] = add_match_time(
-                        games[str(game).zfill(3)], catch_added_time(text)
+                        games[str(game).zfill(3)], catch_added_time(text), adjustments
                     )
 
                     count_end = 0
@@ -431,15 +453,13 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
             if cleaning:
                 clear()
             print(f'Beggining lineups update of {competition.replace("_", " ")} {year}')
+            if not os.path.exists(f"./processed/{competition}_{year}_games.json"):
+                continue
+            # the squads come from the games, so they're updated with them
             if f"{competition}_{year}_squads.json" in os.listdir("processed/"):
-                files = glob(f"./raw/{competition}/{year}/CSVs/*.csv")
-                if len(files) == 0:
-                    continue
-                latest_file = max(files, key=os.path.getmtime)
-                mod_time = os.path.getmtime(latest_file)
-                if mod_time < os.path.getmtime(
-                    f"./processed/{competition}_{year}_squads.json"
-                ):
+                if os.path.getmtime(
+                    f"./processed/{competition}_{year}_games.json"
+                ) < os.path.getmtime(f"./processed/{competition}_{year}_squads.json"):
                     continue
 
             squads = {}
@@ -462,8 +482,15 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
                 else:
                     added_time, total_time = match_time(games[game], [0, 0])
 
+                # the minutes without the stoppages (see functions.remove_stoppages)
+                stoppages = games[game].get("Stoppages", [])
                 game_players = treat_game_players(players, home, away)
-                changes = treat_game_changes(list(games[game]["Changes"]), home, away)
+                changes = [
+                    (club, remove_stoppages(moment, stoppages), player_in, player_out)
+                    for club, moment, player_in, player_out in treat_game_changes(
+                        list(games[game]["Changes"]), home, away
+                    )
+                ]
                 # each event apart, so a broken one doesn't drop the others
                 events = {"Goals": [], "Red cards": [], "Yellow cards": []}
                 for key in events:
@@ -474,6 +501,11 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
                             )
                         except Exception as e:
                             errors.append(f"Treating {key.lower()}: {e}")
+                for key in events:
+                    events[key] = [
+                        (remove_stoppages(moment, stoppages), player, club)
+                        for moment, player, club in events[key]
+                    ]
                 goals = events["Goals"]
                 red_cards = events["Red cards"]
                 yellow_cards = events["Yellow cards"]
