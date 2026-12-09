@@ -1,10 +1,10 @@
 from multiprocessing import Process
-from copy import deepcopy
 from functions import clear, catch_goals, catch_players, catch_red_cards
 from functions import catch_game_date, catch_game_time, catch_game_stadium
 from functions import catch_teams, catch_yellow_cards, final_result
 from functions import find_changes, treat_game_changes, treat_game_events
-from functions import treat_game_players
+from functions import treat_game_players, catch_added_time, match_time
+from functions import time_position
 from glob import glob
 from io import BytesIO
 from time import time
@@ -173,6 +173,32 @@ def scrape(competitions, min_year, max_year, files, max_time=60, cleaning=True):
                 print("Finished due timeout")
 
 
+def add_match_time(game, declared):
+    """
+    Adds the added time of each half and the total time to a game (see
+    functions.match_time), right after its result.
+
+    Args:
+        game (dict): The game, as in games.json.
+        declared (list): The added time of each half declared in the docket.
+
+    Returns:
+        dict: The game with the "Added time" and "Total time" keys.
+    """
+
+    added_time, total_time = match_time(game, declared)
+    result = dict()
+    for key, value in game.items():
+        if key in ("Added time", "Total time"):
+            continue
+        result[key] = value
+        if key == "Result":
+            result["Added time"] = added_time
+            result["Total time"] = total_time
+
+    return result
+
+
 def extract(competitions, min_year, max_year, cleaning=True):
     """
     Extracts game data from CSV files and generates summary files for each competition and year.
@@ -222,9 +248,16 @@ def extract(competitions, min_year, max_year, cleaning=True):
                 game += 1
                 if str(game).zfill(3) in exceptions[competition][year]:
                     if exceptions[competition][year][str(game).zfill(3)] != {}:
-                        games[str(game).zfill(3)] = exceptions[competition][year][
-                            str(game).zfill(3)
-                        ]
+                        try:
+                            with open(
+                                f"./raw/{competition}/{year}/CSVs/{str(game).zfill(3)}.csv"
+                            ) as f:
+                                declared = catch_added_time(f.read())
+                        except FileNotFoundError:
+                            declared = [0, 0]
+                        games[str(game).zfill(3)] = add_match_time(
+                            exceptions[competition][year][str(game).zfill(3)], declared
+                        )
                         summary.append(
                             [
                                 str(game).zfill(3),
@@ -310,6 +343,9 @@ def extract(competitions, min_year, max_year, cleaning=True):
                         "Yellow cards": yellow_cards,
                         "Red cards": red_cards,
                     }
+                    games[str(game).zfill(3)] = add_match_time(
+                        games[str(game).zfill(3)], catch_added_time(text)
+                    )
 
                     count_end = 0
                     summary.append(
@@ -374,6 +410,12 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
     """
     Updates the lineups data for each game in the specified competitions and years.
 
+    Each game is split in subgames by its substitutions and red cards. Every
+    subgame has the players on the field, the goals and yellow cards of each
+    club (with the minute since the subgame's beginning) and its duration. The
+    subgames' durations add up to the game's total time (see
+    functions.match_time).
+
     Args:
         competitions (list): A list of competition names and codes in the format [(name, code)].
         min_year (int): The minimum year.
@@ -382,12 +424,6 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
     """
 
     errors = list()
-    model = {
-        "Home": {"Squad": [], "Cards": [], "Goals": []},
-        "Away": {"Squad": [], "Cards": [], "Goals": []},
-        "Time": 0,
-    }
-
     for competition in competitions:
         competition = competition[0]
         for year in range(min_year, max_year + 1):
@@ -416,154 +452,135 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
 
                 home = games[game]["Home"]
                 away = games[game]["Away"]
-                result = games[game]["Result"]
-                date = games[game]["Date"]
-                time = games[game]["Time"]
-                stadium = games[game]["Stadium"]
                 players = games[game]["Players"]
-                red_cards, yellow_cards, goals, changes = [], [], [], []
                 if players[0][1] == players[-1][1]:
                     continue
 
+                if "Total time" in games[game]:
+                    added_time = games[game]["Added time"]
+                    total_time = games[game]["Total time"]
+                else:
+                    added_time, total_time = match_time(games[game], [0, 0])
+
                 game_players = treat_game_players(players, home, away)
-                changes = treat_game_changes(games[game]["Changes"], home, away)
+                changes = treat_game_changes(list(games[game]["Changes"]), home, away)
+                goals, red_cards, yellow_cards = [], [], []
                 try:
-                    goals = treat_game_events(games[game]["Goals"], home, away)
+                    goals = treat_game_events(list(games[game]["Goals"]), home, away)
                 except Exception as e:
                     errors.append(f"Treating goals: {e}")
 
                 try:
-                    red_cards = treat_game_events(games[game]["Red cards"], home, away)
+                    red_cards = treat_game_events(
+                        list(games[game]["Red cards"]), home, away
+                    )
                 except Exception as e:
                     errors.append(f"Treating red cards: {e}")
 
                 try:
                     yellow_cards = treat_game_events(
-                        games[game]["Yellow cards"], home, away
+                        list(games[game]["Yellow cards"]), home, away
                     )
                 except Exception as e:
                     errors.append(f"Treating yellow cards: {e}")
 
-                if len(red_cards) > 0:
-                    for i, red_card in enumerate(red_cards):
-                        red_card = list(red_card)
-                        club = red_card.pop()
-                        red_card.insert(0, club)
-                        red_card.insert(2, "")
-                        red_cards[i] = tuple(red_card)
+                # a red card is a substitution with no one coming in, unless it
+                # is shown at the end of the game (or after it)
+                breaks = changes + [
+                    (club, moment, "", player)
+                    for moment, player, club in red_cards
+                    if time_position(moment, added_time) < total_time
+                ]
+                breaks = sorted(breaks, key=lambda x: time_position(x[1], added_time))
+                positions = sorted(
+                    set(max(0, time_position(b[1], added_time)) for b in breaks)
+                )
+                positions = [position for position in positions if position > 0]
+                cuts = [0] + positions
+                cuts.append(max(total_time, cuts[-1] + 1))
 
-                changes += red_cards
-                changes = sorted(changes, key=lambda x: x[1])
                 squads[game] = {}
                 squads[game]["Summary"] = {
                     "Home": home,
                     "Away": away,
-                    "Result": result,
-                    "Date": date,
-                    "Time": time,
-                    "Stadium": stadium,
+                    "Result": games[game]["Result"],
+                    "Date": games[game]["Date"],
+                    "Time": games[game]["Time"],
+                    "Stadium": games[game]["Stadium"],
+                    "Added time": added_time,
+                    "Total time": cuts[-1],
                 }
-                squads[game][0] = deepcopy(model)
+
+                lineup = {"Home": [], "Away": []}
                 for player in players:
                     if player == list():
                         continue
-                    if player[1] == home:
-                        game_club = "Home"
-                    else:
-                        game_club = "Away"
-                    if len(squads[game][0][game_club]["Squad"]) == 11:
+                    side = "Home" if player[1] == home else "Away"
+                    if len(lineup[side]) == 11:
                         continue
-                    cod = re.findall("\d{6}", player[0])[0]
-                    squads[game][0][game_club]["Squad"].append(cod)
+                    lineup[side].append(re.findall("\d{6}", player[0])[0])
 
-                actual_minute = 0
-                changes_breaks = 0
-                for i, change in enumerate(changes):
-                    club, time, player_in, player_out = change
+                def player_code(club, number):
                     try:
-                        player_in = (
-                            game_players[club][player_in] if player_in != "" else ""
-                        )
+                        return game_players[club][number]
                     except KeyError:
                         errors.append(
-                            f"Can't find player {player_in} of {club} in {game} of {year}'s {competition}"
+                            f"Can't find player {number} of {club} in {game} of {year}'s {competition}"
                         )
-                    try:
-                        player_out = game_players[club][player_out]
-                    except KeyError:
-                        errors.append(
-                            f"Can't find player {player_out} of {club} in {game} of {year}'s {competition}"
-                        )
+                        return number
 
-                    club_side = "Home" if club == home else "Away"
-                    if time[0] != actual_minute:
-                        changes_breaks += 1
-                        squads[game][changes_breaks] = deepcopy(
-                            squads[game][changes_breaks - 1]
+                def apply_break(club, player_in, player_out):
+                    if club not in (home, away):
+                        errors.append(
+                            f"Can't find club {club} in {game} of {year}'s {competition}"
                         )
+                        return
+                    side = "Home" if club == home else "Away"
+                    player_out = player_code(club, player_out)
+                    if player_out not in lineup[side]:
+                        # a substitute or a replaced player may be sent off
                         if player_in != "":
-                            try:
-                                squads[game][changes_breaks][club_side]["Squad"].remove(
-                                    player_out
-                                )
-                                squads[game][changes_breaks][club_side]["Squad"].append(
-                                    player_in
-                                )
-                            except ValueError:
+                            errors.append(
+                                f"Can't change player {player_out} because he's already out of game {game} of {year}'s {competition}"
+                            )
+                        return
+                    lineup[side].remove(player_out)
+                    if player_in != "":
+                        lineup[side].append(player_code(club, player_in))
+
+                for club, moment, player_in, player_out in breaks:
+                    if time_position(moment, added_time) <= 0:
+                        apply_break(club, player_in, player_out)
+
+                for i in range(len(cuts) - 1):
+                    start, end = cuts[i], cuts[i + 1]
+                    for club, moment, player_in, player_out in breaks:
+                        if i > 0 and time_position(moment, added_time) == start:
+                            apply_break(club, player_in, player_out)
+
+                    subgame = {
+                        "Home": {
+                            "Squad": list(lineup["Home"]),
+                            "Cards": [],
+                            "Goals": [],
+                        },
+                        "Away": {
+                            "Squad": list(lineup["Away"]),
+                            "Cards": [],
+                            "Goals": [],
+                        },
+                        "Time": end - start,
+                    }
+                    for kind, events in (("Goals", goals), ("Cards", yellow_cards)):
+                        for moment, player, team in events:
+                            position = time_position(moment, added_time)
+                            if position > end or (position <= start and i > 0):
+                                continue
+                            if kind == "Goals" and player == "":
                                 errors.append(
-                                    f"Can't change player {player_out} because he's already out of game {game} of {year}'s {competition}"
+                                    f"Not found player whom score goal at {position}' on game between {home} and {away} in {year}'s {competition}"
                                 )
-                        elif (
-                            player_out
-                            in squads[game][changes_breaks][club_side]["Squad"]
-                        ):
-                            try:
-                                squads[game][changes_breaks][club_side]["Squad"].remove(
-                                    player_out
-                                )
-                            except ValueError:
-                                errors.append(
-                                    f"Can't change player {player_out} because he's already out of game {game} of {year}'s {competition}"
-                                )
-
-                        squads[game][changes_breaks - 1]["Time"] = (
-                            time[0] - actual_minute
-                        )
-                        squads[game][changes_breaks]["Home"]["Cards"] = list()
-                        squads[game][changes_breaks]["Home"]["Goals"] = list()
-                        squads[game][changes_breaks]["Away"]["Cards"] = list()
-                        squads[game][changes_breaks]["Away"]["Goals"] = list()
-                        for goal in goals:
-                            minute, player, team = goal
-                            if minute[0] > actual_minute and minute[0] <= time[0]:
-                                if player == "":
-                                    errors.append(
-                                        f"Not found player whom score goal at {minute[0]}' on game between {home} and {away} in {year}'s {competition}"
-                                    )
-                                else:
-                                    try:
-                                        player = game_players[team][player]
-                                    except KeyError:
-                                        errors.append(
-                                            f"Not found player {player} from {team} on game {game} of {year}'s {competition}"
-                                        )
-
-                                if team == home:
-                                    squads[game][changes_breaks - 1]["Home"][
-                                        "Goals"
-                                    ].append(
-                                        ((minute[0] - actual_minute, minute[1]), player)
-                                    )
-                                else:
-                                    squads[game][changes_breaks - 1]["Away"][
-                                        "Goals"
-                                    ].append(
-                                        ((minute[0] - actual_minute, minute[1]), player)
-                                    )
-
-                        for card in yellow_cards:
-                            minute, player, team = card
-                            if minute[0] > actual_minute and minute[0] <= time[0]:
+                            elif team in (home, away):
                                 try:
                                     player = game_players[team][player]
                                 except KeyError:
@@ -571,89 +588,12 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
                                         f"Not found player {player} from {team} on game {game} of {year}'s {competition}"
                                     )
 
-                                if team == home:
-                                    squads[game][changes_breaks - 1]["Home"][
-                                        "Cards"
-                                    ].append(
-                                        ((minute[0] - actual_minute, minute[1]), player)
-                                    )
-                                else:
-                                    squads[game][changes_breaks - 1]["Away"][
-                                        "Cards"
-                                    ].append(
-                                        ((minute[0] - actual_minute, minute[1]), player)
-                                    )
+                            side = "Home" if team == home else "Away"
+                            subgame[side][kind].append(
+                                ((position - start, moment[2]), player)
+                            )
 
-                        if i == len(changes) - 1:
-                            squads[game][changes_breaks]["Time"] = 90 - time[0]
-                            for goal in goals:
-                                minute, player, team = goal
-                                if minute[0] > time[0]:
-                                    try:
-                                        player = game_players[team][player]
-                                    except KeyError:
-                                        errors.append(
-                                            f"Not found player {player} from {team} on game {game} of {year}'s {competition}"
-                                        )
-
-                                    if team == home:
-                                        squads[game][changes_breaks]["Home"][
-                                            "Goals"
-                                        ].append(((90 - time[0], time[1]), player))
-                                    else:
-                                        squads[game][changes_breaks]["Away"][
-                                            "Goals"
-                                        ].append(((90 - time[0], time[1]), player))
-
-                            for card in yellow_cards:
-                                minute, player, team = card
-                                if minute[0] > time[0]:
-                                    try:
-                                        player = game_players[team][player]
-                                    except KeyError:
-                                        errors.append(
-                                            f"Not found player {player} from {team} on game {game} of {year}'s {competition}"
-                                        )
-
-                                    if team == home:
-                                        squads[game][changes_breaks]["Home"][
-                                            "Cards"
-                                        ].append(((90 - time[0], time[1]), player))
-                                    else:
-                                        squads[game][changes_breaks]["Away"][
-                                            "Cards"
-                                        ].append(((90 - time[0], time[1]), player))
-
-                    else:
-                        if player_in != "":
-                            try:
-                                squads[game][changes_breaks][club_side]["Squad"].remove(
-                                    player_out
-                                )
-                                squads[game][changes_breaks][club_side]["Squad"].append(
-                                    player_in
-                                )
-                            except ValueError:
-                                errors.append(
-                                    f"Can't change player {player_out} because he's already out of game {game} of {year}'s {competition}"
-                                )
-                        elif (
-                            player_out
-                            in squads[game][changes_breaks][club_side]["Squad"]
-                        ):
-                            try:
-                                squads[game][changes_breaks][club_side]["Squad"].remove(
-                                    player_out
-                                )
-                            except ValueError:
-                                errors.append(
-                                    f"Can't change player {player_out} because he's already out of game {game} of {year}'s {competition}"
-                                )
-
-                        if i == len(changes) - 1:
-                            squads[game][changes_breaks]["Time"] = 90 - time[0]
-
-                    actual_minute = time[0]
+                    squads[game][i] = subgame
 
             with open(f"./processed/{competition}_{year}_squads.json", "w") as f:
                 json.dump(squads, f)
