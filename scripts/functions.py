@@ -379,8 +379,11 @@ def catch_yellow_cards(text):
     """
     text = text[text.find("Cartões Amarelos") : text.find("Cartões Vermelhos")]
     text = text.replace("'", "")
+    # cards in the interval are written as '-INT'
+    text = re.sub(r"(^|\n)\"?-\s*INT\s*", r"\g<1>45:00 INT", text)
     return re.findall(
-        "\+*\d+[:\d+]*\s*\dT\s*\d+\s*[a-zA-ZÀ-ÿ\-\. 0-9]+(?:\/[A-Z]{2})?", text
+        "\+*\d+[:\d+]*\s*(?:\dT|INT)\s*\d+\s*[a-zA-ZÀ-ÿ\-\. 0-9]+(?:\/[A-Z]{2})?",
+        text,
     )
 
 
@@ -396,8 +399,10 @@ def catch_red_cards(text):
     """
     text = text[text.find("Cartões Vermelhos") : text.find("Ocorrências / Observações")]
     text = text.replace("'", "")
+    # cards in the interval are written as '-INT'
+    text = re.sub(r"(^|\n)\"?-\s*INT\s*", r"\g<1>45:00 INT", text)
     return re.findall(
-        "\+*\d+[:\d+]*\s*\dT\s*\d+\s*[a-zA-ZÀ-ÿ\-\. 0-9]+\/[A-Z]{2}", text
+        "\+*\d+[:\d+]*\s*(?:\dT|INT)\s*\d+\s*[a-zA-ZÀ-ÿ\-\. 0-9]+\/[A-Z]{2}", text
     )
 
 
