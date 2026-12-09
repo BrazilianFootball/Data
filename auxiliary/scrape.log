@@ -1458,3 +1458,110 @@
 
 -------------------------------------------------------------------------------------
 
+2026-12-09 09:26:16 [Scraping] - Beginning docket scraping.
+2026-12-09 09:33:28 [Scraping] - Docket scraping complete.
+                                   [INFO] 1745 dockets addeds.
+2026-12-09 09:33:28 [Extract]  - Beginning info extract.
+2026-12-09 09:33:33 [Extract]  - Info extract complete.
+                                   [INFO] 13 games failed.
+2026-12-09 09:33:33 [Lineups]  - Beginning lineups treatment.
+2026-12-09 09:33:35 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 09:36:23 [Extract]  - Beginning info extract.
+2026-12-09 09:36:26 [Extract]  - Info extract complete.
+                                   [INFO] 2 games failed.
+2026-12-09 09:36:26 [Lineups]  - Beginning lineups treatment.
+2026-12-09 09:36:28 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 09:52:04 [Extract]  - Beginning info extract.
+2026-12-09 09:52:45 [Extract]  - Info extract complete.
+                                   [INFO] 7 games failed.
+2026-12-09 09:52:45 [Lineups]  - Beginning lineups treatment.
+2026-12-09 09:53:04 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 10:06:31 [Extract]  - Beginning info extract.
+2026-12-09 10:07:06 [Extract]  - Info extract complete.
+                                   [INFO] 7 games failed.
+2026-12-09 10:07:06 [Lineups]  - Beginning lineups treatment.
+2026-12-09 10:07:24 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 10:33:50 [Extract]  - Beginning info extract.
+2026-12-09 10:34:37 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 10:34:37 [Lineups]  - Beginning lineups treatment.
+2026-12-09 10:34:54 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 10:38:41 [Extract]  - Beginning info extract.
+2026-12-09 10:39:35 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 10:39:35 [Lineups]  - Beginning lineups treatment.
+2026-12-09 10:39:56 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 10:41:33 [Extract]  - Beginning info extract.
+2026-12-09 10:42:27 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 10:42:27 [Lineups]  - Beginning lineups treatment.
+2026-12-09 10:42:47 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 10:44:59 [Extract]  - Beginning info extract.
+2026-12-09 10:45:51 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 10:45:51 [Lineups]  - Beginning lineups treatment.
+2026-12-09 10:46:13 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 11:00:50 [Extract]  - Beginning info extract.
+2026-12-09 11:00:54 [Extract]  - Info extract complete.
+                                   [INFO] Sucess!
+2026-12-09 11:00:54 [Lineups]  - Beginning lineups treatment.
+2026-12-09 11:00:56 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 11:00:58 [Extract]  - Beginning info extract.
+2026-12-09 11:00:58 [Extract]  - Info extract complete.
+                                   [INFO] Sucess!
+2026-12-09 11:00:58 [Lineups]  - Beginning lineups treatment.
+2026-12-09 11:00:58 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 11:01:17 [Extract]  - Beginning info extract.
+2026-12-09 11:02:09 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 11:02:09 [Lineups]  - Beginning lineups treatment.
+2026-12-09 11:02:27 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 11:03:47 [Extract]  - Beginning info extract.
+2026-12-09 11:04:24 [Extract]  - Info extract complete.
+                                   [INFO] 1 game failed.
+2026-12-09 11:04:24 [Lineups]  - Beginning lineups treatment.
+2026-12-09 11:04:39 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+
+2026-12-09 11:04:44 [Extract]  - Beginning info extract.
+2026-12-09 11:04:44 [Extract]  - Info extract complete.
+                                   [INFO] Sucess!
+2026-12-09 11:04:44 [Lineups]  - Beginning lineups treatment.
+2026-12-09 11:04:44 [Lineups]  - Lineups complete.
+
+-------------------------------------------------------------------------------------
+

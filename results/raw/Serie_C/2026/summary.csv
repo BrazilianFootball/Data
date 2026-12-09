@@ -1,0 +1,217 @@
+Game,Home,Away,Date,Time,Stadium
+001,Inter de Limeira / SP,Floresta / CE,05/04/2026,17:00,Major José Levy Sobrinho / Limeira
+002,Ituano / SP,Anápolis / GO,05/04/2026,17:00,Novelli Junior / Itu
+003,Brusque / SC,Caxias / RS,04/04/2026,18:00,Augusto Bauer / Brusque
+004,Confiança / SE,Amazonas / AM,05/04/2026,19:00,Lourival Baptista / Aracaju
+005,Maranhão / MA,Guarani / SP,04/04/2026,17:00,Governador João Castelo / Sao Luis
+006,Volta Redonda / RJ,Paysandu / PA,05/04/2026,19:00,Sylvio Raulino de Oliveira / Volta Redonda
+007,Maringá / PR,Ferroviária / SP,04/04/2026,19:30,Willie Davids / Maringa
+008,Ypiranga / RS,Figueirense / SC,06/04/2026,20:00,Colosso da Lagoa / Erechim
+009,Santa Cruz / PE,Itabaiana / SE,06/04/2026,20:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+010,Botafogo Pb / PB,Barra / SC,04/04/2026,19:30,José Américo de Almeida Filho / Joao Pessoa
+011,Ferroviária / SP,Botafogo Pb / PB,11/04/2026,20:00,Ademar Pereira de Barros / Araraquara
+012,Guarani / SP,Volta Redonda / RJ,12/04/2026,18:30,Brinco de Ouro da Princesa / Campinas
+013,Figueirense / SC,Maringá / PR,13/04/2026,20:00,Orlando Scarpelli / Florianopolis
+014,Itabaiana / SE,Ypiranga / RS,12/04/2026,19:00,Etelvino Mendonça / Itabaiana
+015,Floresta / CE,Santa Cruz / PE,11/04/2026,17:00,Horácio Domingos de Sousa / Horizonte
+016,Anápolis / GO,Inter de Limeira / SP,12/04/2026,17:00,Jonas Ferreira Duarte / Anapolis
+017,Caxias / RS,Confiança / SE,12/04/2026,17:00,Centenário / Rosario do Sul
+018,Barra / SC,Maranhão / MA,11/04/2026,20:00,Arena Barra FC / Itajai
+019,Paysandu / PA,Brusque / SC,12/04/2026,17:00,Leônidas Sobré de Castro / Belem
+020,Amazonas / AM,Ituano / SP,12/04/2026,19:00,Carlos Zamith / Manaus
+021,Inter de Limeira / SP,Ituano / SP,18/04/2026,17:00,Major José Levy Sobrinho / Limeira
+022,Guarani / SP,Itabaiana / SE,19/04/2026,16:30,Brinco de Ouro da Princesa / Campinas
+023,Figueirense / SC,Botafogo Pb / PB,19/04/2026,18:30,Orlando Scarpelli / Florianopolis
+024,Confiança / SE,Santa Cruz / PE,18/04/2026,16:00,Lourival Baptista / Aracaju
+025,Floresta / CE,Ferroviária / SP,20/04/2026,20:00,Horácio Domingos de Sousa / Horizonte
+026,Volta Redonda / RJ,Caxias / RS,18/04/2026,18:15,Sylvio Raulino de Oliveira / Volta Redonda
+027,Maringá / PR,Brusque / SC,20/04/2026,20:00,Willie Davids / Maringa
+028,Ypiranga / RS,Anápolis / GO,18/04/2026,19:30,Colosso da Lagoa / Erechim
+029,Paysandu / PA,Barra / SC,18/04/2026,18:30,Leônidas Sobré de Castro / Belem
+030,Amazonas / AM,Maranhão / MA,18/04/2026,20:30,Carlos Zamith / Manaus
+031,Ferroviária / SP,Guarani / SP,27/04/2026,20:00,Ademar Pereira de Barros / Araraquara
+032,Ituano / SP,Maringá / PR,26/04/2026,19:00,Novelli Junior / Itu
+033,Brusque / SC,Confiança / SE,25/04/2026,17:00,Augusto Bauer / Brusque
+034,Itabaiana / SE,Paysandu / PA,25/04/2026,17:00,Etelvino Mendonça / Itabaiana
+035,Maranhão / MA,Volta Redonda / RJ,25/04/2026,19:30,Governador João Castelo / Sao Luis
+036,Anápolis / GO,Figueirense / SC,26/04/2026,17:00,Jonas Ferreira Duarte / Anapolis
+037,Caxias / RS,Ypiranga / RS,27/04/2026,20:00,Francisco Stédile / Caxias do Sul
+038,Barra / SC,Inter de Limeira / SP,26/04/2026,17:00,Arena Barra FC / Itajai
+039,Santa Cruz / PE,Amazonas / AM,26/04/2026,16:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+040,Botafogo Pb / PB,Floresta / CE,25/04/2026,19:30,José Américo de Almeida Filho / Joao Pessoa
+041,Ferroviária / SP,Anápolis / GO,03/05/2026,17:00,Ademar Pereira de Barros / Araraquara
+042,Guarani / SP,Santa Cruz / PE,02/05/2026,17:00,Brinco de Ouro da Princesa / Campinas
+043,Figueirense / SC,Barra / SC,04/05/2026,20:00,Orlando Scarpelli / Florianopolis
+044,Confiança / SE,Inter de Limeira / SP,02/05/2026,19:00,Lourival Baptista / Aracaju
+045,Floresta / CE,Maranhão / MA,04/05/2026,20:00,Horácio Domingos de Sousa / Horizonte
+046,Volta Redonda / RJ,Brusque / SC,03/05/2026,17:00,Sylvio Raulino de Oliveira / Volta Redonda
+047,Maringá / PR,Itabaiana / SE,03/05/2026,19:00,Willie Davids / Maringa
+048,Ypiranga / RS,Ituano / SP,05/05/2026,15:00,Colosso da Lagoa / Erechim
+049,Paysandu / PA,Botafogo Pb / PB,03/05/2026,19:00,Leônidas Sobré de Castro / Belem
+050,Amazonas / AM,Caxias / RS,03/05/2026,17:00,Carlos Zamith / Manaus
+051,Inter de Limeira / SP,Santa Cruz / PE,11/05/2026,20:00,Major José Levy Sobrinho / Limeira
+052,ITUANO / SP,Confiança / SE,10/05/2026,19:30,Novelli Junior / Itu
+053,Brusque / SC,Ypiranga / RS,10/05/2026,19:30,Augusto Bauer / Brusque
+054,Itabaiana / SE,Floresta / CE,09/05/2026,17:00,Etelvino Mendonça / Itabaiana
+055,Maranhão / MA,Botafogo Pb / PB,09/05/2026,18:00,Governador João Castelo / Sao Luis
+056,Volta Redonda / RJ,Ferroviária / SP,10/05/2026,17:00,Sylvio Raulino de Oliveira / Volta Redonda
+057,Maringá / PR,Guarani / SP,11/05/2026,20:00,Willie Davids / Maringa
+058,Barra / SC,Caxias / RS,10/05/2026,17:00,Arena Barra FC / Itajai
+059,Paysandu / PA,Anápolis / GO,09/05/2026,17:00,Leônidas Sobré de Castro / Belem
+060,Amazonas / AM,Figueirense / SC,10/05/2026,17:00,Carlos Zamith / Manaus
+061,Ferroviária / SP,Brusque / SC,17/05/2026,16:00,Ademar Pereira de Barros / Araraquara
+062,Guarani / SP,ITUANO / SP,17/05/2026,18:30,Brinco de Ouro da Princesa / Campinas
+063,Figueirense / SC,Itabaiana / SE,16/05/2026,19:30,Orlando Scarpelli / Florianopolis
+064,Confiança / SE,Maranhão / MA,18/05/2026,20:00,Lourival Baptista / Aracaju
+065,Floresta / CE,Amazonas / AM,16/05/2026,19:30,Horácio Domingos de Sousa / Horizonte
+066,Anápolis / GO,Barra / SC,17/05/2026,18:00,Jonas Ferreira Duarte / Anapolis
+067,Caxias / RS,Paysandu / PA,17/05/2026,16:00,Francisco Stédile / Caxias do Sul
+068,Ypiranga / RS,Maringá / PR,16/05/2026,17:00,Colosso da Lagoa / Erechim
+069,Santa Cruz / PE,Volta Redonda / RJ,16/05/2026,17:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+070,Botafogo Pb / PB,Inter de Limeira / SP,18/05/2026,20:00,José Américo de Almeida Filho / Joao Pessoa
+071,Inter de Limeira / SP,Itabaiana / SE,24/05/2026,16:30,Major José Levy Sobrinho / Limeira
+072,ITUANO / SP,Botafogo Pb / PB,25/05/2026,20:00,Novelli Junior / Itu
+073,Brusque / SC,Anápolis / GO,24/05/2026,16:30,Augusto Bauer / Brusque
+074,Confiança / SE,Figueirense / SC,24/05/2026,18:00,Lourival Baptista / Aracaju
+075,Maranhão / MA,Caxias / RS,23/05/2026,19:30,Governador João Castelo / Sao Luis
+076,Volta Redonda / RJ,Ypiranga / RS,24/05/2026,19:00,Sylvio Raulino de Oliveira / Volta Redonda
+077,Maringá / PR,Santa Cruz / PE,23/05/2026,19:30,Willie Davids / Maringa
+078,Barra / SC,Guarani / SP,23/05/2026,17:00,Arena Barra FC / Itajai
+079,Paysandu / PA,Floresta / CE,25/05/2026,20:00,Leônidas Sobré de Castro / Belem
+080,Amazonas / AM,Ferroviária / SP,24/05/2026,16:30,Carlos Zamith / Manaus
+081,Inter de Limeira / SP,Ypiranga / RS,31/05/2026,16:00,Major José Levy Sobrinho / Limeira
+082,Guarani / SP,Amazonas / AM,31/05/2026,16:00,Brinco de Ouro da Princesa / Campinas
+083,Figueirense / SC,Paysandu / PA,31/05/2026,20:30,Orlando Scarpelli / Florianopolis
+084,Itabaiana / SE,Volta Redonda / RJ,30/05/2026,17:00,Etelvino Mendonça / Itabaiana
+085,Floresta / CE,Confiança / SE,30/05/2026,17:00,Presidente Vargas / Fortaleza
+086,Anápolis / GO,Maranhão / MA,31/05/2026,18:30,Jonas Ferreira Duarte / Anapolis
+087,Caxias / RS,ITUANO / SP,30/05/2026,19:30,Francisco Stédile / Caxias do Sul
+088,Barra / SC,Brusque / SC,01/06/2026,20:00,Arena Barra FC / Itajai
+089,Santa Cruz / PE,Ferroviária / SP,31/05/2026,16:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+090,Botafogo Pb / PB,Maringá / PR,30/05/2026,18:00,José Américo de Almeida Filho / Joao Pessoa
+091,Ferroviária / SP,Barra / SC,15/06/2026,20:30,Carlos Colnaghi / Capivari
+092,Guarani / SP,Caxias / RS,13/06/2026,11:00,Brinco de Ouro da Princesa / Campinas
+093,Brusque / SC,Santa Cruz / PE,14/06/2026,11:00,Augusto Bauer / Brusque
+094,Itabaiana / SE,ITUANO / SP,14/06/2026,16:30,Etelvino Mendonça / Itabaiana
+095,Floresta / CE,Figueirense / SC,14/06/2026,19:30,Presidente Vargas / Fortaleza
+096,Volta Redonda / RJ,Confiança / SE,14/06/2026,19:30,Sylvio Raulino de Oliveira / Volta Redonda
+097,Maringá / PR,Maranhão / MA,15/06/2026,19:30,Willie Davids / Maringa
+098,Ypiranga / RS,Botafogo Pb / PB,15/06/2026,20:30,Colosso da Lagoa / Erechim
+099,Paysandu / PA,Inter de Limeira / SP,14/06/2026,16:00,Leônidas Sobré de Castro / Belem
+100,Amazonas / AM,Anápolis / GO,13/06/2026,16:00,Ismael Benigno / Manaus
+101,Ferroviária / SP,Inter de Limeira / SP,21/06/2026,18:30,Ademar Pereira de Barros / Araraquara
+102,ITUANO / SP,Figueirense / SC,20/06/2026,20:30,Novelli Junior / Itu
+103,Brusque / SC,Floresta / CE,21/06/2026,16:00,Augusto Bauer / Brusque
+104,Confiança / SE,Guarani / SP,22/06/2026,19:30,Lourival Baptista / Aracaju
+105,Maranhão / MA,Paysandu / PA,20/06/2026,21:00,Governador João Castelo / Sao Luis
+106,Anápolis / GO,Itabaiana / SE,20/06/2026,16:30,Jonas Ferreira Duarte / Anapolis
+107,Caxias / RS,Maringá / PR,21/06/2026,11:00,Francisco Stédile / Caxias do Sul
+108,Barra / SC,Amazonas / AM,21/06/2026,18:30,Arena Barra FC / Itajai
+109,Santa Cruz / PE,Ypiranga / RS,20/06/2026,19:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+110,Botafogo Pb / PB,Volta Redonda / RJ,20/06/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+111,Inter de Limeira / SP,Maringá / PR,27/06/2026,11:00,Major José Levy Sobrinho / Limeira
+112,ITUANO / SP,Maranhão / MA,28/06/2026,20:30,Novelli Junior / Itu
+113,Figueirense / SC,Guarani / SP,28/06/2026,11:00,Orlando Scarpelli / Florianopolis
+114,Itabaiana / SE,Ferroviária / SP,27/06/2026,19:00,Etelvino Mendonça / Itabaiana
+115,Floresta / CE,Barra / SC,27/06/2026,16:00,Presidente Vargas / Fortaleza
+116,Volta Redonda / RJ,Amazonas / AM,30/06/2026,20:30,Sylvio Raulino de Oliveira / Volta Redonda
+117,Caxias / RS,Anápolis / GO,30/06/2026,19:30,Francisco Stédile / Caxias do Sul
+118,Ypiranga / RS,Confiança / SE,28/06/2026,20:30,Colosso da Lagoa / Erechim
+119,Paysandu / PA,Santa Cruz / PE,27/06/2026,17:00,Leônidas Sobré de Castro / Belem
+120,Botafogo Pb / PB,Brusque / SC,30/06/2026,20:30,José Américo de Almeida Filho / Joao Pessoa
+121,Ferroviária / SP,Caxias / RS,04/07/2026,20:30,Ademar Pereira de Barros / Araraquara
+122,Guarani / SP,Floresta / CE,04/07/2026,20:30,Brinco de Ouro da Princesa / Campinas
+123,Brusque / SC,Figueirense / SC,06/07/2026,19:00,Augusto Bauer / Brusque
+124,Confiança / SE,Barra / SC,04/07/2026,19:00,Lourival Baptista / Aracaju
+125,Maranhão / MA,Inter de Limeira / SP,04/07/2026,17:00,Governador João Castelo / Sao Luis
+126,Anápolis / GO,Botafogo Pb / PB,05/07/2026,21:00,Jonas Ferreira Duarte / Anapolis
+127,Maringá / PR,Volta Redonda / RJ,04/07/2026,19:00,Willie Davids / Maringa
+128,Ypiranga / RS,Paysandu / PA,05/07/2026,11:00,Colosso da Lagoa / Erechim
+129,Santa Cruz / PE,ITUANO / SP,04/07/2026,19:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+130,Amazonas / AM,Itabaiana / SE,06/07/2026,21:00,Carlos Zamith / Manaus
+131,Inter de Limeira / SP,Amazonas / AM,12/07/2026,11:00,Major José Levy Sobrinho / Limeira
+132,ITUANO / SP,Ferroviária / SP,12/07/2026,16:00,Novelli Junior / Itu
+133,Figueirense / SC,Volta Redonda / RJ,13/07/2026,20:30,Orlando Scarpelli / Florianopolis
+134,Itabaiana / SE,Brusque / SC,13/07/2026,19:30,Etelvino Mendonça / Itabaiana
+135,Maranhão / MA,Ypiranga / RS,12/07/2026,16:00,Governador João Castelo / Sao Luis
+136,Anápolis / GO,Maringá / PR,12/07/2026,16:00,Jonas Ferreira Duarte / Anapolis
+137,Caxias / RS,Floresta / CE,11/07/2026,11:00,Francisco Stédile / Caxias do Sul
+138,Barra / SC,Santa Cruz / PE,12/07/2026,11:00,Arena Barra FC / Itajai
+139,Paysandu / PA,Guarani / SP,12/07/2026,16:00,Leônidas Sobré de Castro / Belem
+140,Botafogo Pb / PB,Confiança / SE,12/07/2026,19:30,José Américo de Almeida Filho / Joao Pessoa
+141,Ferroviária / SP,Maranhão / MA,25/07/2026,17:00,Ademar Pereira de Barros / Araraquara
+142,Guarani / SP,Inter de Limeira / SP,27/07/2026,20:00,Brinco de Ouro da Princesa / Campinas
+143,Brusque / SC,ITUANO / SP,26/07/2026,16:00,Augusto Bauer / Brusque
+144,Confiança / SE,Itabaiana / SE,25/07/2026,18:30,Lourival Baptista / Aracaju
+145,Floresta / CE,Maringá / PR,27/07/2026,20:00,Presidente Vargas / Fortaleza
+146,Volta Redonda / RJ,Anápolis / GO,25/07/2026,19:00,Sylvio Raulino de Oliveira / Volta Redonda
+147,Caxias / RS,Botafogo Pb / PB,26/07/2026,18:30,Francisco Stédile / Caxias do Sul
+148,Ypiranga / RS,Barra / SC,26/07/2026,16:00,Colosso da Lagoa / Erechim
+149,Santa Cruz / PE,Figueirense / SC,25/07/2026,17:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+150,Amazonas / AM,Paysandu / PA,26/07/2026,20:30,Carlos Zamith / Manaus
+151,Inter de Limeira / SP,Volta Redonda / RJ,08/08/2026,19:30,Major José Levy Sobrinho / Limeira
+152,ITUANO / SP,Barra / SC,08/08/2026,19:30,Novelli Junior / Itu
+153,Figueirense / SC,Ferroviária / SP,08/08/2026,17:00,Orlando Scarpelli / Florianopolis
+154,Itabaiana / SE,Caxias / RS,09/08/2026,18:30,Etelvino Mendonça / Itabaiana
+155,Maranhão / MA,Brusque / SC,09/08/2026,18:30,Governador João Castelo / Sao Luis
+156,Anápolis / GO,Guarani / SP,10/08/2026,20:00,Jonas Ferreira Duarte / Anapolis
+157,Maringá / PR,Amazonas / AM,09/08/2026,16:00,Willie Davids / Maringa
+158,Ypiranga / RS,Floresta / CE,09/08/2026,16:00,Colosso da Lagoa / Erechim
+159,Paysandu / PA,Confiança / SE,10/08/2026,20:00,Leônidas Sobré de Castro / Belem
+160,Botafogo Pb / PB,Santa Cruz / PE,08/08/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+161,Ferroviária / SP,Paysandu / PA,17/08/2026,20:00,Ademar Pereira de Barros / Araraquara
+162,Guarani / SP,Ypiranga / RS,17/08/2026,20:00,Brinco de Ouro da Princesa / Campinas
+163,Brusque / SC,Inter de Limeira / SP,15/08/2026,19:30,Augusto Bauer / Brusque
+164,Confiança / SE,Maringá / PR,16/08/2026,18:30,Lourival Baptista / Aracaju
+165,Floresta / CE,Anápolis / GO,16/08/2026,16:00,Presidente Vargas / Fortaleza
+166,Volta Redonda / RJ,ITUANO / SP,15/08/2026,17:00,Sylvio Raulino de Oliveira / Volta Redonda
+167,Caxias / RS,Figueirense / SC,16/08/2026,16:00,Francisco Stédile / Caxias do Sul
+168,Barra / SC,Itabaiana / SE,16/08/2026,18:30,Arena Barra FC / Itajai
+169,Santa Cruz / PE,Maranhão / MA,15/08/2026,19:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+170,Amazonas / AM,Botafogo Pb / PB,15/08/2026,17:00,Carlos Zamith / Manaus
+171,Inter de Limeira / SP,Figueirense / SC,23/08/2026,16:00,Major José Levy Sobrinho / Limeira
+172,ITUANO / SP,Paysandu / PA,22/08/2026,17:00,Novelli Junior / Itu
+173,Brusque / SC,Amazonas / AM,23/08/2026,16:00,Augusto Bauer / Brusque
+174,Confiança / SE,Anápolis / GO,22/08/2026,19:30,Lourival Baptista / Aracaju
+175,Maranhão / MA,Itabaiana / SE,23/08/2026,18:30,Governador João Castelo / Sao Luis
+176,Volta Redonda / RJ,Floresta / CE,22/08/2026,17:00,Sylvio Raulino de Oliveira / Volta Redonda
+177,Maringá / PR,Barra / SC,23/08/2026,16:00,Willie Davids / Maringa
+178,Ypiranga / RS,Ferroviária / SP,23/08/2026,18:30,Colosso da Lagoa / Erechim
+179,Santa Cruz / PE,Caxias / RS,22/08/2026,19:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+180,Botafogo Pb / PB,Guarani / SP,22/08/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+181,Ferroviária / SP,Confiança / SE,29/08/2026,17:00,Ademar Pereira de Barros / Araraquara
+182,Guarani / SP,Brusque / SC,29/08/2026,17:00,Brinco de Ouro da Princesa / Campinas
+183,Figueirense / SC,Maranhão / MA,29/08/2026,17:00,Orlando Scarpelli / Florianopolis
+184,Itabaiana / SE,Botafogo Pb / PB,29/08/2026,17:00,Etelvino Mendonça / Itabaiana
+185,Floresta / CE,ITUANO / SP,29/08/2026,17:00,Presidente Vargas / Fortaleza
+186,Anápolis / GO,Santa Cruz / PE,29/08/2026,17:00,Jonas Ferreira Duarte / Anapolis
+187,Caxias / RS,Inter de Limeira / SP,29/08/2026,17:00,Francisco Stédile / Caxias do Sul
+188,Barra / SC,Volta Redonda / RJ,29/08/2026,17:00,Arena Barra FC / Itajai
+189,Paysandu / PA,Maringá / PR,29/08/2026,17:00,Olímpico do Pará / Belem
+190,Amazonas / AM,Ypiranga / RS,29/08/2026,17:00,Carlos Zamith / Manaus
+191,Santa Cruz / PE,Botafogo Pb / PB,06/09/2026,18:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+192,Floresta / CE,Maringá / PR,06/09/2026,16:00,Presidente Vargas / Fortaleza
+193,Paysandu / PA,Brusque / SC,07/09/2026,18:00,Olímpico do Pará / Belem
+194,Inter de Limeira / SP,Ferroviária / SP,05/09/2026,17:00,Major José Levy Sobrinho / Limeira
+195,Botafogo Pb / PB,Floresta / CE,12/09/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+196,Maringá / PR,Santa Cruz / PE,12/09/2026,19:30,Willie Davids / Maringa
+197,Brusque / SC,Inter de Limeira / SP,13/09/2026,18:30,Augusto Bauer / Brusque
+198,Ferroviária / SP,Paysandu / PA,13/09/2026,16:00,Ademar Pereira de Barros / Araraquara
+199,Maringá / PR,Botafogo Pb / PB,19/09/2026,17:00,Willie Davids / Maringa
+200,Santa Cruz / PE,Floresta / CE,20/09/2026,16:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+201,Ferroviária / SP,Brusque / SC,20/09/2026,18:30,Ademar Pereira de Barros / Araraquara
+202,Paysandu / PA,Inter de Limeira / SP,20/09/2026,18:30,Leônidas Sobré de Castro / Belem
+203,Botafogo Pb / PB,Maringá / PR,26/09/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+204,Floresta / CE,Santa Cruz / PE,26/09/2026,17:00,Presidente Vargas / Fortaleza
+205,Brusque / SC,Ferroviária / SP,27/09/2026,18:30,Augusto Bauer / Brusque
+206,Inter de Limeira / SP,Paysandu / PA,26/09/2026,19:30,Major José Levy Sobrinho / Limeira
+207,Floresta / CE,Botafogo Pb / PB,03/10/2026,17:00,Presidente Vargas / Fortaleza
+208,Santa Cruz / PE,Maringá / PR,03/10/2026,17:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+209,Inter de Limeira / SP,Brusque / SC,03/10/2026,19:30,Major José Levy Sobrinho / Limeira
+210,Paysandu / PA,Ferroviária / SP,03/10/2026,19:30,Leônidas Sobré de Castro / Belem
+211,Botafogo Pb / PB,Santa Cruz / PE,10/10/2026,17:00,José Américo de Almeida Filho / Joao Pessoa
+212,Maringá / PR,Floresta / CE,10/10/2026,17:00,Willie Davids / Maringa
+213,Brusque / SC,Paysandu / PA,11/10/2026,15:00,Augusto Bauer / Brusque
+214,Ferroviária / SP,Inter de Limeira / SP,11/10/2026,15:20,Ademar Pereira de Barros / Araraquara
+215,Maringá / PR,Ferroviária / SP,17/10/2026,17:00,Willie Davids / Maringa
+216,Ferroviária / SP,Maringá / PR,24/10/2026,17:00,Ademar Pereira de Barros / Araraquara

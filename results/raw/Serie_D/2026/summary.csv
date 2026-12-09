@@ -1,0 +1,611 @@
+Game,Home,Away,Date,Time,Stadium
+001,Manaus / AM,Sampaio / RR,04/04/2026,18:00,Arena da Amazônia / Manaus
+002,Monte Roraima / RR,Nacional / AM,04/04/2026,18:00,Flamarion Vasconcelos / Boa Vista
+003,São Raimundo / RR,Manauara / AM,05/04/2026,18:00,Flamarion Vasconcelos / Boa Vista
+004,Guaporé F.c. / RO,Independência / AC,04/04/2026,17:00,Estádio José Ângelo Cassol / Rolim de Moura
+005,Galvez / AC,Araguaina Futebol E Regatas / TO,04/04/2026,20:00,Antonio Aquino Lopes / Rio Branco
+006,Humaitá / AC,Gazin Porto Velho / RO,05/04/2026,18:00,Arena da Floresta / Rio Branco
+007,Aparecidense / GO,Gama / DF,04/04/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+008,Brasiliense / DF,Primavera Atlético Clube / MT,05/04/2026,16:00,Elmo Serejo Farias / Brasilia
+009,Inhumas E. C. / GO,Luverdense / MT,04/04/2026,18:30,Zico Brandão / Inhumas
+010,Ceilândia / DF,Mixto / MT,05/04/2026,16:00,Mª de Lourdes Abadia / Ceilândia
+011,Operário / MT,Goiatuba / GO,05/04/2026,17:00,Benedito Laurindo de Souza / Varzea Grande
+012,União de Rondonópolis / MT,Capital / DF,04/04/2026,17:00,Luthero Lopes / Rondonopolis
+013,Aguia de Maraba / PA,Trem / AP,04/04/2026,17:00,Zinho Oliveira / Maraba
+014,Oratório / AP,Tocantinopolis / TO,22/04/2026,20:00,Augusto Antunes / Santana
+015,Tuna Luso / PA,Imperatriz / MA,05/04/2026,16:00,Estádio Municipal Francisco Paulo Tavares Silva / Augusto Correa
+016,Iguatu / CE,Sampaio Corrêa / MA,04/04/2026,16:00,Antônio Moreno de Melo / Iguatu
+017,Moto Club / MA,Parnahyba / PI,05/04/2026,17:00,Nhozinho Santos / Sao Luis
+018,Iape / MA,Maracana / CE,04/04/2026,15:30,Nhozinho Santos / Sao Luis
+019,Fluminense / PI,Ferroviário / CE,04/04/2026,16:00,Lindolfo Monteiro / Teresina
+020,Atlético / CE,Altos / PI,05/04/2026,16:00,Presidente Vargas / Fortaleza
+021,Tirol / CE,Piauí / PI,04/04/2026,16:00,Presidente Vargas / Fortaleza
+022,Maguary / PE,ABC / RN,04/04/2026,16:00,Arthur Tavares de Melo / Bonito
+023,América F.c. / RN,Sousa / PB,04/04/2026,16:00,Arena das Dunas / Natal
+024,Laguna / RN,Central de Caruaru / PE,05/04/2026,15:00,Maria Lamas Farache / Natal
+025,Treze / PB,Retrô / PE,04/04/2026,17:00,Ernani Sátyro / Campina Grande
+026,Decisão / PE,Lagarto F.c. / SE,05/04/2026,16:00,José Dionísio do Carmo / Goiana
+027,Serra Branca / PB,Sergipe / SE,05/04/2026,16:30,Ernani Sátyro / Campina Grande
+028,Juazeirense / BA,CSE / AL,04/04/2026,15:30,Adauto Moraes / Juazeiro
+029,CSA / AL,Atlético de Alagoinhas / BA,05/04/2026,16:00,Rei Pelé / Maceio
+030,ASA / AL,Jacuipense / BA,04/04/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+031,Ivinhema / MS,CRAC / GO,05/04/2026,18:00,Luiz Saraiva Vieira / Ivinhema
+032,Abecat / GO,Uberlândia / MG,04/04/2026,16:00,Luiz Benedito / Ouvidor
+033,Operário / MS,Betim Futebol / MG,05/04/2026,17:00,Jacques da Luz / Campo Grande
+034,Vitória / ES,Tombense / MG,04/04/2026,16:00,Salvador Venâncio da Costa / Vitoria
+035,Ec Democrata / MG,Real Noroeste / ES,06/04/2026,20:30,José Mammud Abbas / Governador Valadares
+036,Porto Sport Club / BA,Rio Branco A. C. / ES,04/04/2026,16:00,Agnaldo Bento dos Santos / Porto Seguro
+037,Portuguesa / RJ,Portuguesa / SP,04/04/2026,19:00,Luso Brasileiro / Rio de Janeiro
+038,Agua Santa / SP,América / RJ,04/04/2026,16:00,José Batista Pereira Fernandes / Diadema
+039,Pouso Alegre / MG,Madureira / RJ,04/04/2026,16:00,Irmão Gino Maria Rossi / Pouso Alegre
+040,XV de Piracicaba / SP,Nova Iguaçu / RJ,04/04/2026,18:00,Barão de Serra Negra / Piracicaba
+041,Sampaio Correa / RJ,Noroeste / SP,04/04/2026,19:00,Lourival Gomes de Almeida / Saquarema
+042,Marica / RJ,Velo Clube / SP,04/04/2026,17:00,Estádio Municipal João Saldanha / Marica
+043,Cascavel / PR,Santa Catarina Clube / SC,05/04/2026,16:00,Arnaldo Busatto / Cascavel
+044,Joinville / SC,São Luiz / RS,04/04/2026,16:00,Arena Joinville / Joinville
+045,Leão do Vale - Cianorte / PR,Guarany / RS,05/04/2026,16:00,Albino Turbay / Cianorte
+046,Marcílio Dias / SC,Sãojoseense / PR,05/04/2026,16:00,Hercílio Luz / Itajai
+047,São José / RS,Blumenau / SC,04/04/2026,17:00,Francisco Novelletto Neto / Porto Alegre
+048,Brasil / RS,Azuriz / PR,05/04/2026,15:30,Bento da Silva Freitas / Pelotas
+049,Manauara / AM,Monte Roraima / RR,11/04/2026,18:00,Arena da Amazônia / Manaus
+050,Sampaio / RR,São Raimundo / RR,12/04/2026,18:00,Flamarion Vasconcelos / Boa Vista
+051,Nacional / AM,Manaus / AM,12/04/2026,17:00,Arena da Amazônia / Manaus
+052,Gazin Porto Velho / RO,Galvez / AC,12/04/2026,17:00,Aluizio Pinheiro Ferreira / Porto Velho
+053,Independência / AC,Humaitá / AC,12/04/2026,18:00,Arena da Floresta / Rio Branco
+054,Araguaina Futebol E Regatas / TO,Guaporé F.c. / RO,12/04/2026,16:00,Leôncio Miranda / Araguaina
+055,Luverdense / MT,Brasiliense / DF,11/04/2026,18:00,Passo das Emas / Lucas do Rio Verde
+056,Gama / DF,Inhumas E. C. / GO,11/04/2026,19:30,Valmir Campelo Bezerra / Gama
+057,Primavera Atlético Clube / MT,Aparecidense / GO,12/04/2026,17:00,Antônio Santo Renosto / Primavera do Leste
+058,Capital / DF,Operário / MT,12/04/2026,16:00,Jk Paranoá / Brasilia
+059,Mixto / MT,União de Rondonópolis / MT,11/04/2026,18:00,Eurico Gaspar Dutra / Cuiaba
+060,Goiatuba / GO,Ceilândia / DF,11/04/2026,18:30,Divino Garcia Rosa / Goiatuba
+061,Imperatriz / MA,Oratório / AP,11/04/2026,19:30,Frei Epifânio D´abadia / Imperatriz
+062,Trem / AP,Tuna Luso / PA,12/04/2026,16:00,Augusto Antunes / Santana
+063,Tocantinopolis / TO,Aguia de Maraba / PA,11/04/2026,16:00,João Ribeiro / Tocantinopolis
+064,Maracana / CE,Moto Club / MA,11/04/2026,18:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+065,Sampaio Corrêa / MA,Iape / MA,11/04/2026,17:00,Nhozinho Santos / Sao Luis
+066,Parnahyba / PI,Iguatu / CE,12/04/2026,16:00,Pedro Alelaf / Parnaiba
+067,Piauí / PI,Atlético / CE,11/04/2026,17:00,Governador Alberto Silva / Teresina
+068,Ferroviário / CE,Centro de Formação de Atletas do TIROL - / CE,11/04/2026,17:00,Presidente Vargas / Fortaleza
+069,Altos / PI,Fluminense / PI,12/04/2026,16:00,Governador Alberto Silva / Teresina
+070,Central de Caruaru / PE,América F.c. / RN,12/04/2026,15:15,Luíz José de Lacerda / Caruaru
+071,ABC / RN,Laguna / RN,12/04/2026,16:00,Maria Lamas Farache / Natal
+072,Sousa / PB,Maguary / PE,12/04/2026,16:00,Antônio Mariz / Sousa
+073,Sergipe / SE,Decisão / PE,11/04/2026,16:00,Lourival Baptista / Aracaju
+074,Retrô / PE,Serra Branca / PB,12/04/2026,17:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+075,Lagarto F.c. / SE,Treze / PB,11/04/2026,16:00,Paulo Barreto de Menezes / Lagarto
+076,Jacuipense / BA,CSA / AL,11/04/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+077,CSE / AL,ASA / AL,12/04/2026,16:00,Juca Sampaio / Palmeira dos Indios
+078,Atlético de Alagoinhas / BA,Juazeirense / BA,12/04/2026,16:00,Antônio Carneiro / Alagoinhas
+079,Betim Futebol / MG,Abecat / GO,11/04/2026,16:00,Estádio Arena URBSAN / Betim
+080,CRAC / GO,Operário / MS,12/04/2026,18:00,Genervino Evangelista da Fonseca / Catalao
+081,Uberlândia / MG,Ivinhema / MS,11/04/2026,17:00,Parque do Sabiá / Uberlandia
+082,Rio Branco A. C. / ES,Ec Democrata / MG,12/04/2026,17:00,Engenheiro Araripe / Cariacica
+083,Tombense / MG,Porto Sport Club / BA,11/04/2026,18:00,Antônio Guimarães de Almeida / Tombos
+084,Real Noroeste / ES,Vitória / ES,11/04/2026,17:00,José Olimpio da Rocha / Aguia Branca
+085,Madureira / RJ,Agua Santa / SP,11/04/2026,16:00,Aniceto Moscoso / Rio de Janeiro
+086,Portuguesa / SP,Pouso Alegre / MG,11/04/2026,19:00,Oswaldo Teixeira Duarte / Sao Paulo
+087,América / RJ,Portuguesa / RJ,11/04/2026,15:00,Giulite Coutinho / Mesquita
+088,Velo Clube / SP,Sampaio Correa / RJ,11/04/2026,19:00,Benito Agnelo Castellano / Rio Claro
+089,Nova Iguaçu / RJ,Marica / RJ,12/04/2026,16:00,Jânio Moraes / Nova Iguacu
+090,Noroeste / SP,XV de Piracicaba / SP,11/04/2026,17:00,Alfredo de Castilho / Bauru
+091,Guarany / RS,Joinville / SC,12/04/2026,15:00,Antônio Magalhães Russel / Bage
+092,Santa Catarina Clube / SC,Leão do Vale - Cianorte / PR,11/04/2026,18:00,Alfredo João Krieck / Rio do Sul
+093,São Luiz / RS,Cascavel / PR,11/04/2026,16:00,19 de Outubro / Ijui
+094,Blumenau / SC,Brasil / RS,12/04/2026,15:30,Complexo Esportivo do Sesi / Blumenau
+095,Azuriz / PR,Marcílio Dias / SC,11/04/2026,18:00,Os Pioneiros / Pato Branco
+096,Sãojoseense / PR,São José / RS,11/04/2026,19:00,Durival Britto e Silva / Curitiba
+097,Nacional / AM,Sampaio / RR,19/04/2026,17:00,Arena da Amazônia / Manaus
+098,São Raimundo / RR,Monte Roraima / RR,19/04/2026,18:00,Flamarion Vasconcelos / Boa Vista
+099,Manaus / AM,Manauara / AM,19/04/2026,18:00,Carlos Zamith / Manaus
+100,Galvez / AC,Independência / AC,18/04/2026,21:00,Antonio Aquino Lopes / Rio Branco
+101,Gazin Porto Velho / RO,Araguaina Futebol E Regatas / TO,19/04/2026,17:00,Aluizio Pinheiro Ferreira / Porto Velho
+102,Guaporé F.c. / RO,Humaitá / AC,18/04/2026,20:30,Estádio José Ângelo Cassol / Rolim de Moura
+103,Primavera Atlético Clube / MT,Gama / DF,19/04/2026,17:00,Antônio Santo Renosto / Primavera do Leste
+104,Inhumas E. C. / GO,Brasiliense / DF,18/04/2026,16:00,Zico Brandão / Inhumas
+105,Aparecidense / GO,Luverdense / MT,18/04/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+106,Operário / MT,Mixto / MT,18/04/2026,17:00,Benedito Laurindo de Souza / Varzea Grande
+107,Capital / DF,Goiatuba / GO,19/04/2026,16:00,Jk Paranoá / Brasilia
+108,Ceilândia / DF,União de Rondonópolis / MT,18/04/2026,16:00,Mª de Lourdes Abadia / Ceilândia
+109,Tocantinopolis / TO,Trem / AP,19/04/2026,16:00,João Ribeiro / Tocantinopolis
+110,Tuna Luso / PA,Oratório / AP,19/04/2026,16:00,Estádio Municipal Francisco Paulo Tavares Silva / Augusto Correa
+111,Aguia de Maraba / PA,Imperatriz / MA,19/04/2026,17:00,Zinho Oliveira / Maraba
+112,Moto Club / MA,Sampaio Corrêa / MA,06/05/2026,19:30,Governador João Castelo / Sao Luis
+113,Maracana / CE,Parnahyba / PI,18/04/2026,18:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+114,Iguatu / CE,Iape / MA,18/04/2026,16:00,Antônio Moreno de Melo / Iguatu
+115,Altos / PI,Ferroviário / CE,18/04/2026,16:00,Lindolfo Monteiro / Teresina
+116,Centro de Formação de Atletas do TIROL - / CE,Atlético / CE,18/04/2026,16:00,Presidente Vargas / Fortaleza
+117,Fluminense / PI,Piauí / PI,19/04/2026,16:00,Lindolfo Monteiro / Teresina
+118,América F.c. / RN,ABC / RN,22/04/2026,19:00,Arena das Dunas / Natal
+119,Central de Caruaru / PE,Sousa / PB,19/04/2026,16:00,Luíz José de Lacerda / Caruaru
+120,Maguary / PE,Laguna / RN,19/04/2026,15:00,Arthur Tavares de Melo / Bonito
+121,Lagarto F.c. / SE,Retrô / PE,18/04/2026,15:00,Paulo Barreto de Menezes / Lagarto
+122,Serra Branca / PB,Decisão / PE,18/04/2026,16:30,Ernani Sátyro / Campina Grande
+123,Treze / PB,Sergipe / SE,19/04/2026,17:00,Ernani Sátyro / Campina Grande
+124,Atlético de Alagoinhas / BA,CSE / AL,19/04/2026,16:00,Antônio Carneiro / Alagoinhas
+125,ASA / AL,CSA / AL,19/04/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+126,Juazeirense / BA,Jacuipense / BA,19/04/2026,15:30,Adauto Moraes / Juazeiro
+127,Uberlândia / MG,CRAC / GO,18/04/2026,17:00,Parque do Sabiá / Uberlandia
+128,Operário / MS,Abecat / GO,19/04/2026,17:00,Jacques da Luz / Campo Grande
+129,Ivinhema / MS,Betim Futebol / MG,19/04/2026,18:00,Luiz Saraiva Vieira / Ivinhema
+130,Real Noroeste / ES,Tombense / MG,19/04/2026,16:00,José Olimpio da Rocha / Aguia Branca
+131,Porto Sport Club / BA,Ec Democrata / MG,18/04/2026,16:00,Agnaldo Bento dos Santos / Porto Seguro
+132,Vitória / ES,Rio Branco A. C. / ES,18/04/2026,16:00,Salvador Venâncio da Costa / Vitoria
+133,América / RJ,Portuguesa / SP,18/04/2026,15:00,Giulite Coutinho / Mesquita
+134,Pouso Alegre / MG,Agua Santa / SP,18/04/2026,16:00,Irmão Gino Maria Rossi / Pouso Alegre
+135,Portuguesa / RJ,Madureira / RJ,18/04/2026,19:00,Luso Brasileiro / Rio de Janeiro
+136,Noroeste / SP,Nova Iguaçu / RJ,18/04/2026,17:00,Alfredo de Castilho / Bauru
+137,Marica / RJ,Sampaio Correa / RJ,18/04/2026,17:00,Estádio Municipal João Saldanha / Marica
+138,XV de Piracicaba / SP,Velo Clube / SP,18/04/2026,18:00,Barão de Serra Negra / Piracicaba
+139,São Luiz / RS,Santa Catarina Clube / SC,18/04/2026,16:00,19 de Outubro / Ijui
+140,Leão do Vale - Cianorte / PR,Joinville / SC,19/04/2026,16:00,Albino Turbay / Cianorte
+141,Cascavel / PR,Guarany / RS,19/04/2026,16:00,Arnaldo Busatto / Cascavel
+142,Marcílio Dias / SC,São José / RS,18/04/2026,19:00,Hercílio Luz / Itajai
+143,Blumenau / SC,Azuriz / PR,18/04/2026,15:30,Complexo Esportivo do Sesi / Blumenau
+144,Brasil / RS,Sãojoseense / PR,19/04/2026,16:00,Bento da Silva Freitas / Pelotas
+145,Monte Roraima / RR,Sampaio / RR,26/04/2026,18:00,Flamarion Vasconcelos / Boa Vista
+146,Manauara / AM,Nacional / AM,25/04/2026,16:30,Ismael Benigno / Manaus
+147,Manaus / AM,São Raimundo / RR,25/04/2026,18:00,Carlos Zamith / Manaus
+148,Araguaina Futebol E Regatas / TO,Independência / AC,26/04/2026,16:00,Leôncio Miranda / Araguaina
+149,Humaitá / AC,Galvez / AC,26/04/2026,18:00,Arena da Floresta / Rio Branco
+150,Guaporé F.c. / RO,Gazin Porto Velho / RO,25/04/2026,20:30,Estádio José Ângelo Cassol / Rolim de Moura
+151,Brasiliense / DF,Gama / DF,26/04/2026,16:00,Elmo Serejo Farias / Brasilia
+152,Luverdense / MT,Primavera Atlético Clube / MT,25/04/2026,18:00,Passo das Emas / Lucas do Rio Verde
+153,Aparecidense / GO,Inhumas E. C. / GO,25/04/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+154,Goiatuba / GO,Mixto / MT,25/04/2026,18:30,Divino Garcia Rosa / Goiatuba
+155,União de Rondonópolis / MT,Operário / MT,26/04/2026,17:00,Luthero Lopes / Rondonopolis
+156,Ceilândia / DF,Capital / DF,25/04/2026,16:00,Mª de Lourdes Abadia / Ceilândia
+157,Oratório / AP,Trem / AP,26/04/2026,15:30,Augusto Antunes / Santana
+158,Imperatriz / MA,Tocantinopolis / TO,25/04/2026,19:30,Frei Epifânio D´abadia / Imperatriz
+159,Aguia de Maraba / PA,Tuna Luso / PA,25/04/2026,17:00,Zinho Oliveira / Maraba
+160,Parnahyba / PI,Sampaio Corrêa / MA,26/04/2026,16:00,Pedro Alelaf / Parnaiba
+161,Iape / MA,Moto Club / MA,25/04/2026,16:00,Nhozinho Santos / Sao Luis
+162,Iguatu / CE,Maracana / CE,25/04/2026,16:00,Antônio Moreno de Melo / Iguatu
+163,Atlético / CE,Ferroviário / CE,26/04/2026,16:00,Presidente Vargas / Fortaleza
+164,Piauí / PI,Altos / PI,26/04/2026,17:00,Governador Alberto Silva / Teresina
+165,Fluminense / PI,Tirol - / CE,25/04/2026,16:00,Lindolfo Monteiro / Teresina
+166,Sousa / PB,ABC / RN,25/04/2026,16:00,Antônio Mariz / Sousa
+167,Laguna / RN,América F.c. / RN,26/04/2026,16:00,Maria Lamas Farache / Natal
+168,Maguary / PE,Central de Caruaru / PE,26/04/2026,15:00,Arthur Tavares de Melo / Bonito
+169,Decisão / PE,Retrô / PE,26/04/2026,16:00,José Dionísio do Carmo / Goiana
+170,Sergipe / SE,Lagarto F.c. / SE,25/04/2026,17:00,Lourival Baptista / Aracaju
+171,Treze / PB,Serra Branca / PB,25/04/2026,17:00,Ernani Sátyro / Campina Grande
+172,CSA / AL,CSE / AL,25/04/2026,16:00,Rei Pelé / Maceio
+173,Jacuipense / BA,Atlético de Alagoinhas / BA,26/04/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+174,Juazeirense / BA,ASA / AL,26/04/2026,15:30,Adauto Moraes / Juazeiro
+175,Abecat / GO,CRAC / GO,25/04/2026,16:00,Luiz Benedito / Ouvidor
+176,Betim Futebol / MG,Uberlândia / MG,25/04/2026,16:00,Estádio Arena URBSAN / Betim
+177,Ivinhema / MS,Operário / MS,26/04/2026,18:00,Luiz Saraiva Vieira / Ivinhema
+178,Ec Democrata / MG,Tombense / MG,25/04/2026,19:00,José Mammud Abbas / Governador Valadares
+179,Rio Branco A. C. / ES,Real Noroeste / ES,26/04/2026,16:00,Kleber José de Andrade / Cariacica
+180,Vitória / ES,Porto Sport Club / BA,25/04/2026,16:00,Salvador Venâncio da Costa / Vitoria
+181,Agua Santa / SP,Portuguesa / SP,25/04/2026,16:00,José Batista Pereira Fernandes / Diadema
+182,Madureira / RJ,América / RJ,25/04/2026,16:00,Aniceto Moscoso / Rio de Janeiro
+183,Portuguesa / RJ,Pouso Alegre / MG,26/04/2026,16:00,Luso Brasileiro / Rio de Janeiro
+184,Sampaio Correa / RJ,Nova Iguaçu / RJ,25/04/2026,19:00,Lourival Gomes de Almeida / Saquarema
+185,Velo Clube / SP,Noroeste / SP,25/04/2026,17:00,Benito Agnelo Castellano / Rio Claro
+186,XV de Piracicaba / SP,Marica / RJ,25/04/2026,18:00,Barão de Serra Negra / Piracicaba
+187,Joinville / SC,Santa Catarina Clube / SC,25/04/2026,16:00,Arena Joinville / Joinville
+188,Guarany / RS,São Luiz / RS,26/04/2026,15:00,Antônio Magalhães Russel / Bage
+189,Cascavel / PR,Leão do Vale - Cianorte / PR,26/04/2026,16:00,Arnaldo Busatto / Cascavel
+190,Marcílio Dias / SC,Blumenau / SC,25/04/2026,17:00,Hercílio Luz / Itajai
+191,São José / RS,Brasil / RS,25/04/2026,18:00,Francisco Novelletto Neto / Porto Alegre
+192,Azuriz / PR,Sãojoseense / PR,26/04/2026,16:00,Os Pioneiros / Pato Branco
+193,Nacional / AM,São Raimundo / RR,03/05/2026,17:00,Arena da Amazônia / Manaus
+194,Sampaio / RR,Manauara / AM,04/05/2026,20:00,Flamarion Vasconcelos / Boa Vista
+195,Monte Roraima / RR,Manaus / AM,03/05/2026,20:00,Flamarion Vasconcelos / Boa Vista
+196,Araguaina Futebol E Regatas / TO,Humaitá / AC,03/05/2026,16:00,Leôncio Miranda / Araguaina
+197,Independência / AC,Gazin Porto Velho / RO,02/05/2026,19:00,Antonio Aquino Lopes / Rio Branco
+198,Galvez / AC,Guaporé F.c. / RO,03/05/2026,18:00,Antonio Aquino Lopes / Rio Branco
+199,Primavera Atlético Clube / MT,Inhumas E. C. / GO,03/05/2026,17:00,Antônio Santo Renosto / Primavera do Leste
+200,Gama / DF,Luverdense / MT,02/05/2026,19:30,Valmir Campelo Bezerra / Gama
+201,Brasiliense / DF,Aparecidense / GO,03/05/2026,16:00,Elmo Serejo Farias / Brasilia
+202,Goiatuba / GO,União de Rondonópolis / MT,02/05/2026,18:30,Divino Garcia Rosa / Goiatuba
+203,Mixto / MT,Capital / DF,02/05/2026,18:00,Eurico Gaspar Dutra / Cuiaba
+204,Operário / MT,Ceilândia / DF,03/05/2026,17:00,Benedito Laurindo de Souza / Varzea Grande
+205,Tocantinopolis / TO,Tuna Luso / PA,02/05/2026,18:00,João Ribeiro / Tocantinopolis
+206,Trem / AP,Imperatriz / MA,04/05/2026,20:00,Augusto Antunes / Santana
+207,Oratório / AP,Aguia de Maraba / PA,03/05/2026,15:30,Augusto Antunes / Santana
+208,Parnahyba / PI,Iape / MA,03/05/2026,16:00,Pedro Alelaf / Parnaiba
+209,Sampaio Corrêa / MA,Maracana / CE,03/05/2026,17:00,Governador João Castelo / Sao Luis
+210,Moto Club / MA,Iguatu / CE,02/05/2026,17:00,Nhozinho Santos / Sao Luis
+211,Altos / PI,Tirol - / CE,02/05/2026,16:00,Lindolfo Monteiro / Teresina
+212,Ferroviário / CE,Piauí / PI,03/05/2026,17:00,Presidente Vargas / Fortaleza
+213,Atlético / CE,Fluminense / PI,02/05/2026,16:00,Presidente Vargas / Fortaleza
+214,Sousa / PB,Laguna / RN,03/05/2026,16:00,Antônio Mariz / Sousa
+215,ABC / RN,Central de Caruaru / PE,02/05/2026,17:30,Maria Lamas Farache / Natal
+216,América F.c. / RN,Maguary / PE,03/05/2026,16:00,Arena das Dunas / Natal
+217,Lagarto F.c. / SE,Serra Branca / PB,02/05/2026,18:00,Paulo Barreto de Menezes / Lagarto
+218,Retrô / PE,Sergipe / SE,04/05/2026,19:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+219,Decisão / PE,Treze / PB,06/06/2026,16:00,José Dionísio do Carmo / Goiana
+220,Atlético de Alagoinhas / BA,ASA / AL,03/05/2026,16:00,Antônio Carneiro / Alagoinhas
+221,CSE / AL,Jacuipense / BA,03/05/2026,16:00,Juca Sampaio / Palmeira dos Indios
+222,CSA / AL,Juazeirense / BA,02/05/2026,18:30,Rei Pelé / Maceio
+223,Uberlândia / MG,Operário / MS,02/05/2026,17:00,Parque do Sabiá / Uberlandia
+224,CRAC / GO,Betim Futebol / MG,03/05/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+225,Abecat / GO,Ivinhema / MS,02/05/2026,16:00,Luiz Benedito / Ouvidor
+226,Real Noroeste / ES,Porto Sport Club / BA,02/05/2026,17:00,José Olimpio da Rocha / Aguia Branca
+227,Tombense / MG,Rio Branco A. C. / ES,03/05/2026,18:00,Antônio Guimarães de Almeida / Tombos
+228,Ec Democrata / MG,Vitória / ES,04/05/2026,20:30,José Mammud Abbas / Governador Valadares
+229,América / RJ,Pouso Alegre / MG,02/05/2026,15:00,Giulite Coutinho / Mesquita
+230,Portuguesa / SP,Madureira / RJ,02/05/2026,19:00,Oswaldo Teixeira Duarte / Sao Paulo
+231,Agua Santa / SP,Portuguesa / RJ,02/05/2026,16:00,José Batista Pereira Fernandes / Diadema
+232,Noroeste / SP,Marica / RJ,02/05/2026,18:00,Alfredo de Castilho / Bauru
+233,Nova Iguaçu / RJ,Velo Clube / SP,03/05/2026,16:00,Jânio Moraes / Nova Iguacu
+234,Sampaio Correa / RJ,XV de Piracicaba / SP,02/05/2026,19:00,Lourival Gomes de Almeida / Saquarema
+235,São Luiz / RS,Leão do Vale - Cianorte / PR,03/05/2026,16:00,19 de Outubro / Ijui
+236,Santa Catarina Clube / SC,Guarany / RS,02/05/2026,15:00,Alfredo João Krieck / Rio do Sul
+237,Joinville / SC,Cascavel / PR,02/05/2026,16:00,Arena Joinville / Joinville
+238,Azuriz / PR,São José / RS,03/05/2026,15:30,Os Pioneiros / Pato Branco
+239,Brasil / RS,Marcílio Dias / SC,02/05/2026,18:00,Bento da Silva Freitas / Pelotas
+240,Sãojoseense / PR,Blumenau / SC,02/05/2026,17:00,Durival Britto e Silva / Curitiba
+241,São Raimundo / RR,Nacional / AM,10/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+242,Manauara / AM,Sampaio / RR,10/05/2026,18:00,Arena da Amazônia / Manaus
+243,Manaus / AM,Monte Roraima / RR,09/05/2026,18:00,Arena da Amazônia / Manaus
+244,Humaitá / AC,Araguaina Futebol E Regatas / TO,10/05/2026,20:00,Antonio Aquino Lopes / Rio Branco
+245,Gazin Porto Velho / RO,Independência / AC,09/05/2026,17:00,Aluizio Pinheiro Ferreira / Porto Velho
+246,Guaporé F.c. / RO,Galvez / AC,09/05/2026,20:30,Estádio José Ângelo Cassol / Rolim de Moura
+247,Inhumas E. C. / GO,Primavera Atlético Clube / MT,09/05/2026,18:30,Zico Brandão / Inhumas
+248,Luverdense / MT,Gama / DF,09/05/2026,18:00,Passo das Emas / Lucas do Rio Verde
+249,Aparecidense / GO,Brasiliense / DF,09/05/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+250,União de Rondonópolis / MT,Goiatuba / GO,09/05/2026,17:00,Luthero Lopes / Rondonopolis
+251,Capital / DF,Mixto / MT,09/05/2026,16:00,Jk Paranoá / Brasilia
+252,Ceilândia / DF,Operário / MT,09/05/2026,16:00,Mª de Lourdes Abadia / Ceilândia
+253,Tuna Luso / PA,Tocantinopolis / TO,10/05/2026,16:00,Estádio Municipal Francisco Paulo Tavares Silva / Augusto Correa
+254,Imperatriz / MA,Trem / AP,10/05/2026,17:00,Frei Epifânio D´abadia / Imperatriz
+255,Aguia de Maraba / PA,Oratório / AP,10/05/2026,17:00,Zinho Oliveira / Maraba
+256,Iape / MA,Parnahyba / PI,09/05/2026,15:30,Nhozinho Santos / Sao Luis
+257,Maracana / CE,Sampaio Corrêa / MA,09/05/2026,15:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+258,Iguatu / CE,Moto Club / MA,10/05/2026,16:00,Antônio Moreno de Melo / Iguatu
+259,Tirol - / CE,Altos / PI,09/05/2026,16:00,Presidente Vargas / Fortaleza
+260,Piauí / PI,Ferroviário / CE,11/05/2026,19:00,Governador Alberto Silva / Teresina
+261,Fluminense / PI,Atlético / CE,10/05/2026,16:00,Lindolfo Monteiro / Teresina
+262,Laguna / RN,Sousa / PB,10/05/2026,15:00,Maria Lamas Farache / Natal
+263,Central de Caruaru / PE,ABC / RN,10/05/2026,16:00,Luíz José de Lacerda / Caruaru
+264,Maguary / PE,América F.c. / RN,10/05/2026,15:00,Arthur Tavares de Melo / Bonito
+265,Serra Branca / PB,Lagarto F.c. / SE,09/05/2026,16:30,Ernani Sátyro / Campina Grande
+266,Sergipe / SE,Retrô / PE,09/05/2026,17:00,Lourival Baptista / Aracaju
+267,Treze / PB,Decisão / PE,10/05/2026,17:00,Ernani Sátyro / Campina Grande
+268,ASA / AL,Atlético de Alagoinhas / BA,10/05/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+269,Jacuipense / BA,CSE / AL,10/05/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+270,Juazeirense / BA,CSA / AL,10/05/2026,15:30,Adauto Moraes / Juazeiro
+271,Operário / MS,Uberlândia / MG,09/05/2026,17:00,Jacques da Luz / Campo Grande
+272,Betim Futebol / MG,CRAC / GO,09/05/2026,16:00,Estádio Arena URBSAN / Betim
+273,Ivinhema / MS,Abecat / GO,10/05/2026,18:00,Luiz Saraiva Vieira / Ivinhema
+274,Porto Sport Club / BA,Real Noroeste / ES,09/05/2026,16:00,Agnaldo Bento dos Santos / Porto Seguro
+275,Rio Branco / ES,Tombense / MG,10/05/2026,16:00,Kleber José de Andrade / Cariacica
+276,Vitória / ES,Ec Democrata / MG,10/05/2026,16:00,Salvador Venâncio da Costa / Vitoria
+277,Pouso Alegre / MG,América / RJ,09/05/2026,16:00,Irmão Gino Maria Rossi / Pouso Alegre
+278,Madureira / RJ,Portuguesa / SP,09/05/2026,16:00,Aniceto Moscoso / Rio de Janeiro
+279,Portuguesa / RJ,Água Santa / SP,10/05/2026,16:00,Luso Brasileiro / Rio de Janeiro
+280,Marica / RJ,Noroeste / SP,09/05/2026,17:00,Estádio Municipal João Saldanha / Marica
+281,Velo Clube / SP,Nova Iguaçu / RJ,09/05/2026,19:00,Benito Agnelo Castellano / Rio Claro
+282,XV de Piracicaba / SP,Sampaio Correa / RJ,09/05/2026,18:00,Barão de Serra Negra / Piracicaba
+283,Leão do Vale - Cianorte / PR,São Luiz / RS,10/05/2026,16:00,Albino Turbay / Cianorte
+284,Guarany / RS,Santa Catarina Clube / SC,10/05/2026,15:00,Antônio Magalhães Russel / Bage
+285,Cascavel / PR,Joinville / SC,10/05/2026,16:00,Arnaldo Busatto / Cascavel
+286,São José / RS,Azuriz / PR,09/05/2026,19:00,Francisco Novelletto Neto / Porto Alegre
+287,Marcílio Dias / SC,Brasil / RS,09/05/2026,18:00,Hercílio Luz / Itajai
+288,Blumenau / SC,Sãojoseense / PR,09/05/2026,15:00,Complexo Esportivo do Sesi / Blumenau
+289,Sampaio / RR,Monte Roraima / RR,16/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+290,Nacional / AM,Manauara / AM,16/05/2026,17:00,Arena da Amazônia / Manaus
+291,São Raimundo / RR,Manaus / AM,17/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+292,Independência / AC,Araguaina Futebol E Regatas / TO,17/05/2026,18:00,Arena da Floresta / Rio Branco
+293,Galvez / AC,Humaitá / AC,16/05/2026,20:00,Antonio Aquino Lopes / Rio Branco
+294,Gazin Porto Velho / RO,Guaporé F.c. / RO,17/05/2026,16:00,Aluizio Pinheiro Ferreira / Porto Velho
+295,Gama / DF,Brasiliense / DF,16/05/2026,19:30,Valmir Campelo Bezerra / Gama
+296,Primavera Atlético Clube / MT,Luverdense / MT,17/05/2026,17:00,Antônio Santo Renosto / Primavera do Leste
+297,Inhumas E. C. / GO,Aparecidense / GO,17/05/2026,17:00,Zico Brandão / Inhumas
+298,Mixto / MT,Goiatuba / GO,16/05/2026,18:00,Eurico Gaspar Dutra / Cuiaba
+299,Operário / MT,União de Rondonópolis / MT,16/05/2026,17:00,Benedito Laurindo de Souza / Varzea Grande
+300,Capital / DF,Ceilândia / DF,16/05/2026,19:00,Jk Paranoá / Brasilia
+301,Trem / AP,Oratório / AP,17/05/2026,16:00,Augusto Antunes / Santana
+302,Tocantinopolis / TO,Imperatriz / MA,16/05/2026,16:00,João Ribeiro / Tocantinopolis
+303,Tuna Luso / PA,Aguia de Maraba / PA,17/05/2026,16:00,Maximino Porpino Filho / Castanhal
+304,Sampaio Corrêa / MA,Parnahyba / PI,17/05/2026,17:00,Governador João Castelo / Sao Luis
+305,Moto Club / MA,Iape / MA,16/05/2026,17:00,Nhozinho Santos / Sao Luis
+306,Maracana / CE,Iguatu / CE,16/05/2026,15:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+307,Ferroviário / CE,Atlético / CE,17/05/2026,17:00,Presidente Vargas / Fortaleza
+308,Altos / PI,Piauí / PI,16/05/2026,16:00,Lindolfo Monteiro / Teresina
+309,Tirol - / CE,Fluminense / PI,16/05/2026,16:00,Presidente Vargas / Fortaleza
+310,ABC / RN,Sousa / PB,16/05/2026,16:00,Maria Lamas Farache / Natal
+311,América F.c. / RN,Laguna / RN,17/05/2026,16:00,Arena das Dunas / Natal
+312,Central de Caruaru / PE,Maguary / PE,17/05/2026,15:00,Luíz José de Lacerda / Caruaru
+313,Retrô / PE,Decisão / PE,17/05/2026,17:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+314,Lagarto F.c. / SE,Sergipe / SE,16/05/2026,20:00,Paulo Barreto de Menezes / Lagarto
+315,Serra Branca / PB,Treze / PB,16/05/2026,16:30,Ernani Sátyro / Campina Grande
+316,CSE / AL,CSA / AL,17/05/2026,16:00,Juca Sampaio / Palmeira dos Indios
+317,Atlético de Alagoinhas / BA,Jacuipense / BA,17/05/2026,16:00,Antônio Carneiro / Alagoinhas
+318,ASA / AL,Juazeirense / BA,16/05/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+319,CRAC / GO,Abecat / GO,17/05/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+320,Uberlândia / MG,Betim Futebol / MG,18/05/2026,19:30,Parque do Sabiá / Uberlandia
+321,Operário / MS,Ivinhema / MS,16/05/2026,17:00,Jacques da Luz / Campo Grande
+322,Tombense / MG,Ec Democrata / MG,16/05/2026,18:00,Antônio Guimarães de Almeida / Tombos
+323,Real Noroeste / ES,Rio Branco / ES,16/05/2026,17:00,José Olimpio da Rocha / Aguia Branca
+324,Porto Sport Club / BA,Vitória / ES,16/05/2026,16:00,Agnaldo Bento dos Santos / Porto Seguro
+325,Portuguesa / SP,Água Santa / SP,16/05/2026,16:00,Oswaldo Teixeira Duarte / Sao Paulo
+326,América / RJ,Madureira / RJ,16/05/2026,15:00,Giulite Coutinho / Mesquita
+327,Pouso Alegre / MG,Portuguesa / RJ,16/05/2026,16:00,Irmão Gino Maria Rossi / Pouso Alegre
+328,Nova Iguaçu / RJ,Sampaio Correa / RJ,16/05/2026,17:00,Jânio Moraes / Nova Iguacu
+329,Noroeste / SP,Velo Clube / SP,16/05/2026,17:00,Alfredo de Castilho / Bauru
+330,Marica / RJ,XV de Piracicaba / SP,16/05/2026,17:00,Estádio Municipal João Saldanha / Marica
+331,Santa Catarina Clube / SC,Joinville / SC,16/05/2026,15:00,Alfredo João Krieck / Rio do Sul
+332,São Luiz / RS,Guarany / RS,16/05/2026,16:00,19 de Outubro / Ijui
+333,Leão do Vale - Cianorte / PR,Cascavel / PR,17/05/2026,16:00,Albino Turbay / Cianorte
+334,Blumenau / SC,Marcílio Dias / SC,16/05/2026,15:00,Complexo Esportivo do Sesi / Blumenau
+335,Brasil / RS,São José / RS,17/05/2026,16:00,Bento da Silva Freitas / Pelotas
+336,Sãojoseense / PR,Azuriz / PR,19/05/2026,19:00,Durival Britto e Silva / Curitiba
+337,Sampaio / RR,Nacional / AM,23/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+338,Monte Roraima / RR,São Raimundo / RR,24/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+339,Manauara / AM,Manaus / AM,24/05/2026,16:30,Ismael Benigno / Manaus
+340,Independência / AC,Galvez / AC,24/05/2026,18:00,Arena da Floresta / Rio Branco
+341,Araguaina Futebol E Regatas / TO,Gazin Porto Velho / RO,24/05/2026,16:00,Leôncio Miranda / Araguaina
+342,Humaitá / AC,Guaporé F.c. / RO,23/05/2026,20:00,Antonio Aquino Lopes / Rio Branco
+343,Gama / DF,Primavera Atlético Clube / MT,23/05/2026,19:30,Valmir Campelo Bezerra / Gama
+344,Brasiliense / DF,Inhumas E. C. / GO,24/05/2026,16:00,Elmo Serejo Farias / Brasilia
+345,Luverdense / MT,Aparecidense / GO,24/05/2026,18:00,Passo das Emas / Lucas do Rio Verde
+346,Mixto / MT,Operário / MT,23/05/2026,18:00,Eurico Gaspar Dutra / Cuiaba
+347,Goiatuba / GO,Capital / DF,23/05/2026,18:30,Divino Garcia Rosa / Goiatuba
+348,União de Rondonópolis / MT,Ceilândia / DF,23/05/2026,17:00,Luthero Lopes / Rondonopolis
+349,Trem / AP,Tocantinopolis / TO,23/05/2026,16:00,Augusto Antunes / Santana
+350,Oratório / AP,Tuna Luso / PA,24/05/2026,15:30,Augusto Antunes / Santana
+351,Imperatriz / MA,Aguia de Maraba / PA,23/05/2026,19:30,Frei Epifânio D´abadia / Imperatriz
+352,Sampaio Corrêa / MA,Moto Club / MA,24/05/2026,17:00,Governador João Castelo / Sao Luis
+353,Parnahyba / PI,Maracana / CE,24/05/2026,16:00,Pedro Alelaf / Parnaiba
+354,Iape / MA,Iguatu / CE,23/05/2026,15:30,Nhozinho Santos / Sao Luis
+355,Ferroviário / CE,Altos / PI,23/05/2026,17:00,Presidente Vargas / Fortaleza
+356,Atlético / CE,Tirol - / CE,26/05/2026,16:00,Horácio Domingos de Sousa / Horizonte
+357,Piauí / PI,Fluminense / PI,23/05/2026,17:00,Governador Alberto Silva / Teresina
+358,ABC / RN,América F.c. / RN,24/05/2026,16:00,Maria Lamas Farache / Natal
+359,Sousa / PB,Central de Caruaru / PE,23/05/2026,15:00,Antônio Mariz / Sousa
+360,Laguna / RN,Maguary / PE,25/05/2026,15:00,Maria Lamas Farache / Natal
+361,Retrô / PE,Lagarto F.c. / SE,24/05/2026,17:30,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+362,Decisão / PE,Serra Branca / PB,24/05/2026,16:00,José Dionísio do Carmo / Goiana
+363,Sergipe / SE,Treze / PB,23/05/2026,17:00,Lourival Baptista / Aracaju
+364,CSE / AL,Atlético de Alagoinhas / BA,24/05/2026,16:00,Juca Sampaio / Palmeira dos Indios
+365,CSA / AL,ASA / AL,23/05/2026,16:00,Rei Pelé / Maceio
+366,Jacuipense / BA,Juazeirense / BA,24/05/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+367,CRAC / GO,Uberlândia / MG,24/05/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+368,Abecat / GO,Operário / MS,23/05/2026,16:00,Luiz Benedito / Ouvidor
+369,Betim Futebol / MG,Ivinhema / MS,23/05/2026,15:00,Arena Gregorão / Contagem
+370,Tombense / MG,Real Noroeste / ES,23/05/2026,18:00,Antônio Guimarães de Almeida / Tombos
+371,Ec Democrata / MG,Porto Sport Club / BA,25/05/2026,20:30,José Mammud Abbas / Governador Valadares
+372,Rio Branco / ES,Vitória / ES,24/05/2026,16:00,Kleber José de Andrade / Cariacica
+373,Portuguesa / SP,América / RJ,23/05/2026,16:00,Oswaldo Teixeira Duarte / Sao Paulo
+374,Água Santa / SP,Pouso Alegre / MG,23/05/2026,16:00,José Batista Pereira Fernandes / Diadema
+375,Madureira / RJ,Portuguesa / RJ,23/05/2026,16:00,Aniceto Moscoso / Rio de Janeiro
+376,Nova Iguaçu / RJ,Noroeste / SP,23/05/2026,17:00,Jânio Moraes / Nova Iguacu
+377,Sampaio Correa / RJ,Marica / RJ,23/05/2026,19:00,Lourival Gomes de Almeida / Saquarema
+378,Velo Clube / SP,XV de Piracicaba / SP,23/05/2026,19:00,Benito Agnelo Castellano / Rio Claro
+379,Santa Catarina Clube / SC,São Luiz / RS,23/05/2026,15:00,Alfredo João Krieck / Rio do Sul
+380,Joinville / SC,Leão do Vale - Cianorte / PR,23/05/2026,16:00,Arena Joinville / Joinville
+381,Guarany / RS,Cascavel / PR,24/05/2026,15:00,Antônio Magalhães Russel / Bage
+382,São José / RS,Marcílio Dias / SC,24/05/2026,18:00,Francisco Novelletto Neto / Porto Alegre
+383,Azuriz / PR,Blumenau / SC,24/05/2026,15:30,Os Pioneiros / Pato Branco
+384,Sãojoseense / PR,Brasil / RS,24/05/2026,16:00,Durival Britto e Silva / Curitiba
+385,Monte Roraima / RR,Manauara / AM,31/05/2026,18:00,Flamarion Vasconcelos / Boa Vista
+386,São Raimundo / RR,Sampaio / RR,30/05/2026,20:00,Flamarion Vasconcelos / Boa Vista
+387,Manaus / AM,Nacional / AM,31/05/2026,18:00,Carlos Zamith / Manaus
+388,Galvez / AC,Gazin Porto Velho / RO,30/05/2026,20:00,Antonio Aquino Lopes / Rio Branco
+389,Humaitá / AC,Independência / AC,31/05/2026,18:00,Arena da Floresta / Rio Branco
+390,Guaporé F.c. / RO,Araguaina Futebol E Regatas / TO,30/05/2026,20:30,Estádio José Ângelo Cassol / Rolim de Moura
+391,Brasiliense / DF,Luverdense / MT,31/05/2026,16:00,Elmo Serejo Farias / Brasilia
+392,Inhumas E. C. / GO,Gama / DF,31/05/2026,17:00,Zico Brandão / Inhumas
+393,Aparecidense / GO,Primavera Atlético Clube / MT,30/05/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+394,Operário / MT,Capital / DF,30/05/2026,17:00,Benedito Laurindo de Souza / Varzea Grande
+395,União de Rondonópolis / MT,Mixto / MT,30/05/2026,17:00,Luthero Lopes / Rondonopolis
+396,Ceilândia / DF,Goiatuba / GO,30/05/2026,17:00,Mª de Lourdes Abadia / Ceilândia
+397,Oratório / AP,Imperatriz / MA,31/05/2026,15:30,Augusto Antunes / Santana
+398,Tuna Luso / PA,Trem / AP,31/05/2026,16:00,Evandro Almeida / Belem
+399,Aguia de Maraba / PA,Tocantinopolis / TO,30/05/2026,17:00,Zinho Oliveira / Maraba
+400,Moto Club / MA,Maracana / CE,30/05/2026,17:00,Governador João Castelo / Sao Luis
+401,Iape / MA,Sampaio Corrêa / MA,31/05/2026,15:30,Nhozinho Santos / Sao Luis
+402,Iguatu / CE,Parnahyba / PI,30/05/2026,16:00,Antônio Moreno de Melo / Iguatu
+403,Atlético / CE,Piauí / PI,01/06/2026,16:00,Horácio Domingos de Sousa / Horizonte
+404,Tirol - / CE,Ferroviário / CE,01/06/2026,16:00,Raimundo de Oliveira / Caucaia
+405,Fluminense / PI,Altos / PI,31/05/2026,16:00,Lindolfo Monteiro / Teresina
+406,América F.c. / RN,Central de Caruaru / PE,29/05/2026,19:30,Arena das Dunas / Natal
+407,Laguna / RN,ABC / RN,31/05/2026,16:00,Arena das Dunas / Natal
+408,Maguary / PE,Sousa / PB,01/06/2026,20:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+409,Decisão / PE,Sergipe / SE,31/05/2026,16:00,José Dionísio do Carmo / Goiana
+410,Serra Branca / PB,Retrô / PE,31/05/2026,16:30,Ernani Sátyro / Campina Grande
+411,Treze / PB,Lagarto F.c. / SE,30/05/2026,17:00,Ernani Sátyro / Campina Grande
+412,CSA / AL,Jacuipense / BA,31/05/2026,16:00,Rei Pelé / Maceio
+413,ASA / AL,CSE / AL,30/05/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+414,Juazeirense / BA,Atlético de Alagoinhas / BA,31/05/2026,15:30,Adauto Moraes / Juazeiro
+415,Abecat / GO,Betim Futebol / MG,30/05/2026,16:00,Luiz Benedito / Ouvidor
+416,Operário / MS,CRAC / GO,31/05/2026,17:00,Jacques da Luz / Campo Grande
+417,Ivinhema / MS,Uberlândia / MG,31/05/2026,17:00,Luiz Saraiva Vieira / Ivinhema
+418,Ec Democrata / MG,Rio Branco / ES,31/05/2026,17:00,José Mammud Abbas / Governador Valadares
+419,Porto Sport Club / BA,Tombense / MG,30/05/2026,16:00,Agnaldo Bento dos Santos / Porto Seguro
+420,Vitória / ES,Real Noroeste / ES,30/05/2026,16:00,Salvador Venâncio da Costa / Vitoria
+421,Água Santa / SP,Madureira / RJ,30/05/2026,16:00,José Batista Pereira Fernandes / Diadema
+422,Pouso Alegre / MG,Portuguesa / SP,30/05/2026,16:00,Irmão Gino Maria Rossi / Pouso Alegre
+423,Portuguesa / RJ,América / RJ,30/05/2026,19:00,Luso Brasileiro / Rio de Janeiro
+424,Sampaio Correa / RJ,Velo Clube / SP,30/05/2026,19:00,Lourival Gomes de Almeida / Saquarema
+425,Marica / RJ,Nova Iguaçu / RJ,30/05/2026,17:00,Estádio Municipal João Saldanha / Marica
+426,XV de Piracicaba / SP,Noroeste / SP,30/05/2026,17:00,Barão de Serra Negra / Piracicaba
+427,Joinville / SC,Guarany / RS,30/05/2026,16:00,Arena Joinville / Joinville
+428,Leão do Vale - Cianorte / PR,Santa Catarina Clube / SC,31/05/2026,16:00,Albino Turbay / Cianorte
+429,Cascavel / PR,São Luiz / RS,31/05/2026,16:00,Arnaldo Busatto / Cascavel
+430,Brasil / RS,Blumenau / SC,31/05/2026,16:00,Bento da Silva Freitas / Pelotas
+431,Marcílio Dias / SC,Azuriz / PR,01/06/2026,20:15,Hercílio Luz / Itajai
+432,São José / RS,Sãojoseense / PR,31/05/2026,19:00,Francisco Novelletto Neto / Porto Alegre
+433,Sampaio / RR,Manaus / AM,14/06/2026,16:00,Flamarion Vasconcelos / Boa Vista
+434,Nacional / AM,Monte Roraima / RR,14/06/2026,16:00,Carlos Zamith / Manaus
+435,Manauara / AM,São Raimundo / RR,14/06/2026,16:00,Ismael Benigno / Manaus
+436,Independência / AC,Guaporé F.c. / RO,14/06/2026,18:00,Arena da Floresta / Rio Branco
+437,Araguaina Futebol E Regatas / TO,Galvez / AC,14/06/2026,18:00,Leôncio Miranda / Araguaina
+438,Gazin Porto Velho / RO,Humaitá / AC,14/06/2026,18:00,- A Definir / 
+439,Gama / DF,Aparecidense / GO,07/06/2026,17:00,Valmir Campelo Bezerra / Gama
+440,Primavera Atlético Clube / MT,Brasiliense / DF,07/06/2026,17:00,Antônio Santo Renosto / Primavera do Leste
+441,Luverdense / MT,Inhumas E. C. / GO,07/06/2026,17:00,Passo das Emas / Lucas do Rio Verde
+442,Mixto / MT,Ceilândia / DF,07/06/2026,17:00,Eurico Gaspar Dutra / Cuiaba
+443,Goiatuba / GO,Operário / MT,07/06/2026,17:00,Divino Garcia Rosa / Goiatuba
+444,Capital / DF,União de Rondonópolis / MT,07/06/2026,17:00,Jk Paranoá / Brasilia
+445,Trem / AP,Aguia de Maraba / PA,06/06/2026,16:00,Augusto Antunes / Santana
+446,Tocantinopolis / TO,Oratório / AP,06/06/2026,16:00,João Ribeiro / Tocantinopolis
+447,Imperatriz / MA,Tuna Luso / PA,06/06/2026,16:00,Frei Epifânio D´abadia / Imperatriz
+448,Sampaio Corrêa / MA,Iguatu / CE,07/06/2026,15:30,Nhozinho Santos / Sao Luis
+449,Parnahyba / PI,Moto Club / MA,07/06/2026,15:30,Pedro Alelaf / Parnaiba
+450,Maracana / CE,Iape / MA,07/06/2026,15:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+451,Ferroviário / CE,Fluminense / PI,13/06/2026,16:00,Presidente Vargas / Fortaleza
+452,Altos / PI,Atlético / CE,13/06/2026,16:00,Lindolfo Monteiro / Teresina
+453,Piauí / PI,Tirol - / CE,13/06/2026,16:00,Governador Alberto Silva / Teresina
+454,ABC / RN,Maguary / PE,14/06/2026,15:00,Arena das Dunas / Natal
+455,Sousa / PB,América F.c. / RN,14/06/2026,15:00,Antônio Mariz / Sousa
+456,Central de Caruaru / PE,Laguna / RN,14/06/2026,15:00,Luíz José de Lacerda / Caruaru
+457,Retrô / PE,Treze / PB,14/06/2026,16:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+458,Lagarto F.c. / SE,Decisão / PE,14/06/2026,16:00,Paulo Barreto de Menezes / Lagarto
+459,Sergipe / SE,Serra Branca / PB,14/06/2026,16:00,Lourival Baptista / Aracaju
+460,CSE / AL,Juazeirense / BA,14/06/2026,16:00,Juca Sampaio / Palmeira dos Indios
+461,Atlético de Alagoinhas / BA,CSA / AL,14/06/2026,16:00,Antônio Carneiro / Alagoinhas
+462,Jacuipense / BA,ASA / AL,14/06/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+463,CRAC / GO,Ivinhema / MS,14/06/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+464,Uberlândia / MG,Abecat / GO,14/06/2026,16:00,Parque do Sabiá / Uberlandia
+465,Betim Futebol / MG,Operário / MS,14/06/2026,16:00,Raimundo Sampaio / Belo Horizonte
+466,Tombense / MG,Vitória / ES,14/06/2026,17:00,Antônio Guimarães de Almeida / Tombos
+467,Real Noroeste / ES,Democrata / MG,14/06/2026,17:00,José Olimpio da Rocha / Aguia Branca
+468,Rio Branco / ES,Porto Sport Club / BA,14/06/2026,17:00,Kleber José de Andrade / Cariacica
+469,Portuguesa / SP,Portuguesa / RJ,06/06/2026,15:00,Oswaldo Teixeira Duarte / Sao Paulo
+470,América / RJ,Água Santa / SP,06/06/2026,15:00,Giulite Coutinho / Mesquita
+471,Madureira / RJ,Pouso Alegre / MG,06/06/2026,15:00,Aniceto Moscoso / Rio de Janeiro
+472,Nova Iguaçu / RJ,XV de Piracicaba / SP,07/06/2026,17:00,Jânio Moraes / Nova Iguacu
+473,Noroeste / SP,Sampaio Correa / RJ,07/06/2026,17:00,Alfredo de Castilho / Bauru
+474,Velo Clube / SP,Marica / RJ,07/06/2026,17:00,Benito Agnelo Castellano / Rio Claro
+475,Santa Catarina Clube / SC,Cascavel / PR,07/06/2026,16:00,Alfredo João Krieck / Rio do Sul
+476,São Luiz / RS,Joinville / SC,07/06/2026,16:00,19 de Outubro / Ijui
+477,Guarany / RS,Leão do Vale - Cianorte / PR,07/06/2026,16:00,Antônio Magalhães Russel / Bage
+478,Sãojoseense / PR,Marcílio Dias / SC,07/06/2026,15:00,Érton Coelho Queiroz / Curitiba
+479,Blumenau / SC,São José / RS,07/06/2026,15:00,Complexo Esportivo do Sesi / Blumenau
+480,Azuriz / PR,Brasil / RS,07/06/2026,15:00,Os Pioneiros / Pato Branco
+481,Independência / AC,Manauara / AM,21/06/2026,18:00,Arena da Floresta / Rio Branco
+482,São Raimundo / RR,Gazin Porto Velho / RO,21/06/2026,18:00,Flamarion Vasconcelos / Boa Vista
+483,Monte Roraima / RR,Guaporé F.c. / RO,20/06/2026,18:00,Flamarion Vasconcelos / Boa Vista
+484,Araguaina Futebol E Regatas / TO,Nacional / AM,21/06/2026,18:00,Leôncio Miranda / Araguaina
+485,Mixto / MT,Gama / DF,20/06/2026,18:00,Eurico Gaspar Dutra / Cuiaba
+486,Brasiliense / DF,Goiatuba / GO,21/06/2026,16:00,Elmo Serejo Farias / Brasilia
+487,Aparecidense / GO,Capital / DF,20/06/2026,16:00,Anibal Batista de Toledo / Aparecida de Goiania
+488,Ceilândia / DF,Luverdense / MT,20/06/2026,16:00,Mª de Lourdes Abadia / Ceilândia
+489,Sampaio Corrêa / MA,Trem / AP,21/06/2026,17:00,Governador João Castelo / Sao Luis
+490,Imperatriz / MA,Maracana / CE,20/06/2026,16:00,Frei Epifânio D´abadia / Imperatriz
+491,Tuna Luso / PA,Iguatu / CE,21/06/2026,16:00,Olímpico do Pará / Belem
+492,Parnahyba / PI,Aguia de Maraba / PA,21/06/2026,15:00,Pedro Alelaf / Parnaiba
+493,Central de Caruaru / PE,Ferroviário / CE,21/06/2026,15:00,Luíz José de Lacerda / Caruaru
+494,Fluminense / PI,América F.c. / RN,20/06/2026,16:00,Lindolfo Monteiro / Teresina
+495,Altos / PI,ABC / RN,21/06/2026,16:00,Lindolfo Monteiro / Teresina
+496,Maguary / PE,Piauí / PI,21/06/2026,16:00,Arena Pernambuco Governador Carlos Wilson Campos / São Lourenço da Mata
+497,Jacuipense / BA,Treze / PB,21/06/2026,16:00,Professor Jodilton Souza   / Feira de Santana
+498,Serra Branca / PB,Juazeirense / BA,21/06/2026,16:30,Ernani Sátyro / Campina Grande
+499,Lagarto F.c. / SE,CSA / AL,21/06/2026,16:00,Paulo Barreto de Menezes / Lagarto
+500,ASA / AL,Sergipe / SE,21/06/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+501,Rio Branco / ES,Uberlândia / MG,21/06/2026,17:00,Kleber José de Andrade / Cariacica
+502,CRAC / GO,Tombense / MG,21/06/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+503,Ivinhema / MS,Democrata / MG,21/06/2026,17:00,Luiz Saraiva Vieira / Ivinhema
+504,Vitória / ES,Betim Futebol / MG,20/06/2026,15:00,Salvador Venâncio da Costa / Vitoria
+505,Sampaio Correa / RJ,Portuguesa / SP,20/06/2026,17:00,Lourival Gomes de Almeida / Saquarema
+506,Portuguesa / RJ,Noroeste / SP,21/06/2026,16:00,Luso Brasileiro / Rio de Janeiro
+507,América / RJ,XV de Piracicaba / SP,20/06/2026,15:00,Giulite Coutinho / Mesquita
+508,Velo Clube / SP,Água Santa / SP,20/06/2026,19:00,Benito Agnelo Castellano / Rio Claro
+509,São José / RS,Santa Catarina Clube / SC,21/06/2026,16:00,Francisco Novelletto Neto / Porto Alegre
+510,Cascavel / PR,Marcílio Dias / SC,21/06/2026,16:00,Arnaldo Busatto / Cascavel
+511,São Luiz / RS,Blumenau / SC,20/06/2026,15:30,19 de Outubro / Ijui
+512,Sãojoseense / PR,Leão do Vale - Cianorte / PR,20/06/2026,15:00,Érton Coelho Queiroz / Curitiba
+513,Manauara / AM,Independência / AC,28/06/2026,16:30,Ismael Benigno / Manaus
+514,Gazin Porto Velho / RO,São Raimundo / RR,28/06/2026,17:00,Gentil Valério de Lima / Ariquemes
+515,Guaporé F.c. / RO,Monte Roraima / RR,28/06/2026,18:00,Estádio José Ângelo Cassol / Rolim de Moura
+516,Nacional / AM,Araguaina Futebol E Regatas / TO,28/06/2026,17:00,Carlos Zamith / Manaus
+517,Gama / DF,Mixto / MT,27/06/2026,19:30,Valmir Campelo Bezerra / Gama
+518,Goiatuba / GO,Brasiliense / DF,27/06/2026,18:30,Divino Garcia Rosa / Goiatuba
+519,Capital / DF,Aparecidense / GO,27/06/2026,17:00,Jk Paranoá / Brasilia
+520,Luverdense / MT,Ceilândia / DF,28/06/2026,18:00,Passo das Emas / Lucas do Rio Verde
+521,Trem / AP,Sampaio Corrêa / MA,27/06/2026,15:30,Augusto Antunes / Santana
+522,Maracana / CE,Imperatriz / MA,27/06/2026,15:30,Estádio Municipal Prefeito Almir Dutra / Maracanau
+523,Iguatu / CE,Tuna Luso / PA,27/06/2026,16:00,Antônio Moreno de Melo / Iguatu
+524,Aguia de Maraba / PA,Parnahyba / PI,27/06/2026,17:00,Zinho Oliveira / Maraba
+525,Ferroviário / CE,Central de Caruaru / PE,28/06/2026,17:00,Presidente Vargas / Fortaleza
+526,América F.c. / RN,Fluminense / PI,27/06/2026,18:00,Arena das Dunas / Natal
+527,ABC / RN,Altos / PI,28/06/2026,16:00,Arena das Dunas / Natal
+528,Piauí / PI,Maguary / PE,27/06/2026,16:00,Governador Alberto Silva / Teresina
+529,Treze / PB,Jacuipense / BA,28/06/2026,17:00,Ernani Sátyro / Campina Grande
+530,Juazeirense / BA,Serra Branca / PB,28/06/2026,15:30,Adauto Moraes / Juazeiro
+531,CSA / AL,Lagarto F.C. / SE,27/06/2026,17:00,Rei Pelé / Maceio
+532,Sergipe / SE,ASA / AL,27/06/2026,17:00,Lourival Baptista / Aracaju
+533,Uberlândia / MG,Rio Branco / ES,27/06/2026,17:00,Parque do Sabiá / Uberlandia
+534,Tombense / MG,CRAC / GO,27/06/2026,18:00,Antônio Guimarães de Almeida / Tombos
+535,Democrata / MG,Ivinhema / MS,29/06/2026,19:00,José Mammud Abbas / Governador Valadares
+536,Betim Futebol / MG,Vitória / ES,27/06/2026,15:00,Arena Gregorão / Contagem
+537,Portuguesa / SP,Sampaio Correa / RJ,27/06/2026,16:00,Oswaldo Teixeira Duarte / Sao Paulo
+538,Noroeste / SP,Portuguesa / RJ,28/06/2026,16:00,Alfredo de Castilho / Bauru
+539,XV de Piracicaba / SP,América / RJ,27/06/2026,18:00,Barão de Serra Negra / Piracicaba
+540,Água Santa / SP,Velo Clube / SP,27/06/2026,16:00,José Batista Pereira Fernandes / Diadema
+541,Santa Catarina Clube / SC,São José / RS,27/06/2026,15:00,Alfredo João Krieck / Rio do Sul
+542,Marcílio Dias / SC,Cascavel / PR,28/06/2026,16:00,Hercílio Luz / Itajai
+543,Blumenau / SC,São Luiz / RS,27/06/2026,14:30,Complexo Esportivo do Sesi / Blumenau
+544,Leão do Vale - Cianorte / PR,Sãojoseense / PR,28/06/2026,16:00,Albino Turbay / Cianorte
+545,Goiatuba / GO,Manauara / AM,04/07/2026,18:30,Divino Garcia Rosa / Goiatuba
+546,Gazin Porto Velho / RO,Gama / DF,04/07/2026,16:00,José de Abreu Bianco / Ji-Parana
+547,Luverdense / MT,Guaporé F.c. / RO,04/07/2026,18:00,Passo das Emas / Lucas do Rio Verde
+548,Nacional / AM,Capital / DF,04/07/2026,16:00,Ismael Benigno / Manaus
+549,Trem / AP,América F.c. / RN,04/07/2026,16:00,Augusto Antunes / Santana
+550,Imperatriz / MA,Ferroviário / CE,04/07/2026,16:00,Frei Epifânio D´abadia / Imperatriz
+551,Maguary / PE,Iguatu / CE,04/07/2026,16:00,Adelmar da Costa Carvalho / Recife
+552,Aguia de Maraba / PA,ABC / RN,04/07/2026,17:00,Zinho Oliveira / Maraba
+553,CRAC / GO,Treze / PB,04/07/2026,16:00,Genervino Evangelista da Fonseca / Catalao
+554,Serra Branca / PB,Uberlândia / MG,04/07/2026,16:30,Ernani Sátyro / Campina Grande
+555,Betim Futebol / MG,CSA / AL,04/07/2026,17:00,Raimundo Sampaio / Belo Horizonte
+556,Ivinhema / MS,ASA / AL,06/07/2026,20:00,Luiz Saraiva Vieira / Ivinhema
+557,Marcílio Dias / SC,Portuguesa / SP,04/07/2026,18:00,Hercílio Luz / Itajai
+558,São José / RS,Portuguesa / RJ,04/07/2026,16:00,Francisco Novelletto Neto / Porto Alegre
+559,Leão do Vale - Cianorte / PR,XV de Piracicaba / SP,04/07/2026,16:00,Albino Turbay / Cianorte
+560,Velo Clube / SP,São Luiz / RS,04/07/2026,19:00,Benito Agnelo Castellano / Rio Claro
+561,Manauara / AM,Goiatuba / GO,12/07/2026,16:00,Ismael Benigno / Manaus
+562,Gama / DF,Gazin Porto Velho / RO,12/07/2026,16:00,Valmir Campelo Bezerra / Gama
+563,Guaporé F.c. / RO,Luverdense / MT,12/07/2026,18:00,Estádio José Ângelo Cassol / Rolim de Moura
+564,Capital / DF,Nacional / AM,12/07/2026,17:00,Jk Paranoá / Brasilia
+565,América F.c. / RN,Trem / AP,13/07/2026,20:00,Arena das Dunas / Natal
+566,Ferroviário / CE,Imperatriz / MA,12/07/2026,17:00,Presidente Vargas / Fortaleza
+567,Iguatu / CE,Maguary / PE,12/07/2026,16:00,Antônio Moreno de Melo / Iguatu
+568,ABC / RN,Aguia de Maraba / PA,12/07/2026,16:00,Arena das Dunas / Natal
+569,Treze / PB,CRAC / GO,12/07/2026,17:00,Ernani Sátyro / Campina Grande
+570,Uberlândia / MG,Serra Branca / PB,12/07/2026,16:00,Parque do Sabiá / Uberlandia
+571,CSA / AL,Betim Futebol / MG,13/07/2026,20:00,Rei Pelé / Maceio
+572,ASA / AL,Ivinhema / MS,12/07/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+573,Portuguesa / SP,Marcílio Dias / SC,11/07/2026,16:00,Oswaldo Teixeira Duarte / Sao Paulo
+574,Portuguesa / RJ,São José / RS,12/07/2026,16:00,Luso Brasileiro / Rio de Janeiro
+575,XV de Piracicaba / SP,Leão do Vale - Cianorte / PR,11/07/2026,18:00,Barão de Serra Negra / Piracicaba
+576,São Luiz / RS,Velo Clube / SP,12/07/2026,15:30,19 de Outubro / Ijui
+577,Goiatuba / GO,Ferroviário / CE,18/07/2026,18:30,Divino Garcia Rosa / Goiatuba
+578,América F.c. / RN,Gama / DF,19/07/2026,19:00,Arena das Dunas / Natal
+579,Luverdense / MT,ABC / RN,18/07/2026,19:00,Passo das Emas / Lucas do Rio Verde
+580,Nacional / AM,Iguatu / CE,18/07/2026,16:00,Ismael Benigno / Manaus
+581,São José / RS,Treze / PB,18/07/2026,16:00,Francisco Novelletto Neto / Porto Alegre
+582,Uberlândia / MG,Portuguesa / SP,18/07/2026,17:00,Parque do Sabiá / Uberlandia
+583,São Luiz / RS,CSA / AL,19/07/2026,11:00,19 de Outubro / Ijui
+584,Leão do Vale - Cianorte / PR,ASA / AL,18/07/2026,16:00,José Chiappin / Arapongas
+585,Ferroviário / CE,Goiatuba / GO,26/07/2026,17:00,Presidente Vargas / Fortaleza
+586,Gama / DF,América F.c. / RN,26/07/2026,16:00,Valmir Campelo Bezerra / Gama
+587,ABC / RN,Luverdense / MT,26/07/2026,17:00,Arena das Dunas / Natal
+588,Iguatu / CE,Nacional / AM,25/07/2026,16:00,Antônio Moreno de Melo / Iguatu
+589,Treze / PB,São José / RS,26/07/2026,17:00,Ernani Sátyro / Campina Grande
+590,Portuguesa / SP,Uberlândia / MG,25/07/2026,16:00,Oswaldo Teixeira Duarte / Sao Paulo
+591,CSA / AL,São Luiz / RS,26/07/2026,16:00,Rei Pelé / Maceio
+592,ASA / AL,Leão do Vale - Cianorte / PR,26/07/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+593,São José / RS,Gama / DF,08/08/2026,17:00,Francisco Novelletto Neto / Porto Alegre
+594,Goiatuba / GO,ASA / AL,08/08/2026,18:30,Divino Garcia Rosa / Goiatuba
+595,Nacional / AM,ABC / RN,08/08/2026,16:00,Arena da Amazônia / Manaus
+596,Uberlândia / MG,CSA / AL,08/08/2026,17:00,Parque do Sabiá / Uberlandia
+597,Gama / DF,São José / RS,16/08/2026,16:00,Valmir Campelo Bezerra / Gama
+598,ASA / AL,Goiatuba / GO,16/08/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+599,ABC / RN,Nacional / AM,16/08/2026,17:00,Arena das Dunas / Natal
+600,CSA / AL,Uberlândia / MG,15/08/2026,17:00,Rei Pelé / Maceio
+601,ASA / AL,Gama / DF,23/08/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+602,Uberlândia / MG,ABC / RN,22/08/2026,17:00,Parque do Sabiá / Uberlandia
+603,Gama / DF,ASA / AL,30/08/2026,16:00,Valmir Campelo Bezerra / Gama
+604,ABC / RN,Uberlândia / MG,30/08/2026,17:00,Arena das Dunas / Natal
+605,São José / RS,Goiatuba / GO,26/08/2026,19:00,Francisco Novelletto Neto / Porto Alegre
+606,Nacional / AM,CSA / AL,27/08/2026,21:00,Arena da Amazônia / Manaus
+607,Goiatuba / GO,São José / RS,02/09/2026,19:00,Divino Garcia Rosa / Goiatuba
+608,CSA / AL,Nacional / AM,03/09/2026,20:00,Rei Pelé / Maceio
+609,ASA / AL,Uberlândia / MG,06/09/2026,17:00,Coaracy da Mata Fonseca / Arapiraca
+610,Uberlândia / MG,ASA / AL,13/09/2026,17:00,Parque do Sabiá / Uberlandia

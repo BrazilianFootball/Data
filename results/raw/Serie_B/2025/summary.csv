@@ -77,6 +77,7 @@ Game,Home,Away,Date,Time,Stadium
 076,Operário / PR,Botafogo / SP,17/05/2025,16:00,Major Antônio Couto Pereira / Curitiba
 077,CRB / AL,Criciúma / SC,18/05/2025,16:00,Rei Pelé / Maceio
 078,Athletic / MG,Gremio Novorizontino - / SP,17/05/2025,20:30,Raimundo Sampaio / Belo Horizonte
+079,Ferroviária / SP,Avaí / SC,15/05/2025,21:35,Ademar Pereira de Barros / Araraquara
 080,Volta Redonda / RJ,Amazonas / AM,19/05/2025,19:00,Sylvio Raulino de Oliveira / Volta Redonda
 081,Athletico Paranaense / PR,Athletic / MG,24/05/2025,16:00,Ligga Arena / Curitiba
 082,Goiás / GO,Ferroviária / SP,23/05/2025,21:35,Hailé Pinheiro / Goiania
@@ -153,7 +154,9 @@ Game,Home,Away,Date,Time,Stadium
 153,Cuiabá / MT,Amazonas / AM,15/07/2025,19:30,Arena Pantanal / Cuiaba
 154,Paysandu / PA,Atlético Goianiense / GO,12/07/2025,18:30,Leônidas Sobré de Castro / Belem
 155,Chapecoense / SC,Remo / PA,13/07/2025,18:30,Índio Condá / Chapeco
+156,Criciúma / SC,Ferroviária / SP,13/07/2025,16:00,Heriberto Hulse / Criciuma
 157,CRB / AL,Coritiba / PR,10/07/2025,21:35,Rei Pelé / Maceio
+158,Athletic / MG,Avaí / SC,14/07/2025,19:00,Estádio Joaquim Portugal  / Sao Joao del Rei 
 159,Gremio Novorizontino - / SP,América / MG,12/07/2025,16:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
 160,Botafogo / SP,Volta Redonda / RJ,14/07/2025,21:30,Santa Cruz / Ribeirao Preto
 161,Coritiba / PR,Paysandu / PA,19/07/2025,18:30,Major Antônio Couto Pereira / Curitiba
@@ -186,6 +189,7 @@ Game,Home,Away,Date,Time,Stadium
 188,América / MG,Athletico Paranaense / PR,27/07/2025,18:30,Raimundo Sampaio / Belo Horizonte
 189,Ferroviária / SP,Operário / PR,26/07/2025,18:30,Ademar Pereira de Barros / Araraquara
 190,Volta Redonda / RJ,Vila Nova / GO,27/07/2025,16:00,Sylvio Raulino de Oliveira / Volta Redonda
+191,Athletico Paranaense / PR,Paysandu / PA,03/08/2025,18:30,Ligga  Arena / Curitiba  
 192,Vila Nova / GO,Coritiba / PR,31/07/2025,21:35,Onésio Brasileiro Alvarenga / Goiania
 193,Cuiabá / MT,Volta Redonda / RJ,04/08/2025,21:30,Arena Pantanal / Cuiaba
 194,Remo / PA,Ferroviária / SP,01/08/2025,19:00,Olímpico do Pará / Belem
@@ -348,6 +352,7 @@ Game,Home,Away,Date,Time,Stadium
 351,Athletico Paranaense / PR,Volta Redonda / RJ,08/11/2025,18:30,Estádio Mario Celso Petraglia / Curitiba
 352,Vila Nova / GO,Avaí / SC,08/11/2025,20:30,Onésio Brasileiro Alvarenga / Goiania
 353,Cuiabá / MT,Goiás / GO,07/11/2025,21:30,Arena Pantanal / Cuiaba
+354,Paysandu / PA,Coritiba / PR,09/11/2025,20:30,Leônidas Sobré de Castro / Belem
 355,Chapecoense / SC,América / MG,10/11/2025,19:00,Índio Condá / Chapeco
 356,Criciúma / SC,Atlético Goianiense / GO,09/11/2025,17:00,Heriberto Hulse / Criciuma
 357,CRB / AL,Operário / PR,09/11/2025,18:30,Rei Pelé / Maceio
