@@ -736,14 +736,17 @@ def find_changes(text):
     """
 
     text = text[text.find("Substituições") :]
+    # since 2024 halftime substitutions are written as "-INT" instead of "45:00 INT"
+    text = re.sub(r"(^|\n)\"?-\s*INT\s*", r"\g<1>45:00 INT", text)
     text = treat_club(text)
-    regex = "\d{2}:\d{2}\s*\dT[a-zA-ZÀ-ÿ\-\.\s]+\/[A-Z]{2}\s*"
+    # "+M:SS" marks substitutions made in added time (e.g. "+4:00 2T")
+    regex = "\+?\d{1,2}:\d{2}\s*\dT[a-zA-ZÀ-ÿ\-\.\s]+\/[A-Z]{2}\s*"
     regex += "\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\.\s]+\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\. ]+|"
-    regex += "\d{2}:\d{2}\s*[a-zA-ZÀ-ÿ\-\.\s]+\/[A-Z]{2}\s*"
+    regex += "\+?\d{1,2}:\d{2}\s*[a-zA-ZÀ-ÿ\-\.\s]+\/[A-Z]{2}\s*"
     regex += "\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\.\s]+\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\. ]+|"
-    regex += "\d{2}:\d{2}\s*[a-zA-ZÀ-ÿ\-\.\s]+\s*"
+    regex += "\+?\d{1,2}:\d{2}\s*[a-zA-ZÀ-ÿ\-\.\s]+\s*"
     regex += "\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\.\s]+\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\. ]+|"
-    regex += "\d{2}:\d{2}\s*\dT\s*[a-zA-ZÀ-ÿ\-\.\s]+\s*"
+    regex += "\+?\d{1,2}:\d{2}\s*\dT\s*[a-zA-ZÀ-ÿ\-\.\s]+\s*"
     regex += "\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\.\s]+\d+\s*\-\s*[a-zA-ZÀ-ÿ\-\. ]+"
     subs = re.findall(regex, text)
 
@@ -774,7 +777,8 @@ def treat_change(change, home, away):
     if "1T" not in change and "2T" not in change and "INT" not in change:
         change = change.replace(":00", ":00 2T")
     change = treat_club(change)
-    time_string = re.findall("\d+:\d+\s*[0-9A-Z]+T", change)[0].replace("TT", "T")
+    # keeps the "+" of added time, so treat_time sends it to the half's last minute
+    time_string = re.findall("\+?\d+:\d+\s*[0-9A-Z]+T", change)[0].replace("TT", "T")
     time = treat_time(time_string)
     subs = re.findall("\d+", change[len(time_string) :])
     player_in, player_out = subs
