@@ -1,0 +1,385 @@
+Game,Home,Away,Date,Time,Stadium
+001,Botafogo / SP,Fortaleza / CE,21/03/2026,19:15,Santa Cruz / Ribeirao Preto
+002,Gremio Novorizontino - / SP,Londrina / PR,22/03/2026,20:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+003,Athletic Club / MG,Ponte Preta / SP,22/03/2026,18:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+004,Operário / PR,Atlético Goianiense / GO,21/03/2026,18:15,Germano Kruger / Ponta Grossa
+005,Ceará / CE,Sao Bernardo / SP,21/03/2026,18:00,Governador Plácido Aderaldo Castelo / Fortaleza
+006,Goiás / GO,América / MG,22/03/2026,18:00,Hailé Pinheiro / Goiania
+007,Avaí / SC,Juventude / RS,22/03/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+008,Náutico / PE,Criciúma / SC,22/03/2026,16:00,Eládio de Barros Carvalho / Recife
+009,Cuiabá / MT,Sport / PE,21/03/2026,20:30,Arena Pantanal / Cuiaba
+010,Vila Nova / GO,CRB / AL,21/03/2026,17:00,Onésio Brasileiro Alvarenga / Goiania
+011,Ponte Preta / SP,Ceará / CE,01/04/2026,21:00,Moisés Lucarelli / Campinas
+012,Sao Bernardo / SP,Operário / PR,02/04/2026,19:00,1º de Maio / Sao Bernardo do Campo
+013,América / MG,Botafogo / SP,01/04/2026,18:00,ARENA MRV / Belo Horizonte
+014,Londrina / PR,Goiás / GO,01/04/2026,19:00,Vitorino Gonçalves Dias / Londrina
+015,Fortaleza / CE,Cuiabá / MT,31/03/2026,19:00,Governador Plácido Aderaldo Castelo / Fortaleza
+016,Atlético Goianiense / GO,Náutico / PE,01/04/2026,19:00,Antônio Accioly / Goiania
+017,Criciúma / SC,Athletic Club / MG,01/04/2026,21:30,Heriberto Hulse / Criciuma
+018,Sport / PE,Vila Nova / GO,01/04/2026,19:00,Adelmar da Costa Carvalho / Recife
+019,CRB / AL,Avaí / SC,01/04/2026,21:30,Rei Pelé / Maceio
+020,Juventude / RS,Gremio Novorizontino - / SP,31/03/2026,18:30,Alfredo Jaconi / Caxias do Sul
+021,Botafogo / SP,Sao Bernardo / SP,05/04/2026,20:30,Santa Cruz / Ribeirao Preto
+022,Gremio Novorizontino - / SP,CRB / AL,05/04/2026,18:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+023,Athletic Club / MG,América / MG,05/04/2026,20:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+024,Londrina / PR,Sport / PE,04/04/2026,20:30,Vitorino Gonçalves Dias / Londrina
+025,Fortaleza / CE,Juventude / RS,04/04/2026,16:00,Governador Plácido Aderaldo Castelo / Fortaleza
+026,Goiás / GO,Criciúma / SC,06/04/2026,21:00,Hailé Pinheiro / Goiania
+027,Avaí / SC,Operário / PR,05/04/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+028,Náutico / PE,Ponte Preta / SP,04/04/2026,18:00,Eládio de Barros Carvalho / Recife
+029,Cuiabá / MT,Ceará / CE,04/04/2026,18:00,Arena Pantanal / Cuiaba
+030,Vila Nova / GO,Atlético Goianiense / GO,04/04/2026,20:00,Onésio Brasileiro Alvarenga / Goiania
+031,Ponte Preta / SP,Vila Nova / GO,11/04/2026,18:00,Moisés Lucarelli / Campinas
+032,Sao Bernardo / SP,Fortaleza / CE,12/04/2026,18:00,1º de Maio / Sao Bernardo do Campo
+033,América / MG,Gremio Novorizontino - / SP,12/04/2026,18:00,Raimundo Sampaio / Belo Horizonte
+034,Operário / PR,Cuiabá / MT,12/04/2026,18:00,Germano Kruger / Ponta Grossa
+035,Ceará / CE,Náutico / PE,11/04/2026,20:30,Governador Plácido Aderaldo Castelo / Fortaleza
+036,Atlético Goianiense / GO,Londrina / PR,12/04/2026,20:30,Antônio Accioly / Goiania
+037,Criciúma / SC,Botafogo / SP,10/04/2026,20:30,Heriberto Hulse / Criciuma
+038,Sport / PE,Avaí / SC,11/04/2026,18:00,Adelmar da Costa Carvalho / Recife
+039,CRB / AL,Athletic Club / MG,12/04/2026,20:00,Rei Pelé / Maceio
+040,Juventude / RS,Goiás / GO,11/04/2026,16:00,Alfredo Jaconi / Caxias do Sul
+041,Botafogo / SP,Atlético Goianiense / GO,19/04/2026,16:00,Santa Cruz / Ribeirao Preto
+042,Gremio Novorizontino - / SP,Athletic Club / MG,19/04/2026,20:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+043,América / MG,Sport / PE,18/04/2026,18:00,Raimundo Sampaio / Belo Horizonte
+044,Londrina / PR,Ceará / CE,19/04/2026,16:00,Vitorino Gonçalves Dias / Londrina
+045,Fortaleza / CE,Criciúma / SC,19/04/2026,20:00,Presidente Vargas / Fortaleza
+046,Goiás / GO,Cuiabá / MT,19/04/2026,18:00,Hailé Pinheiro / Goiania
+047,Avaí / SC,Ponte Preta / SP,18/04/2026,20:30,Aderbal Ramos da Silva / Florianopolis
+048,Náutico / PE,Sao Bernardo / SP,18/04/2026,18:00,Eládio de Barros Carvalho / Recife
+049,CRB / AL,Juventude / RS,18/04/2026,20:45,Rei Pelé / Maceio
+050,Vila Nova / GO,Operário / PR,18/04/2026,18:30,Onésio Brasileiro Alvarenga / Goiania
+051,Ponte Preta / SP,América / MG,24/04/2026,20:00,Moisés Lucarelli / Campinas
+052,Sao Bernardo / SP,Goiás / GO,26/04/2026,16:00,1º de Maio / Sao Bernardo do Campo
+053,Athletic / MG,Náutico / PE,27/04/2026,19:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+054,Operário / PR,Fortaleza / CE,26/04/2026,18:00,Germano Kruger / Ponta Grossa
+055,Ceará / CE,Vila Nova / GO,26/04/2026,18:00,Governador Plácido Aderaldo Castelo / Fortaleza
+056,Atlético Goianiense / GO,Avaí / SC,26/04/2026,20:30,Antônio Accioly / Goiania
+057,Criciúma / SC,CRB / AL,26/04/2026,20:30,Heriberto Hulse / Criciuma
+058,Sport / PE,Gremio Novorizontino - / SP,25/04/2026,20:30,Adelmar da Costa Carvalho / Recife
+059,Cuiabá / MT,Botafogo / SP,22/04/2026,21:30,Arena Pantanal / Cuiaba
+060,Juventude / RS,Londrina / PR,25/04/2026,21:00,Alfredo Jaconi / Caxias do Sul
+061,Botafogo / SP,Náutico / PE,02/05/2026,16:00,Santa Cruz / Ribeirao Preto
+062,Sao Bernardo / SP,Ponte Preta / SP,03/05/2026,16:00,1º de Maio / Sao Bernardo do Campo
+063,América / MG,CRB / AL,03/05/2026,20:30,Raimundo Sampaio / Belo Horizonte
+064,Operário / PR,Londrina / PR,03/05/2026,16:00,Germano Kruger / Ponta Grossa
+065,Fortaleza / CE,Goiás / GO,02/05/2026,20:30,Governador Plácido Aderaldo Castelo / Fortaleza
+066,Atlético Goianiense / GO,Juventude / RS,03/05/2026,18:30,Antônio Accioly / Goiania
+067,Avaí / SC,Gremio Novorizontino - / SP,03/05/2026,20:30,Aderbal Ramos da Silva / Florianopolis
+068,Sport / PE,Ceará / CE,03/05/2026,18:00,Adelmar da Costa Carvalho / Recife
+069,Cuiabá / MT,Criciúma / SC,02/05/2026,18:30,Arena Pantanal / Cuiaba
+070,Vila Nova / GO,Athletic / MG,04/05/2026,19:00,Onésio Brasileiro Alvarenga / Goiania
+071,Ponte Preta / SP,Sport / PE,09/05/2026,18:30,Moisés Lucarelli / Campinas
+072,Gremio Novorizontino - / SP,Botafogo / SP,10/05/2026,19:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+073,Athletic / MG,Cuiabá / MT,09/05/2026,18:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+074,Londrina / PR,Sao Bernardo / SP,12/05/2026,19:30,Vitorino Gonçalves Dias / Londrina
+075,Ceará / CE,Atlético Goianiense / GO,09/05/2026,19:00,Governador Plácido Aderaldo Castelo / Fortaleza
+076,Goiás / GO,Vila Nova / GO,09/05/2026,16:00,Hailé Pinheiro / Goiania
+077,Avaí / SC,Fortaleza / CE,10/05/2026,18:30,Aderbal Ramos da Silva / Florianopolis
+078,Náutico / PE,América / MG,10/05/2026,16:00,Eládio de Barros Carvalho / Recife
+079,CRB / AL,Operário / PR,09/05/2026,20:30,Rei Pelé / Maceio
+080,Juventude / RS,Criciúma / SC,09/05/2026,21:15,Alfredo Jaconi / Caxias do Sul
+081,Ponte Preta / SP,Londrina / PR,18/05/2026,19:00,Moisés Lucarelli / Campinas
+082,Sao Bernardo / SP,América / MG,16/05/2026,16:00,1º de Maio / Sao Bernardo do Campo
+083,Athletic / MG,Juventude / RS,17/05/2026,16:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+084,Operário / PR,Náutico / PE,16/05/2026,16:00,Germano Kruger / Ponta Grossa
+085,Ceará / CE,Fortaleza / CE,17/05/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+086,Goiás / GO,Botafogo / SP,16/05/2026,18:30,Hailé Pinheiro / Goiania
+087,Criciúma / SC,Atlético Goianiense / GO,17/05/2026,18:30,Heriberto Hulse / Criciuma
+088,Sport / PE,CRB / AL,17/05/2026,20:30,Adelmar da Costa Carvalho / Recife
+089,Cuiabá / MT,Gremio Novorizontino - / SP,16/05/2026,20:30,Arena Pantanal / Cuiaba
+090,Vila Nova / GO,Avaí / SC,17/05/2026,18:00,Onésio Brasileiro Alvarenga / Goiania
+091,Botafogo / SP,Athletic / MG,25/05/2026,19:00,Santa Cruz / Ribeirao Preto
+092,Gremio Novorizontino - / SP,Ceará / CE,23/05/2026,16:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+093,América / MG,Vila Nova / GO,24/05/2026,18:30,Raimundo Sampaio / Belo Horizonte
+094,Operário / PR,Criciúma / SC,24/05/2026,20:30,Germano Kruger / Ponta Grossa
+095,Fortaleza / CE,Londrina / PR,23/05/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+096,Atlético Goianiense / GO,Sao Bernardo / SP,24/05/2026,16:00,Antônio Accioly / Goiania
+097,Avaí / SC,Goiás / GO,24/05/2026,19:00,Aderbal Ramos da Silva / Florianopolis
+098,Náutico / PE,Cuiabá / MT,22/05/2026,19:00,Eládio de Barros Carvalho / Recife
+099,CRB / AL,Ponte Preta / SP,24/05/2026,16:30,Rei Pelé / Maceio
+100,Juventude / RS,Sport / PE,23/05/2026,20:30,Alfredo Jaconi / Caxias do Sul
+101,Ponte Preta / SP,Botafogo / SP,01/06/2026,19:00,Moisés Lucarelli / Campinas
+102,Sao Bernardo / SP,Gremio Novorizontino - / SP,31/05/2026,11:00,1º de Maio / Sao Bernardo do Campo
+103,Athletic / MG,Fortaleza / CE,30/05/2026,18:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+104,Londrina / PR,Vila Nova / GO,31/05/2026,11:00,Vitorino Gonçalves Dias / Londrina
+105,Ceará / CE,Operário / PR,31/05/2026,16:00,Governador Plácido Aderaldo Castelo / Fortaleza
+106,Atlético Goianiense / GO,Goiás / GO,30/05/2026,16:00,Antônio Accioly / Goiania
+107,Avaí / SC,Criciúma / SC,30/05/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+108,Sport / PE,Náutico / PE,30/05/2026,20:30,Adelmar da Costa Carvalho / Recife
+109,Cuiabá / MT,CRB / AL,31/05/2026,20:30,Arena Pantanal / Cuiaba
+110,Juventude / RS,América / MG,29/05/2026,21:00,Alfredo Jaconi / Caxias do Sul
+111,Ponte Preta / SP,Cuiabá / MT,09/06/2026,19:00,Moisés Lucarelli / Campinas
+112,Sport / PE,Athletic / MG,10/06/2026,21:00,Adelmar da Costa Carvalho / Recife
+113,América / MG,Atlético Goianiense / GO,08/06/2026,20:00,Raimundo Sampaio / Belo Horizonte
+114,Operário / PR,Juventude / RS,05/06/2026,20:00,Major Antônio Couto Pereira / Curitiba
+115,Ceará / CE,Avaí / SC,10/06/2026,20:00,Presidente Vargas / Fortaleza
+116,Goiás / GO,Gremio Novorizontino - / SP,10/06/2026,20:00,Hailé Pinheiro / Goiania
+117,Criciúma / SC,Londrina / PR,06/06/2026,11:00,Heriberto Hulse / Criciuma
+118,Náutico / PE,Fortaleza / CE,09/06/2026,19:00,Eládio de Barros Carvalho / Recife
+119,CRB / AL,Sao Bernardo / SP,07/06/2026,16:00,Rei Pelé / Maceio
+120,Vila Nova / GO,Botafogo / SP,08/06/2026,20:00,Onésio Brasileiro Alvarenga / Goiania
+121,Botafogo / SP,Operário / PR,14/06/2026,19:00,Santa Cruz / Ribeirao Preto
+122,Sao Bernardo / SP,Sport / PE,14/06/2026,11:00,1º de Maio / Sao Bernardo do Campo
+123,Athletic / MG,Goiás / GO,14/06/2026,16:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+124,Londrina / PR,Avaí / SC,15/06/2026,21:00,Vitorino Gonçalves Dias / Londrina
+125,Fortaleza / CE,América / MG,16/06/2026,20:00,Governador Plácido Aderaldo Castelo / Fortaleza
+126,Atlético Goianiense / GO,CRB / AL,12/06/2026,19:00,Antônio Accioly / Goiania
+127,Criciúma / SC,Ceará / CE,15/06/2026,21:00,Heriberto Hulse / Criciuma
+128,Gremio Novorizontino - / SP,Náutico / PE,14/06/2026,19:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+129,Cuiabá / MT,Vila Nova / GO,14/06/2026,17:00,Arena Pantanal / Cuiaba
+130,Juventude / RS,Ponte Preta / SP,14/06/2026,11:00,Alfredo Jaconi / Caxias do Sul
+131,Ponte Preta / SP,Gremio Novorizontino - / SP,22/06/2026,20:00,Moisés Lucarelli / Campinas
+132,Sao Bernardo / SP,Juventude / RS,21/06/2026,17:00,1º de Maio / Sao Bernardo do Campo
+133,América / MG,Criciúma / SC,23/06/2026,20:00,Raimundo Sampaio / Belo Horizonte
+134,Londrina / PR,Athletic / MG,20/06/2026,11:00,Vitorino Gonçalves Dias / Londrina
+135,Ceará / CE,Botafogo / SP,20/06/2026,19:00,Presidente Vargas / Fortaleza
+136,Goiás / GO,Operário / PR,21/06/2026,18:30,Hailé Pinheiro / Goiania
+137,Avaí / SC,Cuiabá / MT,21/06/2026,11:00,Aderbal Ramos da Silva / Florianopolis
+138,Sport / PE,Atlético Goianiense / GO,18/06/2026,21:00,Adelmar da Costa Carvalho / Recife
+139,CRB / AL,Fortaleza / CE,21/06/2026,16:00,Rei Pelé / Maceio
+140,Vila Nova / GO,Náutico / PE,20/06/2026,19:00,Onésio Brasileiro Alvarenga / Goiania
+141,Botafogo / SP,CRB / AL,30/06/2026,20:00,Santa Cruz / Ribeirao Preto
+142,Gremio Novorizontino - / SP,Vila Nova / GO,26/06/2026,19:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+143,Athletic / MG,Avaí / SC,28/06/2026,16:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+144,Operário / PR,América / MG,27/06/2026,11:00,Germano Kruger / Ponta Grossa
+145,Fortaleza / CE,Sport / PE,28/06/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+146,Atlético Goianiense / GO,Ponte Preta / SP,28/06/2026,16:00,Antônio Accioly / Goiania
+147,Criciúma / SC,São Bernardo / SP,27/06/2026,16:00,Heriberto Hulse / Criciuma
+148,Náutico / PE,Goiás / GO,28/06/2026,18:30,Eládio de Barros Carvalho / Recife
+149,Cuiabá / MT,Londrina / PR,25/06/2026,20:30,Arena Pantanal / Cuiaba
+150,Juventude / RS,Ceará / CE,28/06/2026,16:00,Alfredo Jaconi / Caxias do Sul
+151,Botafogo / SP,Avaí / SC,06/07/2026,19:00,Santa Cruz / Ribeirao Preto
+152,Gremio Novorizontino - / SP,Atlético Goianiense / GO,04/07/2026,16:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+153,Athletic / MG,Operário / PR,07/07/2026,20:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+154,Londrina / PR,CRB / AL,04/07/2026,16:00,Vitorino Gonçalves Dias / Londrina
+155,Fortaleza / CE,Ponte Preta / SP,02/07/2026,21:00,Governador Plácido Aderaldo Castelo / Fortaleza
+156,Goiás / GO,Ceará / CE,04/07/2026,20:00,Hailé Pinheiro / Goiania
+157,Criciúma / SC,Sport / PE,04/07/2026,16:00,Heriberto Hulse / Criciuma
+158,Náutico / PE,Juventude / RS,05/07/2026,20:30,Eládio de Barros Carvalho / Recife
+159,Cuiabá / MT,América / MG,02/07/2026,20:00,Arena Pantanal / Cuiaba
+160,Vila Nova / GO,São Bernardo / SP,06/07/2026,19:00,Onésio Brasileiro Alvarenga / Goiania
+161,Ponte Preta / SP,Criciúma / SC,08/07/2026,20:00,Moisés Lucarelli / Campinas
+162,São Bernardo / SP,Cuiabá / MT,12/07/2026,16:00,1º de Maio / Sao Bernardo do Campo
+163,América / MG,Londrina / PR,13/07/2026,19:00,Raimundo Sampaio / Belo Horizonte
+164,Operário / PR,Gremio Novorizontino - / SP,12/07/2026,11:00,Germano Kruger / Ponta Grossa
+165,Ceará / CE,Athletic / MG,13/07/2026,20:30,Presidente Vargas / Fortaleza
+166,Atlético Goianiense / GO,Fortaleza / CE,12/07/2026,18:00,Antônio Accioly / Goiania
+167,Avaí / SC,Náutico / PE,12/07/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+168,Sport / PE,Botafogo / SP,10/07/2026,20:00,Adelmar da Costa Carvalho / Recife
+169,CRB / AL,Goiás / GO,12/07/2026,19:00,Rei Pelé / Maceio
+170,Juventude / RS,Vila Nova / GO,10/07/2026,19:00,Alfredo Jaconi / Caxias do Sul
+171,Ponte Preta / SP,Goiás / GO,18/07/2026,16:00,Moisés Lucarelli / Campinas
+172,São Bernardo / SP,Avaí / SC,17/07/2026,19:00,1º de Maio / Sao Bernardo do Campo
+173,América / MG,Ceará / CE,17/07/2026,19:00,Raimundo Sampaio / Belo Horizonte
+174,Londrina / PR,Botafogo / SP,17/07/2026,21:00,Vitorino Gonçalves Dias / Londrina
+175,Fortaleza / CE,Gremio Novorizontino - / SP,17/07/2026,21:00,Governador Plácido Aderaldo Castelo / Fortaleza
+176,Atlético Goianiense / GO,Athletic / MG,18/07/2026,18:00,Antônio Accioly / Goiania
+177,Criciúma / SC,Vila Nova / GO,18/07/2026,16:00,Heriberto Hulse / Criciuma
+178,Sport / PE,Operário / PR,18/07/2026,16:00,Adelmar da Costa Carvalho / Recife
+179,CRB / AL,Náutico / PE,16/07/2026,20:00,Rei Pelé / Maceio
+180,Juventude / RS,Cuiabá / MT,17/07/2026,19:00,Alfredo Jaconi / Caxias do Sul
+181,Botafogo / SP,Juventude / RS,23/07/2026,21:30,Santa Cruz / Ribeirao Preto
+182,Gremio Novorizontino - / SP,Criciúma / SC,21/07/2026,19:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+183,Athletic / MG,São Bernardo / SP,23/07/2026,19:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+184,Operário / PR,Ponte Preta / SP,22/07/2026,19:30,Germano Kruger / Ponta Grossa
+185,Ceará / CE,CRB / AL,22/07/2026,19:30,Presidente Vargas / Fortaleza
+186,Goiás / GO,Sport / PE,22/07/2026,20:30,Hailé Pinheiro / Goiania
+187,Avaí / SC,América / MG,21/07/2026,19:30,Aderbal Ramos da Silva / Florianopolis
+188,Náutico / PE,Londrina / PR,22/07/2026,21:30,Eládio de Barros Carvalho / Recife
+189,Cuiabá / MT,Atlético Goianiense / GO,23/07/2026,20:30,Arena Pantanal / Cuiaba
+190,Vila Nova / GO,Fortaleza / CE,21/07/2026,21:35,Onésio Brasileiro Alvarenga / Goiania
+191,Ponte Preta / SP,Athletic / MG,28/07/2026,19:30,Moisés Lucarelli / Campinas
+192,São Bernardo / SP,Ceará / CE,26/07/2026,16:00,1º de Maio / Sao Bernardo do Campo
+193,América / MG,Goiás / GO,26/07/2026,18:30,Raimundo Sampaio / Belo Horizonte
+194,Londrina / PR,Gremio Novorizontino - / SP,26/07/2026,18:30,Vitorino Gonçalves Dias / Londrina
+195,Fortaleza / CE,Botafogo / SP,28/07/2026,21:35,Governador Plácido Aderaldo Castelo / Fortaleza
+196,Atlético Goianiense / GO,Operário / PR,27/07/2026,19:30,Antônio Accioly / Goiania
+197,Criciúma / SC,Náutico / PE,26/07/2026,16:00,Heriberto Hulse / Criciuma
+198,Sport / PE,Cuiabá / MT,27/07/2026,19:30,Adelmar da Costa Carvalho / Recife
+199,CRB / AL,Vila Nova / GO,27/07/2026,19:30,Rei Pelé / Maceio
+200,Juventude / RS,Avaí / SC,28/07/2026,19:30,Alfredo Jaconi / Caxias do Sul
+201,Botafogo / SP,América / MG,08/08/2026,18:30,Santa Cruz / Ribeirao Preto
+202,Gremio Novorizontino - / SP,Juventude / RS,09/08/2026,16:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+203,Athletic / MG,Criciúma / SC,09/08/2026,11:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+204,Operário / PR,São Bernardo / SP,07/08/2026,19:30,Germano Kruger / Ponta Grossa
+205,Ceará / CE,Ponte Preta / SP,07/08/2026,20:30,Governador Plácido Aderaldo Castelo / Fortaleza
+206,Goiás / GO,Londrina / PR,10/08/2026,19:30,Hailé Pinheiro / Goiania
+207,Avaí / SC,CRB / AL,11/08/2026,19:30,Aderbal Ramos da Silva / Florianopolis
+208,Náutico / PE,Atlético Goianiense / GO,09/08/2026,16:00,Eládio de Barros Carvalho / Recife
+209,Cuiabá / MT,Fortaleza / CE,09/08/2026,18:00,Arena Pantanal / Cuiaba
+210,Vila Nova / GO,Sport / PE,08/08/2026,16:00,Onésio Brasileiro Alvarenga / Goiania
+211,Ponte Preta / SP,Náutico / PE,14/08/2026,19:30,Moisés Lucarelli / Campinas
+212,São Bernardo / SP,Botafogo / SP,14/08/2026,19:30,1º de Maio / Sao Bernardo do Campo
+213,América / MG,Athletic / MG,16/08/2026,18:30,Raimundo Sampaio / Belo Horizonte
+214,Operário / PR,Avaí / SC,16/08/2026,11:00,Germano Kruger / Ponta Grossa
+215,Ceará / CE,Cuiabá / MT,15/08/2026,16:00,Governador Plácido Aderaldo Castelo / Fortaleza
+216,Atlético Goianiense / GO,Vila Nova / GO,15/08/2026,16:00,Antônio Accioly / Goiania
+217,Criciúma / SC,Goiás / GO,15/08/2026,16:00,Heriberto Hulse / Criciuma
+218,Sport / PE,Londrina / PR,14/08/2026,20:30,Adelmar da Costa Carvalho / Recife
+219,CRB / AL,Gremio Novorizontino - / SP,16/08/2026,18:30,Rei Pelé / Maceio
+220,Juventude / RS,Fortaleza / CE,15/08/2026,18:30,Alfredo Jaconi / Caxias do Sul
+221,Botafogo / SP,Criciúma / SC,19/08/2026,21:30,Santa Cruz / Ribeirao Preto
+222,Gremio Novorizontino - / SP,América / MG,20/08/2026,20:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+223,Athletic / MG,CRB / AL,20/08/2026,19:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+224,Londrina / PR,Atlético Goianiense / GO,18/08/2026,19:30,Vitorino Gonçalves Dias / Londrina
+225,Fortaleza / CE,São Bernardo / SP,19/08/2026,19:30,Governador Plácido Aderaldo Castelo / Fortaleza
+226,Goiás / GO,Juventude / RS,18/08/2026,21:35,Hailé Pinheiro / Goiania
+227,Avaí / SC,Sport / PE,19/08/2026,19:30,Aderbal Ramos da Silva / Florianopolis
+228,Náutico / PE,Ceará / CE,18/08/2026,21:30,Eládio de Barros Carvalho / Recife
+229,Cuiabá / MT,Operário / PR,19/08/2026,20:30,Arena Pantanal / Cuiaba
+230,Vila Nova / GO,Ponte Preta / SP,19/08/2026,20:30,Onésio Brasileiro Alvarenga / Goiania
+231,Ponte Preta / SP,Avaí / SC,23/08/2026,16:00,Moisés Lucarelli / Campinas
+232,São Bernardo / SP,Náutico / PE,23/08/2026,16:00,1º de Maio / Sao Bernardo do Campo
+233,Athletic / MG,Gremio Novorizontino - / SP,24/08/2026,19:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+234,Operário / PR,Vila Nova / GO,23/08/2026,18:00,Germano Kruger / Ponta Grossa
+235,Ceará / CE,Londrina / PR,22/08/2026,18:00,Governador Plácido Aderaldo Castelo / Fortaleza
+236,Atlético Goianiense / GO,Botafogo / SP,25/08/2026,19:30,Antônio Accioly / Goiania
+237,Criciúma / SC,Fortaleza / CE,23/08/2026,18:30,Heriberto Hulse / Criciuma
+238,Sport / PE,América / MG,24/08/2026,19:30,Adelmar da Costa Carvalho / Recife
+239,Cuiabá / MT,Goiás / GO,22/08/2026,18:30,Arena Pantanal / Cuiaba
+240,Juventude / RS,CRB / AL,25/08/2026,19:30,Alfredo Jaconi / Caxias do Sul
+241,Botafogo / SP,Cuiabá / MT,29/08/2026,18:30,Santa Cruz / Ribeirao Preto
+242,Gremio Novorizontino - / SP,Sport / PE,28/08/2026,20:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+243,América / MG,Ponte Preta / SP,30/08/2026,16:00,Raimundo Sampaio / Belo Horizonte
+244,Londrina / PR,Juventude / RS,01/09/2026,19:30,Vitorino Gonçalves Dias / Londrina
+245,Fortaleza / CE,Operário / PR,31/08/2026,19:30,Governador Plácido Aderaldo Castelo / Fortaleza
+246,Goiás / GO,São Bernardo / SP,28/08/2026,19:30,Hailé Pinheiro / Goiania
+247,Avaí / SC,Atlético Goianiense / GO,30/08/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+248,Náutico / PE,Athletic / MG,28/08/2026,20:30,Eládio de Barros Carvalho / Recife
+249,CRB / AL,Criciúma / SC,30/08/2026,18:00,Rei Pelé / Maceio
+250,Vila Nova / GO,Ceará / CE,30/08/2026,18:30,Onésio Brasileiro Alvarenga / Goiania
+251,Ponte Preta / SP,São Bernardo / SP,06/09/2026,18:30,Moisés Lucarelli / Campinas
+252,Gremio Novorizontino - / SP,Avaí / SC,05/09/2026,16:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+253,Athletic / MG,Vila Nova / GO,04/09/2026,20:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+254,Londrina / PR,Operário / PR,06/09/2026,11:00,Vitorino Gonçalves Dias / Londrina
+255,Ceará / CE,Sport / PE,05/09/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+256,Goiás / GO,Fortaleza / CE,05/09/2026,16:00,Hailé Pinheiro / Goiania
+257,Criciúma / SC,Cuiabá / MT,04/09/2026,19:30,Heriberto Hulse / Criciuma
+258,Náutico / PE,Botafogo / SP,03/09/2026,20:00,Eládio de Barros Carvalho / Recife
+259,CRB / AL,América / MG,04/09/2026,21:30,Rei Pelé / Maceio
+260,Juventude / RS,Atlético Goianiense / GO,05/09/2026,18:00,Alfredo Jaconi / Caxias do Sul
+261,Botafogo / SP,Gremio Novorizontino - / SP,09/09/2026,19:30,Santa Cruz / Ribeirao Preto
+262,São Bernardo / SP,Londrina / PR,10/09/2026,19:30,1º de Maio / Sao Bernardo do Campo
+263,América / MG,Náutico / PE,09/09/2026,20:30,Raimundo Sampaio / Belo Horizonte
+264,Operário / PR,CRB / AL,09/09/2026,20:30,Germano Kruger / Ponta Grossa
+265,Fortaleza / CE,Avaí / SC,09/09/2026,19:30,Governador Plácido Aderaldo Castelo / Fortaleza
+266,Atlético Goianiense / GO,Ceará / CE,09/09/2026,21:30,Antônio Accioly / Goiania
+267,Criciúma / SC,Juventude / RS,08/09/2026,21:00,Heriberto Hulse / Criciuma
+268,Sport / PE,Ponte Preta / SP,10/09/2026,21:30,Adelmar da Costa Carvalho / Recife
+269,Cuiabá / MT,Athletic / MG,08/09/2026,20:30,Arena Pantanal / Cuiaba
+270,Vila Nova / GO,Goiás / GO,10/09/2026,19:30,Onésio Brasileiro Alvarenga / Goiania
+271,Botafogo / SP,Goiás / GO,14/09/2026,19:30,Santa Cruz / Ribeirao Preto
+272,Gremio Novorizontino - / SP,Cuiabá / MT,13/09/2026,18:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+273,América / MG,São Bernardo / SP,14/09/2026,19:30,Raimundo Sampaio / Belo Horizonte
+274,Londrina / PR,Ponte Preta / SP,15/09/2026,19:30,Vitorino Gonçalves Dias / Londrina
+275,Fortaleza / CE,Ceará / CE,13/09/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+276,Atlético Goianiense / GO,Criciúma / SC,13/09/2026,16:00,Antônio Accioly / Goiania
+277,Avaí / SC,Vila Nova / GO,14/09/2026,21:30,Aderbal Ramos da Silva / Florianopolis
+278,Náutico / PE,Operário / PR,15/09/2026,19:30,Eládio de Barros Carvalho / Recife
+279,CRB / AL,Sport / PE,15/09/2026,21:00,Rei Pelé / Maceio
+280,Juventude / RS,Athletic / MG,13/09/2026,18:00,Alfredo Jaconi / Caxias do Sul
+281,Ponte Preta / SP,CRB / AL,20/09/2026,11:00,Moisés Lucarelli / Campinas
+282,São Bernardo / SP,Atlético Goianiense / GO,18/09/2026,21:00,1º de Maio / Sao Bernardo do Campo
+283,Athletic / MG,Botafogo / SP,19/09/2026,18:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+284,Londrina / PR,Fortaleza / CE,20/09/2026,18:30,Vitorino Gonçalves Dias / Londrina
+285,Ceará / CE,Gremio Novorizontino - / SP,18/09/2026,20:30,Governador Plácido Aderaldo Castelo / Fortaleza
+286,Goiás / GO,Avaí / SC,20/09/2026,16:00,Hailé Pinheiro / Goiania
+287,Criciúma / SC,Operário / PR,22/09/2026,19:30,Heriberto Hulse / Criciuma
+288,Sport / PE,Juventude / RS,19/09/2026,16:30,Adelmar da Costa Carvalho / Recife
+289,Cuiabá / MT,Náutico / PE,21/09/2026,21:30,Arena Pantanal / Cuiaba
+290,Vila Nova / GO,América / MG,18/09/2026,19:30,Onésio Brasileiro Alvarenga / Goiania
+291,Botafogo / SP,Ponte Preta / SP,29/09/2026,19:30,Santa Cruz / Ribeirao Preto
+292,Gremio Novorizontino - / SP,São Bernardo / SP,25/09/2026,19:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+293,América / MG,Juventude / RS,28/09/2026,19:30,Raimundo Sampaio / Belo Horizonte
+294,Operário / PR,Ceará / CE,26/09/2026,16:30,Germano Kruger / Ponta Grossa
+295,Fortaleza / CE,Athletic / MG,27/09/2026,18:30,Governador Plácido Aderaldo Castelo / Fortaleza
+296,Goiás / GO,Atlético Goianiense / GO,26/09/2026,18:30,Hailé Pinheiro / Goiania
+297,Criciúma / SC,Avaí / SC,27/09/2026,11:00,Heriberto Hulse / Criciuma
+298,Náutico / PE,Sport / PE,26/09/2026,16:30,Eládio de Barros Carvalho / Recife
+299,CRB / AL,Cuiabá / MT,27/09/2026,16:00,Rei Pelé / Maceio
+300,Vila Nova / GO,Londrina / PR,25/09/2026,20:30,Onésio Brasileiro Alvarenga / Goiania
+301,Botafogo / SP,Vila Nova / GO,03/10/2026,18:30,Santa Cruz / Ribeirao Preto
+302,São Bernardo / SP,CRB / AL,02/10/2026,19:30,1º de Maio / Sao Bernardo do Campo
+303,Athletic / MG,Sport / PE,01/10/2026,20:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+304,Londrina / PR,Criciúma / SC,02/10/2026,20:30,Vitorino Gonçalves Dias / Londrina
+305,Fortaleza / CE,Náutico / PE,02/10/2026,21:35,Governador Plácido Aderaldo Castelo / Fortaleza
+306,Atlético Goianiense / GO,América / MG,03/10/2026,16:00,Antônio Accioly / Goiania
+307,Avaí / SC,Ceará / CE,03/10/2026,11:00,Aderbal Ramos da Silva / Florianopolis
+308,Gremio Novorizontino - / SP,Goiás / GO,01/10/2026,21:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+309,Cuiabá / MT,Ponte Preta / SP,03/10/2026,17:00,Arena Pantanal / Cuiaba
+310,Juventude / RS,Operário / PR,02/10/2026,20:45,Alfredo Jaconi / Caxias do Sul
+311,Ponte Preta / SP,Juventude / RS,06/10/2026,21:35,Ítalo Mário Limongi / Indaiatuba
+312,Sport / PE,São Bernardo / SP,06/10/2026,19:30,Adelmar da Costa Carvalho / Recife
+313,América / MG,Fortaleza / CE,07/10/2026,20:30,Raimundo Sampaio / Belo Horizonte
+314,Operário / PR,Botafogo / SP,07/10/2026,19:30,Germano Kruger / Ponta Grossa
+315,Ceará / CE,Criciúma / SC,08/10/2026,19:30,Governador Plácido Aderaldo Castelo / Fortaleza
+316,Goiás / GO,Athletic / MG,06/10/2026,20:30,Hailé Pinheiro / Goiania
+317,Avaí / SC,Londrina / PR,07/10/2026,19:30,Aderbal Ramos da Silva / Florianopolis
+318,Náutico / PE,Gremio Novorizontino - / SP,08/10/2026,19:30,Eládio de Barros Carvalho / Recife
+319,CRB / AL,Atlético Goianiense / GO,07/10/2026,20:30,Rei Pelé / Maceio
+320,Vila Nova / GO,Cuiabá / MT,07/10/2026,20:30,Onésio Brasileiro Alvarenga / Goiania
+321,Botafogo / SP,Ceará / CE,12/10/2026,21:00,Santa Cruz / Ribeirao Preto
+322,Gremio Novorizontino - / SP,Ponte Preta / SP,12/10/2026,19:00,Dr. Jorge Ismael de Biasi / Novo Horizonte
+323,Athletic / MG,Londrina / PR,13/10/2026,19:30,Estádio Joaquim Portugal  / Sao Joao del Rei
+324,Operário / PR,Goiás / GO,11/10/2026,18:30,Germano Kruger / Ponta Grossa
+325,Fortaleza / CE,CRB / AL,12/10/2026,16:00,Governador Plácido Aderaldo Castelo / Fortaleza
+326,Atlético Goianiense / GO,Sport / PE,11/10/2026,16:10,Antônio Accioly / Goiania
+327,Criciúma / SC,América / MG,12/10/2026,19:30,Heriberto Hulse / Criciuma
+328,Náutico / PE,Vila Nova / GO,11/10/2026,17:30,Eládio de Barros Carvalho / Recife
+329,Cuiabá / MT,Avaí / SC,11/10/2026,18:30,Arena Pantanal / Cuiaba
+330,Juventude / RS,São Bernardo / SP,11/10/2026,16:00,Alfredo Jaconi / Caxias do Sul
+331,Ponte Preta / SP,Atlético Goianiense / GO,16/10/2026,19:30,Ítalo Mário Limongi / Indaiatuba
+332,São Bernardo / SP,Criciúma / SC,18/10/2026,16:00,1º de Maio / Sao Bernardo do Campo
+333,América / MG,Operário / PR,17/10/2026,18:30,Raimundo Sampaio / Belo Horizonte
+334,Londrina / PR,Cuiabá / MT,20/10/2026,19:30,Vitorino Gonçalves Dias / Londrina
+335,Ceará / CE,Juventude / RS,17/10/2026,16:30,Governador Plácido Aderaldo Castelo / Fortaleza
+336,Goiás / GO,Náutico / PE,19/10/2026,19:30,Hailé Pinheiro / Goiania
+337,Avaí / SC,Athletic / MG,18/10/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+338,Sport / PE,Fortaleza / CE,16/10/2026,20:30,Adelmar da Costa Carvalho / Recife
+339,CRB / AL,Botafogo / SP,18/10/2026,16:00,Rei Pelé / Maceio
+340,Vila Nova / GO,Gremio Novorizontino - / SP,18/10/2026,18:00,Onésio Brasileiro Alvarenga / Goiania
+341,Ponte Preta / SP,Fortaleza / CE,24/10/2026,18:30,Ítalo Mário Limongi / Indaiatuba
+342,São Bernardo / SP,Vila Nova / GO,24/10/2026,16:30,1º de Maio / Sao Bernardo do Campo
+343,América / MG,Cuiabá / MT,26/10/2026,19:30,Raimundo Sampaio / Belo Horizonte
+344,Operário / PR,Athletic / MG,23/10/2026,19:30,Germano Kruger / Ponta Grossa
+345,Ceará / CE,Goiás / GO,27/10/2026,20:00,Governador Plácido Aderaldo Castelo / Fortaleza
+346,Atlético Goianiense / GO,Gremio Novorizontino - / SP,24/10/2026,16:30,Antônio Accioly / Goiania
+347,Avaí / SC,Botafogo / SP,24/10/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+348,Sport / PE,Criciúma / SC,23/10/2026,21:00,Adelmar da Costa Carvalho / Recife
+349,CRB / AL,Londrina / PR,24/10/2026,18:30,Rei Pelé / Maceio
+350,Juventude / RS,Náutico / PE,26/10/2026,20:30,Alfredo Jaconi / Caxias do Sul
+351,Botafogo / SP,Sport / PE,31/10/2026,16:00,Santa Cruz / Ribeirao Preto
+352,Gremio Novorizontino - / SP,Operário / PR,01/11/2026,18:30,Dr. Jorge Ismael de Biasi / Novo Horizonte
+353,Athletic / MG,Ceará / CE,02/11/2026,18:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+354,Londrina / PR,América / MG,01/11/2026,16:00,Vitorino Gonçalves Dias / Londrina
+355,Fortaleza / CE,Atlético Goianiense / GO,02/11/2026,16:00,Governador Plácido Aderaldo Castelo / Fortaleza
+356,Goiás / GO,CRB / AL,02/11/2026,20:30,Hailé Pinheiro / Goiania
+357,Criciúma / SC,Ponte Preta / SP,30/10/2026,19:30,Heriberto Hulse / Criciuma
+358,Náutico / PE,Avaí / SC,31/10/2026,19:30,Eládio de Barros Carvalho / Recife
+359,Cuiabá / MT,São Bernardo / SP,01/11/2026,18:30,Arena Pantanal / Cuiaba
+360,Vila Nova / GO,Juventude / RS,31/10/2026,17:30,Onésio Brasileiro Alvarenga / Goiania
+361,Botafogo / SP,Londrina / PR,05/11/2026,19:30,Santa Cruz / Ribeirao Preto
+362,Gremio Novorizontino - / SP,Fortaleza / CE,07/11/2026,16:10,Dr. Jorge Ismael de Biasi / Novo Horizonte
+363,Athletic / MG,Atlético Goianiense / GO,08/11/2026,16:00,Estádio Joaquim Portugal  / Sao Joao del Rei
+364,Operário / PR,Sport / PE,06/11/2026,19:30,Germano Kruger / Ponta Grossa
+365,Ceará / CE,América / MG,08/11/2026,19:15,Governador Plácido Aderaldo Castelo / Fortaleza
+366,Goiás / GO,Ponte Preta / SP,08/11/2026,19:15,Hailé Pinheiro / Goiania
+367,Avaí / SC,São Bernardo / SP,07/11/2026,16:00,Aderbal Ramos da Silva / Florianopolis
+368,Náutico / PE,CRB / AL,07/11/2026,21:30,Eládio de Barros Carvalho / Recife
+369,Cuiabá / MT,Juventude / RS,07/11/2026,20:00,Arena Pantanal / Cuiaba
+370,Vila Nova / GO,Criciúma / SC,07/11/2026,20:00,Onésio Brasileiro Alvarenga / Goiania
+371,Ponte Preta / SP,Operário / PR,12/11/2026,19:00,Ítalo Mário Limongi / Indaiatuba
+372,São Bernardo / SP,Athletic / MG,12/11/2026,20:00,1º de Maio / Sao Bernardo do Campo
+373,América / MG,Avaí / SC,14/11/2026,16:30,Raimundo Sampaio / Belo Horizonte
+374,Londrina / PR,Náutico / PE,11/11/2026,19:00,Vitorino Gonçalves Dias / Londrina
+375,Fortaleza / CE,Vila Nova / GO,14/11/2026,16:30,Governador Plácido Aderaldo Castelo / Fortaleza
+376,Atlético Goianiense / GO,Cuiabá / MT,14/11/2026,16:30,Antônio Accioly / Goiania
+377,Criciúma / SC,Gremio Novorizontino - / SP,14/11/2026,16:30,Heriberto Hulse / Criciuma
+378,Sport / PE,Goiás / GO,14/11/2026,16:30,Adelmar da Costa Carvalho / Recife
+379,CRB / AL,Ceará / CE,14/11/2026,16:30,Rei Pelé / Maceio
+380,Juventude / RS,Botafogo / SP,14/11/2026,16:30,Alfredo Jaconi / Caxias do Sul
+381,Atlético Goianiense / GO,Vila Nova / GO,22/11/2026,18:30,Antônio Accioly / Goiania
+382,Criciúma / SC,Fortaleza / CE,22/11/2026,16:00,Heriberto Hulse / Criciuma
+383,Vila Nova / GO,Atlético Goianiense / GO,27/11/2026,20:00,Onésio Brasileiro Alvarenga / Goiania
+384,Fortaleza / CE,Criciúma / SC,28/11/2026,20:00,Governador Plácido Aderaldo Castelo / Fortaleza

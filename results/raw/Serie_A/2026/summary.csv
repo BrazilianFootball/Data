@@ -1,0 +1,381 @@
+Game,Home,Away,Date,Time,Stadium
+001,Fluminense / RJ,Grêmio / RS,28/01/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+002,Botafogo / RJ,Cruzeiro / MG,29/01/2026,21:30,Nilton Santos / Rio de Janeiro
+003,São Paulo / SP,Flamengo / RJ,28/01/2026,21:30,Cícero Pompeu de Toledo / Sao Paulo
+004,Corinthians / SP,Bahia / BA,28/01/2026,20:00,Urbano Caldeira / Santos
+005,Mirassol / SP,Vasco da Gama / RJ,29/01/2026,20:00,José Maria de Campos Maia / Mirassol
+006,Atlético Mineiro / MG,Palmeiras / SP,28/01/2026,19:00,ARENA MRV / Belo Horizonte
+007,Internacional / RS,Athletico Paranaense / PR,28/01/2026,19:00,José Pinheiro Borda / Porto Alegre
+008,Coritiba / PR,Red Bull Bragantino / SP,28/01/2026,19:00,Major Antônio Couto Pereira / Curitiba
+009,Vitória / BA,Remo / PA,28/01/2026,19:00,Manoel Barradas / Salvador
+010,Chapecoense / SC,Santos / SP,28/01/2026,20:00,Índio Condá / Chapeco
+011,Flamengo / RJ,Internacional / RS,04/02/2026,19:00,Jornalista Mário Filho / Rio de Janeiro
+012,Vasco da Gama / RJ,Chapecoense / SC,05/02/2026,20:00,São Januário / Rio de Janeiro
+013,Santos / SP,São Paulo / SP,04/02/2026,20:00,Urbano Caldeira / Santos
+014,Palmeiras / SP,Vitória / BA,04/02/2026,21:30,Arena Barueri / Barueri
+015,Red Bull Bragantino / SP,Atlético Mineiro / MG,04/02/2026,19:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+016,Cruzeiro / MG,Coritiba / PR,05/02/2026,21:30,Magalhães Pinto / Belo Horizonte
+017,Grêmio / RS,Botafogo / RJ,04/02/2026,21:30,Arena do Grêmio / Porto Alegre
+018,Athletico Paranaense / PR,Corinthians / SP,19/02/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+019,Bahia / BA,Fluminense / RJ,05/02/2026,19:00,Octávio Mangabeira / Salvador
+020,Remo / PA,Mirassol / SP,04/02/2026,20:00,Olímpico do Pará / Belem
+021,Fluminense / RJ,Botafogo / RJ,12/02/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+022,Vasco da Gama / RJ,Bahia / BA,11/02/2026,21:30,São Januário / Rio de Janeiro
+023,São Paulo / SP,Grêmio / RS,11/02/2026,21:30,Cícero Pompeu de Toledo / Sao Paulo
+024,Corinthians / SP,Red Bull Bragantino / SP,12/02/2026,20:00,Arena Corinthians / Sao Paulo
+025,Mirassol / SP,Cruzeiro / MG,11/02/2026,19:00,José Maria de Campos Maia / Mirassol
+026,Atlético Mineiro / MG,Remo / PA,11/02/2026,20:00,ARENA MRV / Belo Horizonte
+027,Internacional / RS,Palmeiras / SP,12/02/2026,21:30,José Pinheiro Borda / Porto Alegre
+028,Athletico Paranaense / PR,Santos / SP,12/02/2026,19:00,Estádio Mario Celso Petraglia / Curitiba
+029,Vitória / BA,Flamengo / RJ,10/02/2026,21:30,Manoel Barradas / Salvador
+030,Chapecoense / SC,Coritiba / PR,11/02/2026,19:00,Índio Condá / Chapeco
+031,Flamengo / RJ,Mirassol / SP,02/09/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+032,Botafogo / RJ,Vitória / BA,23/07/2026,19:30,Nilton Santos / Rio de Janeiro
+033,Santos / SP,Vasco da Gama / RJ,26/02/2026,19:00,Urbano Caldeira / Santos
+034,Palmeiras / SP,Fluminense / RJ,25/02/2026,21:30,Arena Barueri / Barueri
+035,Red Bull Bragantino / SP,Athletico Paranaense / PR,25/02/2026,19:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+036,Cruzeiro / MG,Corinthians / SP,25/02/2026,20:00,Magalhães Pinto / Belo Horizonte
+037,Grêmio / RS,Atlético Mineiro / MG,25/02/2026,21:30,Arena do Grêmio / Porto Alegre
+038,Coritiba / PR,São Paulo / SP,25/02/2026,19:30,Major Antônio Couto Pereira / Curitiba
+039,Bahia / BA,Chapecoense / SC,17/07/2026,19:30,Octávio Mangabeira / Salvador
+040,Remo / PA,Internacional / RS,25/02/2026,19:00,Olímpico do Pará / Belem
+041,Flamengo / RJ,Cruzeiro / MG,11/03/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+042,Vasco da Gama / RJ,Palmeiras / SP,12/03/2026,19:30,São Januário / Rio de Janeiro
+043,São Paulo / SP,Chapecoense / SC,12/03/2026,20:00,Oswaldo Teixeira Duarte / Sao Paulo
+044,Corinthians / SP,Coritiba / PR,11/03/2026,21:30,Arena Corinthians / Sao Paulo
+045,Mirassol / SP,Santos / SP,10/03/2026,21:30,José Maria de Campos Maia / Mirassol
+046,Atlético Mineiro / MG,Internacional / RS,11/03/2026,19:00,ARENA MRV / Belo Horizonte
+047,Grêmio / RS,Red Bull Bragantino / SP,12/03/2026,21:30,Arena do Grêmio / Porto Alegre
+048,Athletico Paranaense / PR,Botafogo / RJ,29/03/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+049,Bahia / BA,Vitória / BA,11/03/2026,20:00,Octávio Mangabeira / Salvador
+050,Remo / PA,Fluminense / RJ,12/03/2026,19:00,Olímpico do Pará / Belem
+051,Fluminense / RJ,Athletico Paranaense / PR,15/03/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+052,Botafogo / RJ,Flamengo / RJ,14/03/2026,20:30,Nilton Santos / Rio de Janeiro
+053,Santos / SP,Corinthians / SP,15/03/2026,16:00,Urbano Caldeira / Santos
+054,Palmeiras / SP,Mirassol / SP,15/03/2026,18:30,Allianz Parque / Sao Paulo
+055,Red Bull Bragantino / SP,São Paulo / SP,15/03/2026,20:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+056,Cruzeiro / MG,Vasco da Gama / RJ,15/03/2026,20:30,Magalhães Pinto / Belo Horizonte
+057,Internacional / RS,Bahia / BA,15/03/2026,16:00,José Pinheiro Borda / Porto Alegre
+058,Coritiba / PR,Remo / PA,15/03/2026,18:30,Major Antônio Couto Pereira / Curitiba
+059,Vitória / BA,Atlético Mineiro / MG,14/03/2026,18:30,Manoel Barradas / Salvador
+060,Chapecoense / SC,Grêmio / RS,16/03/2026,20:00,Índio Condá / Chapeco
+061,Flamengo / RJ,Remo / PA,19/03/2026,20:00,Jornalista Mário Filho / Rio de Janeiro
+062,Vasco da Gama / RJ,Fluminense / RJ,18/03/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+063,Santos / SP,Internacional / RS,18/03/2026,21:30,Urbano Caldeira / Santos
+064,Palmeiras / SP,Botafogo / RJ,18/03/2026,19:00,Allianz Parque / Sao Paulo
+065,Mirassol / SP,Coritiba / PR,18/03/2026,20:00,José Maria de Campos Maia / Mirassol
+066,Atlético Mineiro / MG,São Paulo / SP,18/03/2026,20:00,ARENA MRV / Belo Horizonte
+067,Grêmio / RS,Vitória / BA,19/03/2026,19:00,Arena do Grêmio / Porto Alegre
+068,Athletico Paranaense / PR,Cruzeiro / MG,18/03/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+069,Bahia / BA,Red Bull Bragantino / SP,18/03/2026,19:00,Octávio Mangabeira / Salvador
+070,Chapecoense / SC,Corinthians / SP,19/03/2026,21:30,Índio Condá / Chapeco
+071,Fluminense / RJ,Atlético Mineiro / MG,21/03/2026,18:30,Jornalista Mário Filho / Rio de Janeiro
+072,Vasco da Gama / RJ,Grêmio / RS,22/03/2026,16:00,São Januário / Rio de Janeiro
+073,São Paulo / SP,Palmeiras / SP,21/03/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+074,Corinthians / SP,Flamengo / RJ,22/03/2026,20:30,Arena Corinthians / Sao Paulo
+075,Red Bull Bragantino / SP,Botafogo / RJ,21/03/2026,16:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+076,Cruzeiro / MG,Santos / SP,22/03/2026,16:00,Magalhães Pinto / Belo Horizonte
+077,Internacional / RS,Chapecoense / SC,22/03/2026,18:30,José Pinheiro Borda / Porto Alegre
+078,Athletico Paranaense / PR,Coritiba / PR,22/03/2026,16:00,Estádio Mario Celso Petraglia / Curitiba
+079,Vitória / BA,Mirassol / SP,22/03/2026,18:30,Manoel Barradas / Salvador
+080,Remo / PA,Bahia / BA,22/03/2026,16:00,Olímpico do Pará / Belem
+081,Fluminense / RJ,Corinthians / SP,01/04/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+082,Botafogo / RJ,Mirassol / SP,01/04/2026,19:30,Nilton Santos / Rio de Janeiro
+083,Santos / SP,Remo / PA,02/04/2026,19:00,Urbano Caldeira / Santos
+084,Palmeiras / SP,Grêmio / RS,02/04/2026,21:30,Arena Barueri / Barueri
+085,Red Bull Bragantino / SP,Flamengo / RJ,02/04/2026,21:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+086,Cruzeiro / MG,Vitória / BA,01/04/2026,20:00,Magalhães Pinto / Belo Horizonte
+087,Internacional / RS,São Paulo / SP,01/04/2026,19:30,José Pinheiro Borda / Porto Alegre
+088,Coritiba / PR,Vasco da Gama / RJ,01/04/2026,20:30,Major Antônio Couto Pereira / Curitiba
+089,Bahia / BA,Athletico Paranaense / PR,01/04/2026,20:00,Octávio Mangabeira / Salvador
+090,Chapecoense / SC,Atlético Mineiro / MG,02/04/2026,19:00,Índio Condá / Chapeco
+091,Flamengo / RJ,Santos / SP,05/04/2026,17:30,Jornalista Mário Filho / Rio de Janeiro
+092,Vasco da Gama / RJ,Botafogo / RJ,04/04/2026,21:00,São Januário / Rio de Janeiro
+093,São Paulo / SP,Cruzeiro / MG,04/04/2026,18:30,Cícero Pompeu de Toledo / Sao Paulo
+094,Corinthians / SP,Internacional / RS,05/04/2026,19:30,Arena Corinthians / Sao Paulo
+095,Mirassol / SP,Red Bull Bragantino / SP,05/04/2026,20:00,José Maria de Campos Maia / Mirassol
+096,Atlético Mineiro / MG,Athletico Paranaense / PR,05/04/2026,17:30,ARENA MRV / Belo Horizonte
+097,Grêmio / RS,Remo / PA,05/04/2026,20:30,Arena do Grêmio / Porto Alegre
+098,Coritiba / PR,Fluminense / RJ,04/04/2026,20:30,Major Antônio Couto Pereira / Curitiba
+099,Bahia / BA,Palmeiras / SP,05/04/2026,19:30,Octávio Mangabeira / Salvador
+100,Chapecoense / SC,Vitória / BA,05/04/2026,16:00,Índio Condá / Chapeco
+101,Fluminense / RJ,Flamengo / RJ,12/04/2026,18:00,Jornalista Mário Filho / Rio de Janeiro
+102,Botafogo / RJ,Coritiba / PR,12/04/2026,16:00,Nilton Santos / Rio de Janeiro
+103,Santos / SP,Atlético Mineiro / MG,11/04/2026,20:00,Urbano Caldeira / Santos
+104,Corinthians / SP,Palmeiras / SP,12/04/2026,18:30,Arena Corinthians / Sao Paulo
+105,Mirassol / SP,Bahia / BA,11/04/2026,18:30,José Maria de Campos Maia / Mirassol
+106,Cruzeiro / MG,Red Bull Bragantino / SP,12/04/2026,18:30,Magalhães Pinto / Belo Horizonte
+107,Internacional / RS,Grêmio / RS,11/04/2026,20:30,José Pinheiro Borda / Porto Alegre
+108,Athletico Paranaense / PR,Chapecoense / SC,12/04/2026,11:00,Estádio Mario Celso Petraglia / Curitiba
+109,Vitória / BA,São Paulo / SP,11/04/2026,16:30,Manoel Barradas / Salvador
+110,Remo / PA,Vasco da Gama / RJ,11/04/2026,16:30,Olímpico do Pará / Belem
+111,Flamengo / RJ,Bahia / BA,19/04/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+112,Vasco da Gama / RJ,São Paulo / SP,18/04/2026,18:30,São Januário / Rio de Janeiro
+113,Santos / SP,Fluminense / RJ,19/04/2026,16:00,Urbano Caldeira / Santos
+114,Palmeiras / SP,Athletico Paranaense / PR,19/04/2026,18:30,Allianz Parque / Sao Paulo
+115,Red Bull Bragantino / SP,Remo / PA,19/04/2026,18:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+116,Cruzeiro / MG,Grêmio / RS,18/04/2026,20:30,Magalhães Pinto / Belo Horizonte
+117,Internacional / RS,Mirassol / SP,19/04/2026,11:00,José Pinheiro Borda / Porto Alegre
+118,Coritiba / PR,Atlético Mineiro / MG,19/04/2026,16:00,Major Antônio Couto Pereira / Curitiba
+119,Vitória / BA,Corinthians / SP,18/04/2026,20:00,Manoel Barradas / Salvador
+120,Chapecoense / SC,Botafogo / RJ,18/04/2026,18:30,Índio Condá / Chapeco
+121,Fluminense / RJ,Chapecoense / SC,26/04/2026,20:30,Jornalista Mário Filho / Rio de Janeiro
+122,Botafogo / RJ,Internacional / RS,25/04/2026,18:30,Estádio Nacional Mané Garrincha / Brasilia
+123,São Paulo / SP,Mirassol / SP,25/04/2026,21:00,Brinco de Ouro da Princesa / Campinas
+124,Corinthians / SP,Vasco da Gama / RJ,26/04/2026,16:00,Arena Corinthians / Sao Paulo
+125,Red Bull Bragantino / SP,Palmeiras / SP,26/04/2026,18:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+126,Atlético Mineiro / MG,Flamengo / RJ,26/04/2026,20:30,ARENA MRV / Belo Horizonte
+127,Grêmio / RS,Coritiba / PR,26/04/2026,16:00,Arena do Grêmio / Porto Alegre
+128,Athletico Paranaense / PR,Vitória / BA,26/04/2026,18:30,Estádio Mario Celso Petraglia / Curitiba
+129,Bahia / BA,Santos / SP,25/04/2026,18:30,Octávio Mangabeira / Salvador
+130,Remo / PA,Cruzeiro / MG,25/04/2026,18:30,Evandro Almeida / Belem
+131,Flamengo / RJ,Vasco da Gama / RJ,03/05/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+132,Botafogo / RJ,Remo / PA,02/05/2026,16:00,Nilton Santos / Rio de Janeiro
+133,São Paulo / SP,Bahia / BA,03/05/2026,16:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+134,Palmeiras / SP,Santos / SP,02/05/2026,18:30,Allianz Parque / Sao Paulo
+135,Mirassol / SP,Corinthians / SP,03/05/2026,20:30,José Maria de Campos Maia / Mirassol
+136,Cruzeiro / MG,Atlético Mineiro / MG,02/05/2026,21:00,Magalhães Pinto / Belo Horizonte
+137,Internacional / RS,Fluminense / RJ,03/05/2026,18:30,José Pinheiro Borda / Porto Alegre
+138,Athletico Paranaense / PR,Grêmio / RS,02/05/2026,20:30,Estádio Mario Celso Petraglia / Curitiba
+139,Vitória / BA,Coritiba / PR,02/05/2026,18:30,Manoel Barradas / Salvador
+140,Chapecoense / SC,Red Bull Bragantino / SP,03/05/2026,18:30,Índio Condá / Chapeco
+141,Fluminense / RJ,Vitória / BA,09/05/2026,18:00,Jornalista Mário Filho / Rio de Janeiro
+142,Vasco da Gama / RJ,Athletico Paranaense / PR,10/05/2026,20:30,São Januário / Rio de Janeiro
+143,Santos / SP,Red Bull Bragantino / SP,10/05/2026,18:30,Urbano Caldeira / Santos
+144,Corinthians / SP,São Paulo / SP,10/05/2026,18:30,Arena Corinthians / Sao Paulo
+145,Mirassol / SP,Chapecoense / SC,10/05/2026,18:30,José Maria de Campos Maia / Mirassol
+146,Atlético Mineiro / MG,Botafogo / RJ,10/05/2026,16:00,ARENA MRV / Belo Horizonte
+147,Grêmio / RS,Flamengo / RJ,10/05/2026,19:30,Arena do Grêmio / Porto Alegre
+148,Coritiba / PR,Internacional / RS,09/05/2026,16:00,Major Antônio Couto Pereira / Curitiba
+149,Bahia / BA,Cruzeiro / MG,09/05/2026,21:00,Octávio Mangabeira / Salvador
+150,Remo / PA,Palmeiras / SP,10/05/2026,16:00,Olímpico do Pará / Belem
+151,Fluminense / RJ,São Paulo / SP,16/05/2026,19:00,Jornalista Mário Filho / Rio de Janeiro
+152,Botafogo / RJ,Corinthians / SP,17/05/2026,16:00,Nilton Santos / Rio de Janeiro
+153,Santos / SP,Coritiba / PR,17/05/2026,11:00,Arena Corinthians / Sao Paulo
+154,Palmeiras / SP,Cruzeiro / MG,16/05/2026,21:00,Arena Barueri / Barueri
+155,Red Bull Bragantino / SP,Vitória / BA,17/05/2026,18:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+156,Atlético Mineiro / MG,Mirassol / SP,16/05/2026,18:30,ARENA MRV / Belo Horizonte
+157,Internacional / RS,Vasco da Gama / RJ,16/05/2026,18:30,José Pinheiro Borda / Porto Alegre
+158,Athletico Paranaense / PR,Flamengo / RJ,17/05/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+159,Bahia / BA,Grêmio / RS,17/05/2026,16:00,Octávio Mangabeira / Salvador
+160,Chapecoense / SC,Remo / PA,17/05/2026,18:30,Índio Condá / Chapeco
+161,Flamengo / RJ,Palmeiras / SP,23/05/2026,21:00,Jornalista Mário Filho / Rio de Janeiro
+162,Vasco da Gama / RJ,Red Bull Bragantino / SP,24/05/2026,20:30,São Januário / Rio de Janeiro
+163,São Paulo / SP,Botafogo / RJ,23/05/2026,17:00,Cícero Pompeu de Toledo / Sao Paulo
+164,Corinthians / SP,Atlético Mineiro / MG,24/05/2026,18:30,Arena Corinthians / Sao Paulo
+165,Mirassol / SP,Fluminense / RJ,23/05/2026,19:00,José Maria de Campos Maia / Mirassol
+166,Cruzeiro / MG,Chapecoense / SC,24/05/2026,16:00,Magalhães Pinto / Belo Horizonte
+167,Grêmio / RS,Santos / SP,23/05/2026,19:00,Arena do Grêmio / Porto Alegre
+168,Coritiba / PR,Bahia / BA,25/05/2026,20:00,Major Antônio Couto Pereira / Curitiba
+169,Vitória / BA,Internacional / RS,23/05/2026,17:00,Manoel Barradas / Salvador
+170,Remo / PA,Athletico Paranaense / PR,24/05/2026,16:00,Olímpico do Pará / Belem
+171,Flamengo / RJ,Coritiba / PR,30/05/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+172,Vasco da Gama / RJ,Atlético Mineiro / MG,31/05/2026,16:00,São Januário / Rio de Janeiro
+173,Santos / SP,Vitória / BA,30/05/2026,20:00,Urbano Caldeira / Santos
+174,Palmeiras / SP,Chapecoense / SC,31/05/2026,16:00,Allianz Parque / Sao Paulo
+175,Red Bull Bragantino / SP,Internacional / RS,31/05/2026,11:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+176,Cruzeiro / MG,Fluminense / RJ,31/05/2026,20:30,Magalhães Pinto / Belo Horizonte
+177,Grêmio / RS,Corinthians / SP,30/05/2026,17:30,Arena do Grêmio / Porto Alegre
+178,Athletico Paranaense / PR,Mirassol / SP,30/05/2026,16:00,Estádio Mario Celso Petraglia / Curitiba
+179,Bahia / BA,Botafogo / RJ,30/05/2026,17:30,Octávio Mangabeira / Salvador
+180,Remo / PA,São Paulo / SP,31/05/2026,20:30,Olímpico do Pará / Belem
+181,Fluminense / RJ,Red Bull Bragantino / SP,17/07/2026,20:00,Jornalista Mário Filho / Rio de Janeiro
+182,Botafogo / RJ,Santos / SP,16/07/2026,19:30,Nilton Santos / Rio de Janeiro
+183,São Paulo / SP,Athletico Paranaense / PR,22/07/2026,21:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+184,Corinthians / SP,Remo / PA,23/07/2026,19:30,Arena Corinthians / Sao Paulo
+185,Mirassol / SP,Grêmio / RS,17/07/2026,20:00,José Maria de Campos Maia / Mirassol
+186,Atlético Mineiro / MG,Bahia / BA,21/07/2026,19:30,ARENA MRV / Belo Horizonte
+187,Internacional / RS,Cruzeiro / MG,22/07/2026,21:30,José Pinheiro Borda / Porto Alegre
+188,Coritiba / PR,Palmeiras / SP,22/07/2026,19:30,Major Antônio Couto Pereira / Curitiba
+189,Vitória / BA,Vasco da Gama / RJ,16/07/2026,19:30,Manoel Barradas / Salvador
+190,Chapecoense / SC,Flamengo / RJ,22/07/2026,21:30,Índio Condá / Chapeco
+191,Flamengo / RJ,São Paulo / SP,26/07/2026,18:30,Jornalista Mário Filho / Rio de Janeiro
+192,Vasco da Gama / RJ,Mirassol / SP,25/07/2026,20:30,São Januário / Rio de Janeiro
+193,Santos / SP,Chapecoense / SC,25/07/2026,18:30,Urbano Caldeira / Santos
+194,Palmeiras / SP,Atlético Mineiro / MG,26/07/2026,19:30,Nubank Parque  / Sao Paulo
+195,Red Bull Bragantino / SP,Coritiba / PR,26/07/2026,18:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+196,Cruzeiro / MG,Botafogo / RJ,26/07/2026,16:00,Magalhães Pinto / Belo Horizonte
+197,Grêmio / RS,Fluminense / RJ,26/07/2026,18:30,Arena do Grêmio / Porto Alegre
+198,Athletico Paranaense / PR,Internacional / RS,25/07/2026,18:30,Estádio Mario Celso Petraglia / Curitiba
+199,Bahia / BA,Corinthians / SP,26/07/2026,16:00,Octávio Mangabeira / Salvador
+200,Remo / PA,Vitória / BA,26/07/2026,19:30,Olímpico do Pará / Belem
+201,Fluminense / RJ,Bahia / BA,29/07/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+202,Botafogo / RJ,Grêmio / RS,16/09/2026,19:30,Nilton Santos / Rio de Janeiro
+203,São Paulo / SP,Santos / SP,02/10/2026,20:00,Cícero Pompeu de Toledo / Sao Paulo
+204,Corinthians / SP,Athletico Paranaense / PR,30/07/2026,19:30,Arena Corinthians / Sao Paulo
+205,Mirassol / SP,Remo / PA,29/07/2026,19:30,José Maria de Campos Maia / Mirassol
+206,Atlético Mineiro / MG,Red Bull Bragantino / SP,03/10/2026,18:30,ARENA MRV / Belo Horizonte
+207,Internacional / RS,Flamengo / RJ,29/07/2026,19:30,José Pinheiro Borda / Porto Alegre
+208,Coritiba / PR,Cruzeiro / MG,30/07/2026,21:30,Major Antônio Couto Pereira / Curitiba
+209,Vitória / BA,Palmeiras / SP,29/07/2026,21:30,Manoel Barradas / Salvador
+210,Chapecoense / SC,Vasco da Gama / RJ,14/11/2026,20:30,Índio Condá / Chapeco
+211,Flamengo / RJ,Vitória / BA,09/08/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+212,Botafogo / RJ,Fluminense / RJ,08/08/2026,21:00,Nilton Santos / Rio de Janeiro
+213,Santos / SP,Athletico Paranaense / PR,09/08/2026,18:30,Urbano Caldeira / Santos
+214,Palmeiras / SP,Internacional / RS,09/08/2026,16:00,Nubank Parque  / Sao Paulo
+215,Red Bull Bragantino / SP,Corinthians / SP,09/08/2026,18:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+216,Cruzeiro / MG,Mirassol / SP,09/08/2026,11:00,Magalhães Pinto / Belo Horizonte
+217,Grêmio / RS,São Paulo / SP,08/08/2026,16:00,Arena do Grêmio / Porto Alegre
+218,Coritiba / PR,Chapecoense / SC,08/08/2026,20:30,Major Antônio Couto Pereira / Curitiba
+219,Bahia / BA,Vasco da Gama / RJ,09/08/2026,16:00,Octávio Mangabeira / Salvador
+220,Remo / PA,Atlético Mineiro / MG,08/08/2026,18:30,Olímpico do Pará / Belem
+221,Fluminense / RJ,Palmeiras / SP,15/08/2026,16:30,Jornalista Mário Filho / Rio de Janeiro
+222,Vasco da Gama / RJ,Santos / SP,16/08/2026,16:00,São Januário / Rio de Janeiro
+223,São Paulo / SP,Coritiba / PR,15/08/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+224,Corinthians / SP,Cruzeiro / MG,16/08/2026,19:30,Arena Corinthians / Sao Paulo
+225,Mirassol / SP,Flamengo / RJ,16/08/2026,18:30,José Maria de Campos Maia / Mirassol
+226,Atlético Mineiro / MG,Grêmio / RS,16/08/2026,16:00,ARENA MRV / Belo Horizonte
+227,Internacional / RS,Remo / PA,17/08/2026,20:00,José Pinheiro Borda / Porto Alegre
+228,Athletico Paranaense / PR,Red Bull Bragantino / SP,15/08/2026,18:30,Estádio Mario Celso Petraglia / Curitiba
+229,Vitória / BA,Botafogo / RJ,16/08/2026,18:30,Manoel Barradas / Salvador
+230,Chapecoense / SC,Bahia / BA,16/08/2026,11:00,Índio Condá / Chapeco
+231,Fluminense / RJ,Remo / PA,22/08/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+232,Botafogo / RJ,Athletico Paranaense / PR,24/08/2026,20:00,Nilton Santos / Rio de Janeiro
+233,Santos / SP,Mirassol / SP,23/08/2026,18:30,Urbano Caldeira / Santos
+234,Palmeiras / SP,Vasco da Gama / RJ,23/08/2026,16:00,Nubank Parque  / Sao Paulo
+235,Red Bull Bragantino / SP,Grêmio / RS,23/08/2026,16:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+236,Cruzeiro / MG,Flamengo / RJ,22/08/2026,20:30,Magalhães Pinto / Belo Horizonte
+237,Internacional / RS,Atlético Mineiro / MG,22/08/2026,18:30,José Pinheiro Borda / Porto Alegre
+238,Coritiba / PR,Corinthians / SP,23/08/2026,19:30,Major Antônio Couto Pereira / Curitiba
+239,Vitória / BA,Bahia / BA,23/08/2026,16:00,Manoel Barradas / Salvador
+240,Chapecoense / SC,São Paulo / SP,23/08/2026,18:30,Índio Condá / Chapeco
+241,Flamengo / RJ,Botafogo / RJ,30/08/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+242,Vasco da Gama / RJ,Cruzeiro / MG,29/08/2026,21:20,São Januário / Rio de Janeiro
+243,São Paulo / SP,Red Bull Bragantino / SP,29/08/2026,20:00,Cícero Pompeu de Toledo / Sao Paulo
+244,Corinthians / SP,Santos / SP,30/08/2026,16:00,Arena Corinthians / Sao Paulo
+245,Mirassol / SP,Palmeiras / SP,30/08/2026,18:30,José Maria de Campos Maia / Mirassol
+246,Atlético Mineiro / MG,Vitória / BA,29/08/2026,18:30,ARENA MRV / Belo Horizonte
+247,Grêmio / RS,Chapecoense / SC,30/08/2026,18:30,Arena do Grêmio / Porto Alegre
+248,Athletico Paranaense / PR,Fluminense / RJ,30/08/2026,11:00,Estádio Mario Celso Petraglia / Curitiba
+249,Bahia / BA,Internacional / RS,30/08/2026,19:30,Octávio Mangabeira / Salvador
+250,Remo / PA,Coritiba / PR,31/08/2026,20:00,Olímpico do Pará / Belem
+251,Fluminense / RJ,Vasco da Gama / RJ,05/09/2026,21:00,Jornalista Mário Filho / Rio de Janeiro
+252,Botafogo / RJ,Palmeiras / SP,06/09/2026,18:30,Nilton Santos / Rio de Janeiro
+253,São Paulo / SP,Atlético Mineiro / MG,05/09/2026,18:30,Cícero Pompeu de Toledo / Sao Paulo
+254,Corinthians / SP,Chapecoense / SC,06/09/2026,19:30,Arena Corinthians / Sao Paulo
+255,Red Bull Bragantino / SP,Bahia / BA,05/09/2026,16:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+256,Cruzeiro / MG,Athletico Paranaense / PR,06/09/2026,16:00,Magalhães Pinto / Belo Horizonte
+257,Internacional / RS,Santos / SP,06/09/2026,16:00,José Pinheiro Borda / Porto Alegre
+258,Coritiba / PR,Mirassol / SP,06/09/2026,11:00,Major Antônio Couto Pereira / Curitiba
+259,Vitória / BA,Grêmio / RS,07/09/2026,20:00,Manoel Barradas / Salvador
+260,Remo / PA,Flamengo / RJ,06/09/2026,16:00,Olímpico do Pará / Belem
+261,Flamengo / RJ,Corinthians / SP,13/09/2026,17:30,Jornalista Mário Filho / Rio de Janeiro
+262,Botafogo / RJ,Red Bull Bragantino / SP,12/09/2026,20:30,Nilton Santos / Rio de Janeiro
+263,Santos / SP,Cruzeiro / MG,12/09/2026,21:00,Urbano Caldeira / Santos
+264,Palmeiras / SP,São Paulo / SP,12/09/2026,18:30,Nubank Parque  / Sao Paulo
+265,Mirassol / SP,Vitória / BA,13/09/2026,16:00,José Maria de Campos Maia / Mirassol
+266,Atlético Mineiro / MG,Fluminense / RJ,12/09/2026,16:00,ARENA MRV / Belo Horizonte
+267,Grêmio / RS,Vasco da Gama / RJ,12/09/2026,16:00,Arena do Grêmio / Porto Alegre
+268,Coritiba / PR,Athletico Paranaense / PR,11/09/2026,21:00,Major Antônio Couto Pereira / Curitiba
+269,Bahia / BA,Remo / PA,14/09/2026,20:00,Octávio Mangabeira / Salvador
+270,Chapecoense / SC,Internacional / RS,12/09/2026,17:00,Índio Condá / Chapeco
+271,Flamengo / RJ,Red Bull Bragantino / SP,20/09/2026,18:30,Jornalista Mário Filho / Rio de Janeiro
+272,Vasco da Gama / RJ,Coritiba / PR,19/09/2026,20:30,São Januário / Rio de Janeiro
+273,São Paulo / SP,Internacional / RS,19/09/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+274,Corinthians / SP,Fluminense / RJ,20/09/2026,16:00,Arena Corinthians / Sao Paulo
+275,Mirassol / SP,Botafogo / RJ,19/09/2026,17:00,José Maria de Campos Maia / Mirassol
+276,Atlético Mineiro / MG,Chapecoense / SC,19/09/2026,16:00,ARENA MRV / Belo Horizonte
+277,Grêmio / RS,Palmeiras / SP,20/09/2026,11:00,Arena do Grêmio / Porto Alegre
+278,Athletico Paranaense / PR,Bahia / BA,20/09/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+279,Vitória / BA,Cruzeiro / MG,20/09/2026,16:00,Manoel Barradas / Salvador
+280,Remo / PA,Santos / SP,19/09/2026,18:30,Olímpico do Pará / Belem
+281,Fluminense / RJ,Coritiba / PR,08/10/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+282,Botafogo / RJ,Vasco da Gama / RJ,07/10/2026,20:30,Nilton Santos / Rio de Janeiro
+283,Santos / SP,Flamengo / RJ,08/10/2026,19:30,Urbano Caldeira / Santos
+284,Palmeiras / SP,Bahia / BA,08/10/2026,21:30,Nubank Parque  / Sao Paulo
+285,Red Bull Bragantino / SP,Mirassol / SP,07/10/2026,19:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+286,Cruzeiro / MG,São Paulo / SP,07/10/2026,21:30,Magalhães Pinto / Belo Horizonte
+287,Internacional / RS,Corinthians / SP,07/10/2026,19:30,José Pinheiro Borda / Porto Alegre
+288,Athletico Paranaense / PR,Atlético Mineiro / MG,08/10/2026,20:00,Estádio Mario Celso Petraglia / Curitiba
+289,Vitória / BA,Chapecoense / SC,07/10/2026,20:00,Manoel Barradas / Salvador
+290,Remo / PA,Grêmio / RS,07/10/2026,19:30,Olímpico do Pará / Belem
+291,Flamengo / RJ,Fluminense / RJ,11/10/2026,17:30,Jornalista Mário Filho / Rio de Janeiro
+292,Vasco da Gama / RJ,Remo / PA,10/10/2026,18:00,São Januário / Rio de Janeiro
+293,São Paulo / SP,Vitória / BA,10/10/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+294,Palmeiras / SP,Corinthians / SP,11/10/2026,17:30,Nubank Parque  / Sao Paulo
+295,Red Bull Bragantino / SP,Cruzeiro / MG,12/10/2026,21:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+296,Atlético Mineiro / MG,Santos / SP,11/10/2026,16:00,ARENA MRV / Belo Horizonte
+297,Grêmio / RS,Internacional / RS,11/10/2026,17:30,Arena do Grêmio / Porto Alegre
+298,Coritiba / PR,Botafogo / RJ,12/10/2026,16:00,Major Antônio Couto Pereira / Curitiba
+299,Bahia / BA,Mirassol / SP,11/10/2026,19:30,Octávio Mangabeira / Salvador
+300,Chapecoense / SC,Athletico Paranaense / PR,12/10/2026,19:30,Índio Condá / Chapeco
+301,Fluminense / RJ,Santos / SP,18/10/2026,16:00,Jornalista Mário Filho / Rio de Janeiro
+302,Botafogo / RJ,Chapecoense / SC,17/10/2026,18:00,Nilton Santos / Rio de Janeiro
+303,São Paulo / SP,Vasco da Gama / RJ,17/10/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+304,Corinthians / SP,Vitória / BA,19/10/2026,20:00,Arena Corinthians / Sao Paulo
+305,Mirassol / SP,Internacional / RS,16/10/2026,20:00,José Maria de Campos Maia / Mirassol
+306,Atlético Mineiro / MG,Coritiba / PR,17/10/2026,18:30,ARENA MRV / Belo Horizonte
+307,Grêmio / RS,Cruzeiro / MG,18/10/2026,16:00,Arena do Grêmio / Porto Alegre
+308,Athletico Paranaense / PR,Palmeiras / SP,17/10/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+309,Bahia / BA,Flamengo / RJ,18/10/2026,18:30,Octávio Mangabeira / Salvador
+310,Remo / PA,Red Bull Bragantino / SP,18/10/2026,19:30,Olímpico do Pará / Belem
+311,Flamengo / RJ,Atlético Mineiro / MG,26/10/2026,20:00,Jornalista Mário Filho / Rio de Janeiro
+312,Vasco da Gama / RJ,Corinthians / SP,24/10/2026,18:30,São Januário / Rio de Janeiro
+313,Santos / SP,Bahia / BA,24/10/2026,21:00,Urbano Caldeira / Santos
+314,Palmeiras / SP,Red Bull Bragantino / SP,24/10/2026,18:30,Arena Barueri / Barueri
+315,Mirassol / SP,São Paulo / SP,24/10/2026,16:30,José Maria de Campos Maia / Mirassol
+316,Cruzeiro / MG,Remo / PA,23/10/2026,20:00,Magalhães Pinto / Belo Horizonte
+317,Internacional / RS,Botafogo / RJ,24/10/2026,16:30,José Pinheiro Borda / Porto Alegre
+318,Coritiba / PR,Grêmio / RS,26/10/2026,19:30,Major Antônio Couto Pereira / Curitiba
+319,Vitória / BA,Athletico Paranaense / PR,24/10/2026,16:30,Manoel Barradas / Salvador
+320,Chapecoense / SC,Fluminense / RJ,24/10/2026,19:30,Índio Condá / Chapeco
+321,Fluminense / RJ,Internacional / RS,28/10/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+322,Vasco da Gama / RJ,Flamengo / RJ,29/10/2026,20:00,Nilton Santos / Rio de Janeiro
+323,Santos / SP,Palmeiras / SP,28/10/2026,19:30,Urbano Caldeira / Santos
+324,Corinthians / SP,Mirassol / SP,30/10/2026,20:00,Arena Corinthians / Sao Paulo
+325,Red Bull Bragantino / SP,Chapecoense / SC,28/10/2026,19:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+326,Atlético Mineiro / MG,Cruzeiro / MG,29/10/2026,19:30,ARENA MRV / Belo Horizonte
+327,Grêmio / RS,Athletico Paranaense / PR,29/10/2026,21:30,Arena do Grêmio / Porto Alegre
+328,Coritiba / PR,Vitória / BA,31/10/2026,16:00,Major Antônio Couto Pereira / Curitiba
+329,Bahia / BA,São Paulo / SP,28/10/2026,21:30,Octávio Mangabeira / Salvador
+330,Remo / PA,Botafogo / RJ,28/10/2026,21:30,Olímpico do Pará / Belem
+331,Flamengo / RJ,Grêmio / RS,04/11/2026,19:30,Jornalista Mário Filho / Rio de Janeiro
+332,Botafogo / RJ,Atlético Mineiro / MG,04/11/2026,21:30,Nilton Santos / Rio de Janeiro
+333,São Paulo / SP,Corinthians / SP,04/11/2026,21:30,Urbano Caldeira / Santos
+334,Palmeiras / SP,Remo / PA,05/11/2026,19:30,Nubank Parque  / Sao Paulo
+335,Red Bull Bragantino / SP,Santos / SP,02/11/2026,20:00,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+336,Cruzeiro / MG,Bahia / BA,05/11/2026,21:30,Magalhães Pinto / Belo Horizonte
+337,Internacional / RS,Coritiba / PR,03/11/2026,21:30,José Pinheiro Borda / Porto Alegre
+338,Athletico Paranaense / PR,Vasco da Gama / RJ,04/11/2026,19:30,Estádio Mario Celso Petraglia / Curitiba
+339,Vitória / BA,Fluminense / RJ,06/11/2026,20:00,Manoel Barradas / Salvador
+340,Chapecoense / SC,Mirassol / SP,03/11/2026,19:30,Índio Condá / Chapeco
+341,Flamengo / RJ,Athletico Paranaense / PR,18/11/2026,20:30,Jornalista Mário Filho / Rio de Janeiro
+342,Vasco da Gama / RJ,Internacional / RS,19/11/2026,19:30,São Januário / Rio de Janeiro
+343,São Paulo / SP,Fluminense / RJ,19/11/2026,21:30,Cícero Pompeu de Toledo / Sao Paulo
+344,Corinthians / SP,Botafogo / RJ,18/11/2026,21:30,Arena Corinthians / Sao Paulo
+345,Mirassol / SP,Atlético Mineiro / MG,14/11/2026,18:30,José Maria de Campos Maia / Mirassol
+346,Cruzeiro / MG,Palmeiras / SP,18/11/2026,20:30,Magalhães Pinto / Belo Horizonte
+347,Grêmio / RS,Bahia / BA,18/11/2026,21:30,Arena do Grêmio / Porto Alegre
+348,Coritiba / PR,Santos / SP,18/11/2026,19:30,Major Antônio Couto Pereira / Curitiba
+349,Vitória / BA,Red Bull Bragantino / SP,19/11/2026,19:30,Manoel Barradas / Salvador
+350,Remo / PA,Chapecoense / SC,18/11/2026,20:00,Olímpico do Pará / Belem
+351,Fluminense / RJ,Mirassol / SP,22/11/2026,18:30,Jornalista Mário Filho / Rio de Janeiro
+352,Botafogo / RJ,São Paulo / SP,23/11/2026,20:00,Nilton Santos / Rio de Janeiro
+353,Santos / SP,Grêmio / RS,23/11/2026,21:00,Cícero Pompeu de Toledo / Sao Paulo
+354,Palmeiras / SP,Flamengo / RJ,21/11/2026,16:30,Nubank Parque  / Sao Paulo
+355,Red Bull Bragantino / SP,Vasco da Gama / RJ,22/11/2026,19:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+356,Atlético Mineiro / MG,Corinthians / SP,25/11/2026,20:00,ARENA MRV / Belo Horizonte
+357,Internacional / RS,Vitória / BA,23/11/2026,19:30,José Pinheiro Borda / Porto Alegre
+358,Athletico Paranaense / PR,Remo / PA,22/11/2026,16:00,Estádio Mario Celso Petraglia / Curitiba
+359,Bahia / BA,Coritiba / PR,21/11/2026,17:30,Octávio Mangabeira / Salvador
+360,Chapecoense / SC,Cruzeiro / MG,21/11/2026,21:00,Índio Condá / Chapeco
+361,Fluminense / RJ,Cruzeiro / MG,27/11/2026,20:00,Jornalista Mário Filho / Rio de Janeiro
+362,Botafogo / RJ,Bahia / BA,28/11/2026,21:00,Nilton Santos / Rio de Janeiro
+363,São Paulo / SP,Remo / PA,26/11/2026,20:00,Cícero Pompeu de Toledo / Sao Paulo
+364,Corinthians / SP,Grêmio / RS,29/11/2026,18:30,Arena Corinthians / Sao Paulo
+365,Mirassol / SP,Athletico Paranaense / PR,29/11/2026,18:30,José Maria de Campos Maia / Mirassol
+366,Atlético Mineiro / MG,Vasco da Gama / RJ,29/11/2026,19:30,ARENA MRV / Belo Horizonte
+367,Internacional / RS,Red Bull Bragantino / SP,29/11/2026,18:30,José Pinheiro Borda / Porto Alegre
+368,Coritiba / PR,Flamengo / RJ,29/11/2026,16:00,Major Antônio Couto Pereira / Curitiba
+369,Vitória / BA,Santos / SP,29/11/2026,16:00,Manoel Barradas / Salvador
+370,Chapecoense / SC,Palmeiras / SP,24/11/2026,18:00,Índio Condá / Chapeco
+371,Flamengo / RJ,Chapecoense / SC,02/12/2026,21:30,Jornalista Mário Filho / Rio de Janeiro
+372,Vasco da Gama / RJ,Vitória / BA,02/12/2026,21:30,São Januário / Rio de Janeiro
+373,Santos / SP,Botafogo / RJ,02/12/2026,21:30,Urbano Caldeira / Santos
+374,Palmeiras / SP,Coritiba / PR,02/12/2026,21:30,Nubank Parque  / Sao Paulo
+375,Red Bull Bragantino / SP,Fluminense / RJ,02/12/2026,21:30,Estádio Municipal Cícero de Souza Marques / Braganca Paulista
+376,Cruzeiro / MG,Internacional / RS,02/12/2026,21:30,Magalhães Pinto / Belo Horizonte
+377,Grêmio / RS,Mirassol / SP,02/12/2026,21:30,Arena do Grêmio / Porto Alegre
+378,Athletico Paranaense / PR,São Paulo / SP,02/12/2026,21:30,Estádio Mario Celso Petraglia / Curitiba
+379,Bahia / BA,Atlético Mineiro / MG,02/12/2026,21:30,Octávio Mangabeira / Salvador
+380,Remo / PA,Corinthians / SP,02/12/2026,21:30,Olímpico do Pará / Belem
