@@ -7,7 +7,7 @@ In Brazil, soccer is a national passion. On 1959, was founded the first Brazilli
 With technology, CBF (Confederação Brasileira de Futebol, or Brazilian Football Confederation), began to register the games in eletronic dockets, as could be see [here](https://conteudo.cbf.com.br/sumulas/2013/424172se.pdf). Thinking from a perspective of a data sciencist, would be very nice if we had this data avaliable for analysis and to construct models. Them, here we are.
 
 This repository is organized in three main folders:
- - ```auxiliary```: with a `log` file and a `json` file with exceptions manually treated
+ - ```auxiliary```: with a `log` file and a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
  - ```results```: with all data we scraped
  - ```scripts```: with all code we use to scrape this data.
 
@@ -106,5 +106,4 @@ If you encounter any issues or have questions, please refer to the documentation
 ## Know problems
 
 ### Won't fix:
- - The added time info of each game isn't catch. All events occurred in added time are considered as occurred in the last minute of correspondent game half.
- - Despite saving the docket and the problem on a info log, we won't fix that information.
+ - Some dockets are incomplete (e.g. the Serie D 2025 docket of game 021 lists only 4 players and its goals have no shirt numbers). Despite saving the docket and the problem on a info log, we won't fix that information.
