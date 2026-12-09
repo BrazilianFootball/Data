@@ -269,7 +269,8 @@ def extract(competitions, min_year, max_year, cleaning=True):
                     f_goals = True
 
                     changes = find_changes(text)
-                    assert len(changes) <= 10
+                    # 5 regular + up to 2 concussion substitutions per team
+                    assert len(changes) <= 14
                     f_changes = True
 
                     yellow_cards = catch_yellow_cards(text)
