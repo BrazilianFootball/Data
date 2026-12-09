@@ -6,6 +6,7 @@ from functions import catch_teams, catch_yellow_cards, final_result
 from functions import find_changes, treat_game_changes, treat_game_events
 from functions import treat_game_players
 from glob import glob
+from io import BytesIO
 from time import time
 import warnings
 import requests
@@ -88,7 +89,7 @@ def extract_games(competition, cod, year, files):
                 f.write(pdf)
                 count_end = 0
 
-            reader = PdfReader(name)
+            reader = read_pdf(pdf)
             doc = []
             for i in range(len(reader.pages)):
                 page = reader.pages[i]
@@ -105,6 +106,26 @@ def extract_games(competition, cod, year, files):
         except Exception as e:
             print(e)
             pass
+
+
+def read_pdf(content):
+    """
+    Reads a PDF, ignoring anything after its last complete trailer: some
+    dockets end with a broken one (e.g. 'ef\\n43390\\n%%EOF'), which PyPDF2 can't
+    read.
+
+    Args:
+        content (bytes): The content of the PDF file.
+
+    Returns:
+        PdfReader: The PDF reader.
+    """
+
+    ends = [m.end() for m in re.finditer(rb"startxref\s+\d+\s+%%EOF", content)]
+    if len(ends) > 0:
+        content = content[: ends[-1]]
+
+    return PdfReader(BytesIO(content))
 
 
 def get_pdf(url):
