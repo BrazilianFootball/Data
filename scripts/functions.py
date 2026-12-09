@@ -35,27 +35,184 @@ def clear():
 
 def treat_time(time_string):
     """
-    Parses the time string and returns the corresponding time in minutes.
+    Parses a docket time, as '12:00 2T', '+4 2T', '+4:00 2T' or '45:00 INT'.
 
     Args:
-        time_string (str): The time string in the format 'HH' or 'HH+T' or '2T'.
+        time_string (str): The time string.
 
     Returns:
-        int: The time in minutes.
+        tuple: (half, minute, added). The half is 1 or 2. The minute is counted
+            inside the half, with the added time after 45 (e.g. '+4 2T' is
+            (2, 49, True)), and is None for substitutions in the interval
+            ('INT'), which happen at the end of the first half. Added tells
+            whether it happened in added time.
     """
-    time_string = time_string.replace(":00", "")
 
-    time = 0
     if "INT" in time_string:
-        return 45, True
-    if "2T" in time_string:
-        time += 45
-    if "+" in time_string:
-        time += 45
-    else:
-        time += int(time_string[:2])
+        return 1, None, True
 
-    return time, "+" in time_string
+    half = 2 if "2T" in time_string else 1
+    # a few dockets have garbage before the minute (e.g. '345:00 2T')
+    minute = int(re.findall(r"\d+", time_string)[0][-2:])
+    if "+" in time_string:
+        return half, 45 + minute, True
+
+    return half, minute, minute > 45
+
+
+def catch_time(entry, change=False):
+    """
+    Finds the time of a goal, card or substitution of the docket.
+
+    Args:
+        entry (str): The goal, card or substitution string.
+        change (bool): True if the entry is a substitution.
+
+    Returns:
+        tuple: The time string, as found in the entry, and its treat_time.
+    """
+
+    if change:
+        if "1T" not in entry and "2T" not in entry and "INT" not in entry:
+            entry = entry.replace(":00", ":00 2T")
+        regex = r"\+?\d+:\d+\s*[0-9A-Z]+T"
+    else:
+        if "1T" not in entry and "2T" not in entry:
+            if "3T" in entry:
+                entry = entry.replace("3T", "2T")
+            elif "0T" in entry:
+                entry = entry.replace("0T", "1T")
+        regex = r"\+*\d+:\d+\s*[A-Z0-9]+T|\+*\d+\s*\dT"
+
+    time_string = re.findall(regex, entry)[0]
+    return time_string, treat_time(time_string.replace("TT", "T"))
+
+
+def time_order(time):
+    """
+    Sorting key of a time returned by treat_time.
+
+    Args:
+        time (tuple): The time, as returned by treat_time.
+
+    Returns:
+        tuple: The half and the minute, with the interval after the first half.
+    """
+
+    half, minute, _ = time
+    return half, 1000 if minute is None else minute
+
+
+def time_position(time, added_time):
+    """
+    Places a time returned by treat_time in the match's timeline, in minutes
+    since the kickoff, counting the added time of the first half. A time after
+    the end of its half (e.g. a card shown after the final whistle) is placed
+    at the end of the half.
+
+    Args:
+        time (tuple): The time, as returned by treat_time.
+        added_time (list): The added time of each half.
+
+    Returns:
+        int: The minute of the match.
+    """
+
+    half, minute, _ = time
+    if half == 1:
+        end = 45 + added_time[0]
+        return end if minute is None else min(minute, end)
+
+    return 45 + added_time[0] + min(minute, 45 + added_time[1])
+
+
+def catch_added_time(text):
+    """
+    Extracts the added time of each half declared in the docket. When it is
+    missing, it is taken from the start and the end of the half.
+
+    Args:
+        text (str): The text containing the game information.
+
+    Returns:
+        list: The added time of the first and of the second half, in minutes.
+    """
+
+    added_time = []
+    for half in ("1", "2"):
+        declared = re.findall(
+            rf"T[ée]rmino do {half}º Tempo:\s*\d{{2}}:\d{{2}}\s*Acr[ée]scimo:\s*(\d+|N[ãa]o Houve)",
+            text,
+        )
+        if len(declared) > 0:
+            added_time.append(int(declared[0]) if declared[0].isdigit() else 0)
+            continue
+
+        start = re.findall(
+            rf"In[íi]cio (?:do )?{half}º Tempo:\s*(\d{{2}}):(\d{{2}})", text
+        )
+        end = re.findall(rf"T[ée]rmino do {half}º Tempo:\s*(\d{{2}}):(\d{{2}})", text)
+        if len(start) == 0 or len(end) == 0:
+            added_time.append(0)
+            continue
+
+        start = int(start[0][0]) * 60 + int(start[0][1])
+        end = int(end[0][0]) * 60 + int(end[0][1])
+        duration = (end - start) % (24 * 60) - 45
+        added_time.append(duration if 0 <= duration <= 30 else 0)
+
+    return added_time
+
+
+def match_time(game, declared):
+    """
+    Computes the added time of each half and the total time of a game. Each
+    one is the greatest between the declared and the one implied by the goals
+    and substitutions (e.g. a goal at '+5 2T' when 4 minutes were declared).
+    Besides, every subgame (the time between two substitutions) lasts at least
+    one minute: a substitution at '+4 2T' in a second half with 4 added minutes
+    makes it last 5 minutes. The cards don't change the time, as they may be
+    shown after the end of the half.
+
+    Args:
+        game (dict): The game, as in games.json.
+        declared (list): The declared added time of each half.
+
+    Returns:
+        tuple: The added time of each half (list) and the total time (int).
+    """
+
+    def times(entries, change=False):
+        result = []
+        for entry in entries:
+            try:
+                result.append(catch_time(entry, change)[1])
+            except (IndexError, ValueError):
+                continue
+        return result
+
+    changes = times(game["Changes"], change=True)
+    first, second = declared
+    for half, minute, _ in changes + times(game["Goals"]):
+        if minute is None:
+            continue
+        if half == 1:
+            first = max(first, minute - 45)
+        else:
+            second = max(second, minute - 45)
+
+    if any(t[1] is None or t[:2] == (2, 0) for t in changes):
+        # the second half's first subgame begins after the first half's last
+        for half, minute, _ in changes:
+            if half == 1 and minute is not None:
+                first = max(first, minute + 1 - 45)
+
+    total = 90 + first + second
+    if len(changes) > 0:
+        last = max(time_position(t, [first, second]) for t in changes)
+        total = max(total, last + 1)
+
+    return [first, total - 90 - first], total
 
 
 def treat_club(club):
@@ -596,14 +753,7 @@ def treat_event(event, home, away):
             event = event.replace("/", " / ")
 
     event = treat_club(event)
-    if "1T" not in event and "2T" not in event:
-        if "3T" in event:
-            event = event.replace("3T", "2T")
-        elif "0T" in event:
-            event = event.replace("0T", "1T")
-
-    time_string = re.findall("\+*\d+:\d+\s*[A-Z0-9]+T|\+*\d+\s*\dT", event)[0]
-    time = treat_time(time_string)
+    _, time = catch_time(event)
     player_number = re.findall(
         "\d+:\d+\s*[A-Z0-9]+T\s*(\d+)|\+\d+\s*\dT\s*(\d+)", event
     )
@@ -634,7 +784,7 @@ def treat_game_events(events, home, away):
 
     for i in range(len(events)):
         events[i] = treat_event(events[i], home, away)
-    events = sorted(events, key=lambda x: x[0])
+    events = sorted(events, key=lambda x: time_order(x[0]))
 
     return events
 
@@ -692,9 +842,8 @@ def treat_change(change, home, away):
     if "1T" not in change and "2T" not in change and "INT" not in change:
         change = change.replace(":00", ":00 2T")
     change = treat_club(change)
-    # keeps the "+" of added time, so treat_time sends it to the half's last minute
-    time_string = re.findall("\+?\d+:\d+\s*[0-9A-Z]+T", change)[0].replace("TT", "T")
-    time = treat_time(time_string)
+    time_string, time = catch_time(change, change=True)
+    change = change[change.find(time_string) :]
     subs = re.findall("\d+", change[len(time_string) :])
     player_in, player_out = subs
     club = re.findall("T([a-zA-ZÀ-ÿ\s\.\-\/]+)\d", change)
@@ -724,5 +873,5 @@ def treat_game_changes(changes, home, away):
 
     for i in range(len(changes)):
         changes[i] = treat_change(changes[i], home, away)
-    changes = sorted(changes, key=lambda x: x[1][0])
+    changes = sorted(changes, key=lambda x: time_order(x[1]))
     return changes
