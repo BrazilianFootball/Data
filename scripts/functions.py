@@ -1,5 +1,28 @@
+import unicodedata
 import re
 import os
+
+CLUB_STOPWORDS = {
+    "saf",
+    "sa",
+    "fc",
+    "ec",
+    "futebol",
+    "clube",
+    "club",
+    "esporte",
+    "ltda",
+    "bfc",
+    "sociedade",
+    "esportiva",
+    "associacao",
+    "desportiva",
+    "me",
+    "red",
+    "bull",
+}
+
+CLUB_ALIASES = {"athletico": "atletico"}
 
 
 def clear():
@@ -168,6 +191,109 @@ def treat_club(club):
     club = club = club.replace("Sport Recife / PE", "Sport / PE")
 
     return club
+
+
+def normalize_club(club):
+    """
+    Normalizes a club name for loose comparisons: removes accents, the state
+    (e.g. '/ SP'), punctuation and words like 'SAF' or 'Futebol Clube', joins
+    acronyms (e.g. 'C.s.a.' as 'csa'), applies the aliases in CLUB_ALIASES and
+    drops a last word cut by the docket (e.g. 'Fu' from 'Futebol').
+
+    Args:
+        club (str): The club name.
+
+    Returns:
+        str: The normalized club name.
+    """
+
+    club = unicodedata.normalize("NFKD", club).encode("ascii", "ignore").decode()
+    club = re.sub(r"/\s*[A-Z]{2}\s*$", "", club.strip())
+    tokens = []
+    for token in re.findall(r"[a-z0-9]+", club.lower()):
+        if len(token) == 1 and len(tokens) > 0 and tokens[-1][0] == "#":
+            tokens[-1] += token
+        elif len(token) == 1:
+            tokens.append("#" + token)
+        else:
+            tokens.append(token)
+
+    tokens = [token.lstrip("#") for token in tokens if len(token.lstrip("#")) > 1]
+    tokens = [CLUB_ALIASES.get(token, token) for token in tokens]
+    tokens = [token for token in tokens if token not in CLUB_STOPWORDS]
+    if len(tokens) > 1 and any(
+        word.startswith(tokens[-1]) for word in CLUB_STOPWORDS if word != tokens[-1]
+    ):
+        tokens = tokens[:-1]
+
+    return " ".join(tokens)
+
+
+def club_state(club):
+    """
+    Returns the state (e.g. 'SP') at the end of a club name, if there is one.
+
+    Args:
+        club (str): The club name.
+
+    Returns:
+        str: The state, or an empty string.
+    """
+
+    state = re.findall(r"/\s*([A-Z]{2})\s*$", club.strip())
+    return state[0] if len(state) > 0 else ""
+
+
+def identify_club(text, home, away, suffix=False):
+    """
+    Identifies which club, home or away, a docket entry refers to.
+
+    The full club name (with its state) is looked for first. Otherwise the
+    names are compared after normalize_club, accepting club names cut by the
+    docket (e.g. 'Gremio Novorizontino - Saf...') or with extra words (e.g.
+    'Leao do Vale - Cianorte Fu'). When both clubs match, the state in the
+    text (if any) breaks the tie.
+
+    Args:
+        text (str): The club name, or the whole event if suffix is True.
+        home (str): The home team's club name.
+        away (str): The away team's club name.
+        suffix (bool): If True, the club name is at the end of the text (as in
+            goals and cards, where it comes after the player's name), and the
+            club found closest to the end is preferred.
+
+    Returns:
+        str or None: The identified club, or None if it can't be identified.
+    """
+
+    if home in text and away not in text:
+        return home
+    if away in text and home not in text:
+        return away
+
+    state = club_state(text)
+    tokens = normalize_club(text).split()
+    starts = range(len(tokens) - 1, -1, -1) if suffix else [0]
+    found = {}
+    for club in (home, away):
+        name = normalize_club(club)
+        if len(name) == 0:
+            continue
+        for start in starts:
+            candidate = " ".join(tokens[start:])
+            same = candidate == name
+            cut = len(candidate) >= 4 and name.startswith(candidate)
+            longer = candidate.startswith(name + " ")
+            if same or cut or longer:
+                found[club] = start
+                break
+
+    if len(found) == 2 and found[home] != found[away]:
+        return max(found, key=found.get)
+    if len(found) == 2 and state != "":
+        found = {club: found[club] for club in found if club_state(club) == state}
+
+    return list(found)[0] if len(found) == 1 else None
 
 
 def treat_round_35_sB(club):
@@ -483,225 +609,9 @@ def treat_event(event, home, away):
     )
     player_number = player_number[0] if len(player_number) > 0 else ("", "")
     player_number = player_number[0] if len(player_number[0]) > 0 else player_number[1]
-    if home in event and away not in event:
-        return time, player_number, home
-    elif home not in event and away in event:
-        return time, player_number, away
-
-    if "Flamengo / RJ" in [home, away] and "Flamengo" in event:
-        return time, player_number, "Flamengo / RJ"
-    if "Vasco da Gama / RJ" in [home, away] and "Vasco da Gama" in event:
-        return time, player_number, "Vasco da Gama / RJ"
-    if "Fluminense / RJ" in [home, away] and "Fluminense" in event:
-        return time, player_number, "Fluminense / RJ"
-    if "Botafogo / RJ" in [home, away] and "Botafogo" in event:
-        return time, player_number, "Botafogo / RJ"
-    if "Madureira / RJ" in [home, away] and "Madureira" in event:
-        return time, player_number, "Madureira / RJ"
-    if "Resende / RJ" in [home, away] and "Resende" in event:
-        return time, player_number, "Resende / RJ"
-    if "Nova Iguaçu / RJ" in [home, away] and "Nova Iguaçu" in event:
-        return time, player_number, "Nova Iguaçu / RJ"
-    if "Macaé / RJ" in [home, away] and "Macae" in event:
-        return time, player_number, "Macaé / RJ"
-    if "Duque de Caxias / RJ" in [home, away] and "Duque de Caxias" in event:
-        return time, player_number, "Duque de Caxias / RJ"
-    if "Palmeiras / SP" in [home, away] and "Palmeiras" in event:
-        return time, player_number, "Palmeiras / SP"
-    if "São Paulo / SP" in [home, away] and "São Paulo" in event:
-        return time, player_number, "São Paulo / SP"
-    if "Corinthians / SP" in [home, away] and "Corinthians" in event:
-        return time, player_number, "Corinthians / SP"
-    if "Santos / SP" in [home, away] and "Santos" in event:
-        return time, player_number, "Santos / SP"
-    if "Red Bull Bragantino / SP" in [home, away] and "Bragantino" in event:
-        return time, player_number, "Red Bull Bragantino / SP"
-    if "Sao Bernardo / SP" in [home, away] and "Sao Bernardo" in event:
-        return time, player_number, "Sao Bernardo / SP"
-    if "São Bento / SP" in [home, away] and "São Bento" in event:
-        return time, player_number, "São Bento / SP"
-    if "Ponte Preta / SP" in [home, away] and "Ponte Preta" in event:
-        return time, player_number, "Ponte Preta / SP"
-    if "Portuguesa / SP" in [home, away] and "Portuguesa" in event:
-        return time, player_number, "Portuguesa / SP"
-    if "Santo André / SP" in [home, away] and "Santo André" in event:
-        return time, player_number, "Santo André / SP"
-    if "São Caetano / SP" in [home, away] and "São Caetano" in event:
-        return time, player_number, "São Caetano / SP"
-    if "Penapolense / SP" in [home, away] and "Penapolense" in event:
-        return time, player_number, "Penapolense / SP"
-    if "Botafogo / SP" in [home, away] and "Botafogo" in event:
-        return time, player_number, "Botafogo / SP"
-    if "Grêmio Barueri / SP" in [home, away] and "Grêmio Barueri" in event:
-        return time, player_number, "Grêmio Barueri / SP"
-    if "Mogi Mirim / SP" in [home, away] and "Mogi Mirim" in event:
-        return time, player_number, "Mogi Mirim / SP"
-    if "Guarani / SP" in [home, away] and "Guarani" in event:
-        return time, player_number, "Guarani / SP"
-    if "Oeste / SP" in [home, away] and "Oeste" in event:
-        return time, player_number, "Oeste / SP"
-    if "Guaratinguetá / SP" in [home, away] and "Guaratinguetá" in event:
-        return time, player_number, "Guaratinguetá / SP"
-    if "Atlético / MG" in [home, away] and "Atlético" in event:
-        return time, player_number, "Atlético Mineiro / MG"
-    if "América / MG" in [home, away] and "América" in event:
-        return time, player_number, "América / MG"
-    if "Cruzeiro / MG" in [home, away] and "Cruzeiro" in event:
-        return time, player_number, "Cruzeiro / MG"
-    if "Villa Nova / MG" in [home, away] and "Villa Nova" in event:
-        return time, player_number, "Villa Nova / MG"
-    if "Tupi / MG" in [home, away] and "Tupi" in event:
-        return time, player_number, "Tupi / MG"
-    if "Araxá / MG" in [home, away] and "Araxá" in event:
-        return time, player_number, "Araxá / MG"
-    if "Betim / MG" in [home, away] and "Betim" in event:
-        return time, player_number, "Betim / MG"
-    if "Boa / MG" in [home, away] and "Boa" in event:
-        return time, player_number, "Boa / MG"
-    if "Aracruz / ES" in [home, away] and "Aracruz" in event:
-        return time, player_number, "Aracruz / ES"
-    if "Internacional / RS" in [home, away] and "Internacional" in event:
-        return time, player_number, "Internacional / RS"
-    if "Grêmio / RS" in [home, away] and "Grêmio" in event:
-        return time, player_number, "Grêmio / RS"
-    if "Juventude / RS" in [home, away] and "Juventude" in event:
-        return time, player_number, "Juventude / RS"
-    if "Lajeadense / RS" in [home, away] and "Lajeadense" in event:
-        return time, player_number, "Lajeadense / RS"
-    if "Caxias / RS" in [home, away] and "Caxias" in event:
-        return time, player_number, "Caxias / RS"
-    if "Athletico Paranaense / PR" in [home, away] and "Atlético" in event:
-        return time, player_number, "Athletico Paranaense / PR"
-    if "Coritiba / PR" in [home, away] and "Coritiba" in event:
-        return time, player_number, "Coritiba / PR"
-    if "Paraná / PR" in [home, away] and "Paraná" in event:
-        return time, player_number, "Paraná / PR"
-    if "Arapongas / PR" in [home, away] and "Arapongas" in event:
-        return time, player_number, "Arapongas / PR"
-    if "Londrina / PR" in [home, away] and "Londrina" in event:
-        return time, player_number, "Londrina / PR"
-    if "J. Malucelli / PR" in [home, away] and "J. Malucelli" in event:
-        return time, player_number, "J. Malucelli / PR"
-    if "Chapecoense / SC" in [home, away] and "Chapecoense" in event:
-        return time, player_number, "Chapecoense / SC"
-    if "Figueirense / SC" in [home, away] and "Figueirense" in event:
-        return time, player_number, "Figueirense / SC"
-    if "Criciúma / SC" in [home, away] and "Criciuma" in event:
-        return time, player_number, "Criciúma / SC"
-    if "Avaí / SC" in [home, away] and "AVAÍ" in event:
-        return time, player_number, "Avaí / SC"
-    if "Metropolitano / SC" in [home, away] and "Metropolitano" in event:
-        return time, player_number, "Metropolitano / SC"
-    if "Marcílio Dias / SC" in [home, away] and "Marcílio Dias" in event:
-        return time, player_number, "Marcílio Dias / SC"
-    if "Avaí / SC" in [home, away] and "Avaí" in event:
-        return time, player_number, "Avaí / SC"
-    if "Joinville / SC" in [home, away] and "Joinville" in event:
-        return time, player_number, "Joinville / SC"
-    if "Fortaleza / CE" in [home, away] and "Fortaleza" in event:
-        return time, player_number, "Fortaleza / CE"
-    if "Ceará / CE" in [home, away] and "Ceará" in event:
-        return time, player_number, "Ceará / CE"
-    if "Icasa / CE" in [home, away] and "Icasa" in event:
-        return time, player_number, "Icasa / CE"
-    if "Tiradentes / CE" in [home, away] and "Tiradentes" in event:
-        return time, player_number, "Tiradentes / CE"
-    if "Guarany / CE" in [home, away] and "Guarany" in event:
-        return time, player_number, "Guarany / CE"
-    if "Vitória da Conquista / BA" in [home, away] and "Vitória da Conquista" in event:
-        return time, player_number, "Vitória da Conquista / BA"
-    if "Vitória / BA" in [home, away] and "Vitória" in event:
-        return time, player_number, "Vitória / BA"
-    if "Bahia / BA" in [home, away] and "Bahia" in event:
-        return time, player_number, "Bahia / BA"
-    if "Juazeirense / BA" in [home, away] and "Juazeirense" in event:
-        return time, player_number, "Juazeirense / BA"
-    if "ABC / RN" in [home, away] and "A.b.c." in event:
-        return time, player_number, "ABC / RN"
-    if "América / RN" in [home, away] and "América" in event:
-        return time, player_number, "América / RN"
-    if "Potiguar / RN" in [home, away] and "Potiguar" in event:
-        return time, player_number, "Potiguar / RN"
-    if "Baraúnas / RN" in [home, away] and "Baraúnas" in event:
-        return time, player_number, "Baraúnas / RN"
-    if "Salgueiro / PE" in [home, away] and "Salgueiro" in event:
-        return time, player_number, "Salgueiro / PE"
-    if "Sport / PE" in [home, away] and "Sport" in event:
-        return time, player_number, "Sport / PE"
-    if "Central / PE" in [home, away] and "Central" in event:
-        return time, player_number, "Central / PE"
-    if "Santa Cruz / PE" in [home, away] and "Santa Cruz" in event:
-        return time, player_number, "Santa Cruz / PE"
-    if "Ypiranga / PE" in [home, away] and "Ypiranga" in event:
-        return time, player_number, "Ypiranga / PE"
-    if "Náutico / PE" in [home, away] and "Náutico" in event:
-        return time, player_number, "Náutico / PE"
-    if "Confiança / SE" in [home, away] and "Confiança" in event:
-        return time, player_number, "Confiança / SE"
-    if "Sergipe / SE" in [home, away] and "Sergipe" in event:
-        return time, player_number, "Sergipe / SE"
-    if "ASA / AL" in [home, away] and "A.s.a." in event:
-        return time, player_number, "ASA / AL"
-    if "CSA / AL" in [home, away] and "C.s.a." in event:
-        return time, player_number, "CSA / AL"
-    if "CRB / AL" in [home, away] and "C.r.b." in event:
-        return time, player_number, "CRB / AL"
-    if "Botafogo / PB" in [home, away] and "Botafogo" in event:
-        return time, player_number, "Botafogo / PB"
-    if "Treze / PB" in [home, away] and "Treze" in event:
-        return time, player_number, "Treze / PB"
-    if "Parnahyba / PI" in [home, away] and "Parnahyba" in event:
-        return time, player_number, "Parnahyba / PI"
-    if "Sampaio Corrêa / MA" in [home, away] and "Sampaio Correa" in event:
-        return time, player_number, "Sampaio Corrêa / MA"
-    if "Maranhão / MA" in [home, away] and "Maranhão" in event:
-        return time, player_number, "Maranhão / MA"
-    if "Cuiabá / MT" in [home, away] and "Cuiabá" in event:
-        return time, player_number, "Cuiabá / MT"
-    if "Luverdense / MT" in [home, away] and "Luverdense" in event:
-        return time, player_number, "Luverdense / MT"
-    if "Mixto / MT" in [home, away] and "Mixto" in event:
-        return time, player_number, "Mixto / MT"
-    if "Naviraiense / MS" in [home, away] and "Naviraiense" in event:
-        return time, player_number, "Naviraiense / MS"
-    if "Águia Negra / MS" in [home, away] and "Aguia Negra" in event:
-        return time, player_number, "Águia Negra / MS"
-    if "Goiás / GO" in [home, away] and "Goiás" in event:
-        return time, player_number, "Goiás / GO"
-    if "Aparecidense / GO" in [home, away] and "Aparecidense" in event:
-        return time, player_number, "Aparecidense / GO"
-    if "CRAC / GO" in [home, away] and "C.r.a.c." in event:
-        return time, player_number, "CRAC / GO"
-    if "Goianesia / GO" in [home, away] and "Goianesia" in event:
-        return time, player_number, "Goianesia / GO"
-    if "Vila Nova / GO" in [home, away] and "Vila Nova" in event:
-        return time, player_number, "Vila Nova / GO"
-    if "Atlético / GO" in [home, away] and "Atlético" in event:
-        return time, player_number, "Atlético / GO"
-    if "Brasília / DF" in [home, away] and "Brasília" in event:
-        return time, player_number, "Brasília / DF"
-    if "Brasiliense / DF" in [home, away] and "Brasiliense" in event:
-        return time, player_number, "Brasiliense / DF"
-    if "Nacional / AM" in [home, away] and "Nacional" in event:
-        return time, player_number, "Nacional / AM"
-    if "Ypiranga / AP" in [home, away] and "Ypiranga" in event:
-        return time, player_number, "Ypiranga / AP"
-    if "Paysandu / PA" in [home, away] and "Paysandu" in event:
-        return time, player_number, "Paysandu / PA"
-    if "Águia de Marabá / PA" in [home, away] and "Aguia" in event:
-        return time, player_number, "Águia de Marabá / PA"
-    if "Paragominas / PA" in [home, away] and "Paragominas" in event:
-        return time, player_number, "Paragominas / PA"
-    if "Gurupi / TO" in [home, away] and "Gurupi" in event:
-        return time, player_number, "Gurupi / TO"
-    if "Plácido de Castro / AC" in [home, away] and "Plácido de Castro" in event:
-        return time, player_number, "Plácido de Castro / AC"
-    if "Rio Branco / AC" in [home, away] and "Rio Branco" in event:
-        return time, player_number, "Rio Branco / AC"
-    if "Genus / RO" in [home, away] and "Genus" in event:
-        return time, player_number, "Genus / RO"
-    if "Nautico / RR" in [home, away] and "Nautico" in event:
-        return time, player_number, "Nautico / RR"
+    club = identify_club(event, home, away, suffix=True)
+    if club is not None:
+        return time, player_number, club
 
     raise NotImplementedError(
         f"Couldn't parse event {event} in game between {home} and {away}"
@@ -787,51 +697,13 @@ def treat_change(change, home, away):
     time = treat_time(time_string)
     subs = re.findall("\d+", change[len(time_string) :])
     player_in, player_out = subs
-    if home in change:
-        return home, time, player_in, player_out
-    elif away in change:
-        return away, time, player_in, player_out
-
-    club = re.findall("T([a-zA-ZÀ-ÿ\s\.\-\/]+)\d", change)[0]
-    club = club.replace(".", "").strip()
-    if club in home and club not in away:
-        return home, time, player_in, player_out
-    elif club not in home and club in away:
-        return away, time, player_in, player_out
-    if "Macaé / RJ" in [home, away] and club == "Macae":
-        return "Macaé / RJ", time, player_in, player_out
-    if "Real Noroeste / ES" in [home, away] and club == "Real Noroeste Capixaba F":
-        return "Real Noroeste / ES", time, player_in, player_out
-    if "Caxias / RS" in [home, away] and club == "Caxias":
-        return "Caxias / RS", time, player_in, player_out
-    if "Athletico Paranaense / PR" in [home, away] and club == "Atlético":
-        return "Athletico Paranaense / PR", time, player_in, player_out
-    if "J. Malucelli / PR" in [home, away] and club == "J Malucelli":
-        return "J. Malucelli / PR", time, player_in, player_out
-    if "Criciúma / SC" in [home, away] and club == "Criciuma":
-        return "Criciúma / SC", time, player_in, player_out
-    if "Avaí / SC" in [home, away] and club == "AVAÍ":
-        return "Avaí / SC", time, player_in, player_out
-    if "Hercilio Luz / SC" in [home, away] and club == "Hercilio Luz Futebol Clube":
-        return "Hercilio Luz / SC", time, player_in, player_out
-    if "ASA / AL" in [home, away] and club == "Asa":
-        return "ASA / AL", time, player_in, player_out
-    if "CRB / AL" in [home, away] and club == "Crb":
-        return "CRB / AL", time, player_in, player_out
-    if "CSA / AL" in [home, away] and club == "Csa":
-        return "CSA / AL", time, player_in, player_out
-    if "ABC / RN" in [home, away] and club == "Abc":
-        return "ABC / RN", time, player_in, player_out
-    if "Águia Negra / MS" in [home, away] and club == "Aguia Negra":
-        return "Águia Negra / MS", time, player_in, player_out
-    if "CRAC / GO" in [home, away] and club == "Crac":
-        return "CRAC / GO", time, player_in, player_out
-    if "Sampaio Corrêa / MA" in [home, away] and club == "Sampaio Correa":
-        return "Sampaio Corrêa / MA", time, player_in, player_out
-    if "Águia de Marabá / PA" in [home, away] and club == "Aguia":
-        return "Águia de Marabá / PA", time, player_in, player_out
-    if "Maringá / PR" in [home, away] and club == "Maringá Sa":
-        return "Maringá / PR", time, player_in, player_out
+    club = re.findall("T([a-zA-ZÀ-ÿ\s\.\-\/]+)\d", change)
+    club = club[0].replace(".", "").strip() if len(club) > 0 else change
+    identified = identify_club(club, home, away)
+    if identified is None and club != change:
+        identified = identify_club(change, home, away)
+    if identified is not None:
+        return identified, time, player_in, player_out
 
     return club, time, player_in, player_out
 
