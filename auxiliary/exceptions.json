@@ -418,6 +418,16 @@
 				"Red cards": [
 					"35:00 2T80Alex Paulo Menezes Santana - Athletico Paranaense/PR"
 				]
+			},
+			"034": {
+				"Added time": [4, 8],
+				"Note": "The docket's header declares 48 added minutes in the first half, but the referee wrote 'Foi acrescido 4 min no primeiro tempo e 8 min no segundo tempo'."
+			},
+			"338": {
+				"Stoppages": [
+					{"Half": 2, "Minute": 45, "Duration": 38}
+				],
+				"Note": "Field invasion while Coritiba celebrated the goal at 45' of the second half. The referee reports the 30 minutes of the protocol plus 5 for the police's sweep before the restart, and ESPN's timeline ends the game at 90+8', so 38 of the 46 declared minutes were the stoppage."
 			}
 		},
         "2024": {
@@ -3001,6 +3011,12 @@
 					"39:00 2T11Francisco Jozielson Soares de Gouveia Maranhão/MA"
 				],
 				"Red cards": []
+			},
+			"474": {
+				"Stoppages": [
+					{"Half": 2, "Minute": 20, "Duration": 19}
+				],
+				"Note": "Brawl at 20' of the second half. The referee reports about 20 minutes of stoppage and the press 19, which were added to the 23 declared minutes."
 			}
 		}
     },
