@@ -212,10 +212,11 @@ if __name__ == "__main__":
     with open("../README.md", "r") as f:
         readme = f.readlines()
     if "## Total games\n" in readme:
-        aux = readme.index("## Total games\n")
-        markdown = markdown.split("\n")
-        for i in range(len(markdown)):
-            readme[aux + 2 + i] = markdown[i] + "\n"
+        start = readme.index("## Total games\n") + 2
+        end = start
+        while end < len(readme) and readme[end].startswith("|"):
+            end += 1
+        readme[start:end] = [line + "\n" for line in markdown.split("\n")]
     else:
         aux = readme.index("### Know problems\n")
         readme.insert(aux, "## Total games\n\n")
