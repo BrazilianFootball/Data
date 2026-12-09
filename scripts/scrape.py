@@ -464,25 +464,19 @@ def catch_squads(competitions, min_year, max_year, cleaning=True):
 
                 game_players = treat_game_players(players, home, away)
                 changes = treat_game_changes(list(games[game]["Changes"]), home, away)
-                goals, red_cards, yellow_cards = [], [], []
-                try:
-                    goals = treat_game_events(list(games[game]["Goals"]), home, away)
-                except Exception as e:
-                    errors.append(f"Treating goals: {e}")
-
-                try:
-                    red_cards = treat_game_events(
-                        list(games[game]["Red cards"]), home, away
-                    )
-                except Exception as e:
-                    errors.append(f"Treating red cards: {e}")
-
-                try:
-                    yellow_cards = treat_game_events(
-                        list(games[game]["Yellow cards"]), home, away
-                    )
-                except Exception as e:
-                    errors.append(f"Treating yellow cards: {e}")
+                # each event apart, so a broken one doesn't drop the others
+                events = {"Goals": [], "Red cards": [], "Yellow cards": []}
+                for key in events:
+                    for event in games[game][key]:
+                        try:
+                            events[key] += treat_game_events(
+                                [event], home, away, players
+                            )
+                        except Exception as e:
+                            errors.append(f"Treating {key.lower()}: {e}")
+                goals = events["Goals"]
+                red_cards = events["Red cards"]
+                yellow_cards = events["Yellow cards"]
 
                 # a red card is a substitution with no one coming in, unless it
                 # is shown at the end of the game (or after it)
