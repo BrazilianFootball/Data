@@ -731,14 +731,17 @@ def catch_goals(text):
     return goals
 
 
-def treat_event(event, home, away):
+def treat_event(event, home, away, players=None):
     """
     Processes a single event string and determines the time and scoring team.
+    When the event has no club (e.g. a truncated name), the club is the one of
+    the roster's player with the event's shirt number and name.
 
     Args:
         event (str): The event string to be processed.
         home (str): The home team's club name.
         away (str): The away team's club name.
+        players (list): The game's players, as in games.json. Optional.
 
     Returns:
         tuple: A tuple containing the time (str) and scoring team (str).
@@ -763,12 +766,26 @@ def treat_event(event, home, away):
     if club is not None:
         return time, player_number, club
 
+    if players is not None:
+        name = re.findall(r"(?:\dT|INT)\s*\d+\s*(?:NR|PN|CT|FT)?\s*(.*)", event)
+        name = normalize_club(name[0]).split()[:2] if len(name) > 0 else []
+        clubs = set()
+        for player in players:
+            if len(player) < 2 or re.findall(r"\d+", player[0])[:1] != [player_number]:
+                continue
+            if len(name) > 0 and all(
+                w in normalize_club(player[0]).split() for w in name
+            ):
+                clubs.add(player[1])
+        if len(clubs) == 1 and list(clubs)[0] in (home, away):
+            return time, player_number, list(clubs)[0]
+
     raise NotImplementedError(
         f"Couldn't parse event {event} in game between {home} and {away}"
     )
 
 
-def treat_game_events(events, home, away):
+def treat_game_events(events, home, away, players=None):
     """
     Treats the game events list by applying the treat_event function to each event.
     Sorts the events list based on the time of each event.
@@ -777,13 +794,14 @@ def treat_game_events(events, home, away):
         events (list): A list of events in the string format.
         home (str): The name of the home team.
         away (str): The name of the away team.
+        players (list): The game's players, as in games.json. Optional.
 
     Returns:
         list: The treated and sorted events list.
     """
 
     for i in range(len(events)):
-        events[i] = treat_event(events[i], home, away)
+        events[i] = treat_event(events[i], home, away, players)
     events = sorted(events, key=lambda x: time_order(x[0]))
 
     return events
