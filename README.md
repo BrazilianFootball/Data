@@ -6,9 +6,8 @@ In Brazil, soccer is a national passion. On 1959, was founded the first Brazilli
 
 With technology, CBF (Confederação Brasileira de Futebol, or Brazilian Football Confederation), began to register the games in eletronic dockets, as could be see [here](https://conteudo.cbf.com.br/sumulas/2013/424172se.pdf). Thinking from a perspective of a data sciencist, would be very nice if we had this data avaliable for analysis and to construct models. Them, here we are.
 
-This repository is organized in three main folders:
- - ```auxiliary```: with a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
- - ```results```: with all data we scraped
+This repository is organized in two main folders:
+ - ```results```: with all data we scraped and a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
  - ```scripts```: with all code we use to scrape this data.
 
 ## Total games
@@ -85,28 +84,6 @@ This repository is organized in three main folders:
 |  Serie D (2024) |    510    |     510     |
 |  Serie D (2025) |    510    |     509     |
 |  Serie D (2026) |    610    |     610     |
-
-Follow these steps to configure the pre-commit hook via command line:
-
-1. Clone the repository and navigate to the directory:
-
-   ```bash
-   git clone <repository-url> && cd <repository-directory>
-   ```
-
-2. Run the setup script:
-
-    ```
-    cp _locally/scripts/pre-commit.sh .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
-    ```
-
-This script copies the pre-commit script to .git/hooks/ and sets execution permissions.
-
-3. The pre-commit hook is now configured in your local repository.
-
-After setup, the pre-commit hook will run automatically before each commit. If any issues are found, the commit process will halt, allowing you to fix them before proceeding.
-
-If you encounter any issues or have questions, please refer to the documentation or contact the repository maintainers for assistance.
 
 ## Know problems
 

@@ -228,7 +228,7 @@ def extract(competitions, min_year, max_year, cleaning=True):
 
     # manual entries: a whole game (with its players), which replaces the
     # docket, or adjustments to the data read from the docket
-    with open("../auxiliary/exceptions.json", "r") as f:
+    with open("./exceptions.json", "r") as f:
         exceptions = json.load(f)
 
     errors = list()
@@ -251,7 +251,7 @@ def extract(competitions, min_year, max_year, cleaning=True):
                 if len(files) == 0:
                     continue
                 latest_file = max(
-                    files + ["../auxiliary/exceptions.json"], key=os.path.getmtime
+                    files + ["./exceptions.json"], key=os.path.getmtime
                 )
                 mod_time = os.path.getmtime(latest_file)
                 if mod_time < os.path.getmtime(

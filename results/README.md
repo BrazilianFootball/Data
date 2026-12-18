@@ -10,15 +10,18 @@ In this repository we have the extracted data Brazillian championship's dockets.
 
 ## Directory organization
 
-As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/). There are two files for each championship season, and this directory is organized as below
+As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/). There are two files for each championship season, besides the `exceptions.json` file, and this directory is organized as below
 ```bash
 ./
+├── exceptions.json
 └── processed
     ├── {competition}_{year}_games.json
     └── {competition}_{year}_squads.json
 ```
 
 In both files, each game is keyed by its code, a numeric code with three digits.
+
+The `exceptions.json` file has the games with errors that were treated manually (looking online for correct data and fixing): whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages). As commented in the initial page, we won't continue looking for the correct data and fixing in this file, but all update is welcome.
 
 In other hand, the `json` files have a processed data. First, `games.json` have all general info about all games, as show below
 ```json
@@ -59,7 +62,7 @@ In other hand, the `json` files have a processed data. First, `games.json` have 
 
 The `Added time` key has the added time of the first and of the second half, and `Total time` has the length of the game (`90` plus the added time), both in minutes. The added time of each half is the one declared in the docket, unless the goals or substitutions need more: a goal after it (e.g. a goal at `+5 2T` when 4 minutes were declared) or a substitution at its last minute (every subgame, see below, lasts at least one minute, so a substitution at `+4 2T` with 4 declared minutes makes the half last 5 added minutes). That is, `Total time` is the greatest between `90` plus the declared added time and the time the goals and substitutions need. The cards don't change it, since they may be shown after the final whistle: a card after the end of its half is placed at the half's last minute.
 
-When a game was stopped for a long time (e.g. a field invasion), the key `Stoppages` lists the stoppages, with the half (`Half`), the minute they began (`Minute`) and their duration (`Duration`), and the times are counted without them. As the docket's minutes come from the referee's watch, which keeps running while the game is stopped, in `squads.json` an event after a stoppage is moved back by its duration and one during it is moved to its beginning. The stoppages, as the declared added time when the docket is wrong, are set by hand in `auxiliary/exceptions.json`.
+When a game was stopped for a long time (e.g. a field invasion), the key `Stoppages` lists the stoppages, with the half (`Half`), the minute they began (`Minute`) and their duration (`Duration`), and the times are counted without them. As the docket's minutes come from the referee's watch, which keeps running while the game is stopped, in `squads.json` an event after a stoppage is moved back by its duration and one during it is moved to its beginning. The stoppages, as the declared added time when the docket is wrong, are set by hand in `exceptions.json`.
 
 Finally, the `squads.json` file breaks this data in subgames. Every time that occur a change, it's defined a new subgame. So, the first 22 players on field begin the first subgame from a game. When the first change of players occur, that subgame ends and the second begins. Independently the parcial result of the game, the second subgame begins with a 0 x 0 score. In this sense, every game was broken in some subgames, having the eleven player's id for each club, the time that subgame lasted and the score of thta subgame. A red card also ends a subgame, and the next one begins without the sent off player, unless it is shown at the end of the game (or after it).
 
