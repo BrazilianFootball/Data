@@ -14,6 +14,7 @@ if __name__ == "__main__":
     if "results" not in os.listdir():
         os.mkdir("results")
     os.chdir("results")
+    os.makedirs("../auxiliary", exist_ok=True)
     competitions = [
         ("CdB", "424"),
         ("Serie_A", "142"),
