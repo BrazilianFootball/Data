@@ -10,19 +10,15 @@ In this repository we have the extracted data Brazillian championship's dockets.
 
 ## Directory organization
 
-As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/). There are three files for each championship season, and this directory is organized as below
+As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/). There are two files for each championship season, and this directory is organized as below
 ```bash
 ./
 └── processed
     ├── {competition}_{year}_games.json
     └── {competition}_{year}_squads.json
-└── raw
-    └── Championship/
-        └── Year/
-            └── summary.csv
 ```
 
-The `summary.csv` file have the code, the home and away teams, the date, the time and the stadium of each game. The game code is a numeric code with three digits, used as the game's key in the `json` files.
+In both files, each game is keyed by its code, a numeric code with three digits.
 
 In other hand, the `json` files have a processed data. First, `games.json` have all general info about all games, as show below
 ```json
