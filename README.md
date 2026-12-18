@@ -7,7 +7,7 @@ In Brazil, soccer is a national passion. On 1959, was founded the first Brazilli
 With technology, CBF (Confederação Brasileira de Futebol, or Brazilian Football Confederation), began to register the games in eletronic dockets, as could be see [here](https://conteudo.cbf.com.br/sumulas/2013/424172se.pdf). Thinking from a perspective of a data sciencist, would be very nice if we had this data avaliable for analysis and to construct models. Them, here we are.
 
 This repository is organized in three main folders:
- - ```auxiliary```: with a `log` file and a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
+ - ```auxiliary```: with a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
  - ```results```: with all data we scraped
  - ```scripts```: with all code we use to scrape this data.
 
