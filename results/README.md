@@ -10,21 +10,15 @@ In this repository we have the extracted data Brazillian championship's dockets.
 
 ## Directory organization
 
-As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/) and saved, in raw format, as PDF and CSV. In addition to the raw data, there are three files for each championship season. This directory is organized as below
+As comented previously, all data was scraped from CBF's [page](https://www.cbf.com.br/). There are two files for each championship season, and this directory is organized as below
 ```bash
 ./
 └── processed
     ├── {competition}_{year}_games.json
     └── {competition}_{year}_squads.json
-└── raw
-    └── Championship/
-        └── Year/
-            ├── CSVs/
-            ├── PDFs/
-            └── summary.csv
 ```
 
-As the name inform, the CSVs folder have all dockets in `csv` format, besides PDFs folder have the same data, but in `pdf` format. The `summary.csv` file have informations about game code, home and away team. The game code is a numeric code with three digits and represents the filename where that game can be found on CSVs and PDFs folders (the data for the game with code COD will be on `COD.csv` and `COD.pdf` files).
+In both files, each game is keyed by its code, a numeric code with three digits.
 
 In other hand, the `json` files have a processed data. First, `games.json` have all general info about all games, as show below
 ```json
