@@ -7,8 +7,10 @@ In Brazil, soccer is a national passion. On 1959, was founded the first Brazilli
 With technology, CBF (Confederação Brasileira de Futebol, or Brazilian Football Confederation), began to register the games in eletronic dockets, as could be see [here](https://conteudo.cbf.com.br/sumulas/2013/424172se.pdf). Thinking from a perspective of a data sciencist, would be very nice if we had this data avaliable for analysis and to construct models. Them, here we are.
 
 This repository is organized in two main folders:
- - ```results```: with all data we scraped and a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
+ - ```results```: with the data we extracted from the dockets and a `json` file with exceptions manually treated: whole games the parser can't read (with their players) or adjustments to the data read from a docket (e.g. its added time or stoppages)
  - ```scripts```: with all code we use to scrape this data.
+
+The code and the data have different licenses: see [License](#license).
 
 ## Total games
 
@@ -89,3 +91,10 @@ This repository is organized in two main folders:
 
 ### Won't fix:
  - Some dockets are incomplete (e.g. the Serie D 2025 docket of game 021 lists only 4 players and its goals have no shirt numbers). Despite saving the docket and the problem on a info log, we won't fix that information.
+
+## License
+
+ - **Code** (`scripts/`): [MIT License](LICENSE).
+ - **Data** (`results/`): [Creative Commons Attribution 4.0 International (CC BY 4.0)](LICENSE-DATA). You may share and adapt the data for any purpose, even commercially, as long as you give appropriate credit, provide a link to the license and indicate if changes were made. Please cite the dataset through its DOI: [10.5281/zenodo.15207727](https://doi.org/10.5281/zenodo.15207727).
+
+The data are extracted from the public match reports (*súmulas*) that CBF publishes on its website, where the raw data can be found.
