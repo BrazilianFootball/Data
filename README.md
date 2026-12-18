@@ -85,28 +85,6 @@ This repository is organized in two main folders:
 |  Serie D (2025) |    510    |     509     |
 |  Serie D (2026) |    610    |     610     |
 
-Follow these steps to configure the pre-commit hook via command line:
-
-1. Clone the repository and navigate to the directory:
-
-   ```bash
-   git clone <repository-url> && cd <repository-directory>
-   ```
-
-2. Run the setup script:
-
-    ```
-    cp _locally/scripts/pre-commit.sh .git/hooks/pre-commit && chmod +x .git/hooks/pre-commit
-    ```
-
-This script copies the pre-commit script to .git/hooks/ and sets execution permissions.
-
-3. The pre-commit hook is now configured in your local repository.
-
-After setup, the pre-commit hook will run automatically before each commit. If any issues are found, the commit process will halt, allowing you to fix them before proceeding.
-
-If you encounter any issues or have questions, please refer to the documentation or contact the repository maintainers for assistance.
-
 ## Know problems
 
 ### Won't fix:
