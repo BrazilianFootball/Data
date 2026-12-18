@@ -1,0 +1,14 @@
+{
+  "license": "cc-by-4.0",
+  "creators": [
+    {
+      "name": "Igor Patrício Michels",
+      "affiliation": "FGV - EMAp"
+    },
+    {
+      "name": "Luiz Max Carvalho",
+      "affiliation": "School of Applied Mathematics (EMAp), Getúlio Vargas Foundation (FGV)"
+    }
+  ],
+  "notes": "The data in results/ are licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0, see LICENSE-DATA), and the code in scripts/ under the MIT License (see LICENSE)."
+}
